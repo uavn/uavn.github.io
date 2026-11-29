@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Video Track</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Arimo:wght@400;700&family=Bad+Script&family=Caveat:wght@700&family=Comfortaa:wght@700&family=Dela+Gothic+One&family=Inter:wght@400;500;600;700;900&family=Jost:wght@500;700&family=JetBrains+Mono:wght@500;800&family=Kelly+Slab&family=Lobster&family=Marck+Script&family=Montserrat:wght@900&family=Neucha&family=Oswald:wght@700&family=PT+Mono&family=Pacifico&family=Playfair+Display:wght@900&family=Press+Start+2P&family=Rubik+Mono+One&family=Rubik:wght@900&family=Russo+One&family=Seymour+One&family=Train+One&family=Unbounded:wght@900&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="./styles.css?v=4" />
+<script src="./text-engine.js?v=3" defer></script>
+<script src="./app.js?v=14" defer></script>
+</head>
+<body>
+<div class="app">
+    <aside class="panel layers">
+        <div class="panel-new">
+            <label class="btn btn--primary btn--wide" title="Open a video (or drop one anywhere)">
+                <i class="bi bi-film"></i> Open video
+                <input type="file" id="video-input" accept="video/*" hidden />
+            </label>
+        </div>
+        <div class="video-info" id="video-info" hidden>
+            <div class="video-name" id="video-name"></div>
+            <div class="video-meta">
+                <span id="video-size"></span>
+                <select id="fps" title="Frame rate used for tracking (detected from the video)"></select>
+            </div>
+        </div>
+        <div class="panel-head">
+            <h2>Layers</h2>
+        </div>
+        <ol class="layer-list" id="layer-list"></ol>
+        <section class="section export">
+            <h3>Export</h3>
+            <p class="note">The video plays through once in real time and is recorded with your layers and its sound.</p>
+            <div class="field"><label for="export-size">Size</label><select id="export-size" title="Original keeps the video's own size. If a 4K export stutters, pick 1080p"><option value="2160" selected>Original</option><option value="1080">1080p</option><option value="720">720p</option></select></div>
+            <button type="button" class="btn btn--primary btn--wide" id="export" disabled><i class="bi bi-download"></i> Export video</button>
+            <div class="progress" id="export-progress" hidden><div></div></div>
+            <p class="status" id="status"></p>
+        </section>
+        <p class="panel-hint">Pause on the thing to follow, press <b>Pick target</b> (P) and drag a box around it. Drag the dot to fix the track where it slips, then Track ▶ again. Space plays, ← → step frames, [ ] set start and end, ⌘Z undoes.</p>
+    </aside>
+
+    <main class="stage">
+        <div class="toolbar">
+            <button type="button" class="btn btn--icon" id="undo" title="Undo (⌘Z)"><i class="bi bi-arrow-counterclockwise"></i></button>
+            <button type="button" class="btn btn--icon" id="redo" title="Redo (⇧⌘Z)"><i class="bi bi-arrow-clockwise"></i></button>
+            <span class="divider"></span>
+            <button type="button" class="btn btn--mini" id="add-text" title="Add text (T)"><i class="bi bi-fonts"></i> Text</button>
+            <label class="btn btn--mini" title="Add a picture of your own (PNG with transparency works best)">
+                <i class="bi bi-image"></i> Picture
+                <input type="file" id="image-input" accept="image/*" multiple hidden />
+            </label>
+            <button type="button" class="btn btn--mini" data-open-picker="emoji" title="Add an emoji"><i class="bi bi-emoji-smile"></i> Emoji</button>
+            <button type="button" class="btn btn--mini" data-open-picker="icons" title="Add an icon"><i class="bi bi-star"></i> Icons</button>
+            <button type="button" class="btn btn--mini" data-open-picker="graphics" title="Add a drawn picture, flag or sticker"><i class="bi bi-palette"></i> Graphics</button>
+            <span class="divider"></span>
+            <div class="seg tools">
+                <button type="button" class="btn btn--mini is-on" data-tool="select" title="Select and move (V)"><i class="bi bi-cursor"></i></button>
+                <button type="button" class="btn btn--mini" data-tool="arrow" title="Arrow: drag from tail to tip (A)"><i class="bi bi-arrow-up-right"></i> Arrow</button>
+                <button type="button" class="btn btn--mini" data-tool="circle" title="Circle: drag around something (O)"><i class="bi bi-circle"></i> Circle</button>
+                <button type="button" class="btn btn--mini" data-tool="box" title="Box: drag around something (B)"><i class="bi bi-square"></i> Box</button>
+                <button type="button" class="btn btn--mini" data-tool="pick" title="Pick target: drag a box around the thing to follow (P)"><i class="bi bi-bullseye"></i> Pick target</button>
+            </div>
+            <select id="target-kind" class="kind-select" title="What you're tracking. Surface is for water, smoke, grass or a crowd — things that keep changing look; draw a big box."><option value="object">Object</option><option value="surface">Surface (water…)</option></select>
+            <button type="button" class="btn btn--mini" id="track-back" title="Track backwards from this frame (⇧Enter)"><i class="bi bi-skip-backward-fill"></i> Track</button>
+            <button type="button" class="btn btn--mini" id="track-fwd" title="Track forwards from this frame (Enter)">Track <i class="bi bi-skip-forward-fill"></i></button>
+            <span class="spacer"></span>
+        </div>
+        <div class="viewport" id="viewport">
+            <canvas id="canvas"></canvas>
+            <div class="empty-state" id="empty-state">
+                <i class="bi bi-camera-reels"></i>
+                <p>Open or drop a video to start</p>
+                <label class="btn btn--primary">
+                    <i class="bi bi-film"></i> Open video
+                    <input type="file" id="video-input-2" accept="video/*" hidden />
+                </label>
+            </div>
+            <div class="track-badge" id="track-badge" hidden>
+                <span id="track-badge-text">Tracking…</span>
+                <button type="button" class="btn btn--mini" id="track-stop" title="Stop (Esc)"><i class="bi bi-stop-fill"></i> Stop</button>
+            </div>
+            <div class="drop-hint" id="drop-hint" hidden><i class="bi bi-film"></i> Drop a video or pictures</div>
+        </div>
+        <div class="transport">
+            <button type="button" class="btn btn--icon" id="step-back" title="Previous frame (←)"><i class="bi bi-chevron-left"></i></button>
+            <button type="button" class="btn btn--icon btn--play" id="play" title="Play / pause (Space)"><i class="bi bi-play-fill"></i></button>
+            <button type="button" class="btn btn--icon" id="step-fwd" title="Next frame (→)"><i class="bi bi-chevron-right"></i></button>
+            <span class="timecode" id="timecode">00:00.00</span>
+            <span class="frame-no" id="frame-no"></span>
+            <span class="spacer"></span>
+            <span class="legend"><i class="lg lg--range"></i> shown <i class="lg lg--track"></i> tracked <i class="lg lg--key"></i> fixed by hand <i class="lg lg--pred"></i> carried along its path <i class="lg lg--lost"></i> lost</span>
+        </div>
+        <div class="timeline-wrap" id="timeline-wrap">
+            <canvas id="timeline"></canvas>
+        </div>
+    </main>
+
+    <aside class="panel props">
+        <div id="props"></div>
+    </aside>
+</div>
+
+<dialog class="picker" id="picker" aria-label="Stickers">
+    <div class="picker-head">
+        <div class="seg picker-tabs">
+            <button type="button" class="btn btn--mini" data-picker-tab="emoji">Emoji</button>
+            <button type="button" class="btn btn--mini" data-picker-tab="icons">Icons</button>
+            <button type="button" class="btn btn--mini" data-picker-tab="graphics">Graphics</button>
+        </div>
+        <input type="search" class="picker-search" id="picker-search" placeholder="Search: cat, кава, авто…" aria-label="Search" />
+        <button type="button" class="btn btn--icon" id="picker-close" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="picker-grid" id="picker-grid"></div>
+</dialog>
+</body>
+</html>
