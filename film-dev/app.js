@@ -44,31 +44,32 @@ const PRESETS = [
     {
         id: 'cinestill-cs41',
         name: 'CineStill Cs41 (2-bath)',
-        note: 'Developer 3:30 at 38.9 °C (102 °F); push/pull and lower temperatures from CineStill’s chart (95 °F 5:45, 90 °F 8:30, 85 °F 13:00). Add 2% for every roll already developed.',
+        note: 'CineStill Cs41 sheet: developer 3:30 at 102 °F (39 °C); without a water bath (inversions) start the developer 2 °F (1 °C) warmer. Lower temperatures from CineStill’s chart: 95 °F 5:45, 90 °F 8:30, 85 °F 13:00, 80 °F 21:00, 75 °F 35:00, 72 °F 50:00 (agitate less at the long times). Push +1 ×1.30, +2 ×1.75, +3 ×2.50, pull −1 2:45. Reuse (1 L): +2% developer time per roll already developed (500 ml: 4%, 2 L: 1%); not for push. 1 L does 8 rolls reliably, up to 24 with the reuse rule. Blix time never changes.',
         pushMode: 'table', pushAdd: 30, pullAdd: 30, pushPct: 30, pullPct: 20, pushTable: { '-1': 165, 1: 273, 2: 368, 3: 525 },
-        tempCoef: 16, tempTable: { 38.9: 210, 35: 345, 32.2: 510, 29.4: 780 }, reusePct: 2, reuseAdd: 0, colour: true,
+        tempCoef: 16, tempTable: { 38.9: 210, 35: 345, 32.2: 510, 29.4: 780, 26.7: 1260, 23.9: 2100, 22.2: 3000 }, reusePct: 2, reuseAdd: 0, capacity: 24, colour: true,
         steps: [
-            { name: 'Pre-warm', bath: '', kind: 'prep', temp: 38.9, time: 60, agitation: [0, 0, 0], note: 'Warm water in the tank to bring it up to temperature' },
-            { name: 'Developer', bath: '1', kind: 'dev', temp: 38.9, time: 210, agitation: [10, 30, 2], note: '102 °F' },
-            { name: 'Blix', bath: '2', kind: 'chem', temp: 38.9, time: 480, agitation: [10, 30, 2], note: 'Same temperature as the developer; no extra time when reused' },
-            { name: 'Wash', bath: '', kind: 'wash', temp: 30, tempMax: 40, time: 180, agitation: [0, 0, 0] },
+            { name: 'Pre-soak', bath: '', kind: 'prep', temp: 38.9, time: 60, agitation: [0, 0, 0], note: 'Optional: water at the developer temperature' },
+            { name: 'Developer', bath: '1', kind: 'dev', temp: 38.9, time: 210, agitation: [10, 30, 4], note: '102 °F; +2 °F without a water bath' },
+            { name: 'Blix', bath: '2', kind: 'chem', temp: 24, tempMax: 40, time: 480, agitation: [10, 30, 4], note: 'No extra time when reused' },
+            { name: 'Wash', bath: '', kind: 'wash', temp: 24, tempMax: 40, time: 180, agitation: [0, 0, 0], note: 'Running water, or fill and empty the tank 7 times' },
             { name: 'Stabilizer', bath: '3', kind: 'chem', temp: 20, tempMax: 25, time: 60, agitation: [15, 0, 0], note: 'Optional for modern films; room temperature, 0:30–1:00' }
         ]
     },
     {
         id: 'tetenal-e6',
         name: 'Tetenal Colortec E-6 (3-bath)',
-        note: 'Tetenal sheet: first developer 6:15 at 38 °C; push +1 → +2:00, push +2 → +5:30, pull −1 → −2:00. Films 5–8 +15 s, 9–12 +30 s.',
+        note: 'Tetenal Colortec E-6 3-bath sheet (2021), 1 L for 12 rolls, 4 rolls a use: first developer 6:15 / 6:30 / 6:45, colour developer and blix 6:00 / 7:00 / 8:00 for the 1st, 2nd and 3rd use. Tetenal prefers one-shot. Push +1 → +2:00, +2 → +5:30, pull −1 → −2:00 (first developer only); pull −2 / −3: same time at 31 / 29 °C. Pushing wears the first developer faster: 500 ml does 4 rolls at +1, 3 at +2. Times run from pouring in to pouring in the next bath.',
         pushMode: 'table', pushAdd: 120, pullAdd: 120, pushPct: 30, pullPct: 25, pushTable: { '-1': 255, 1: 495, 2: 705 },
-        tempCoef: 10, reusePct: 0, reuseAdd: 15, reuseBatch: 4, colour: true, filmType: 'slide',
+        tempCoef: 10, reusePct: 0, reuseAdd: 15, reuseBatch: 4, capacity: 12, colour: true, filmType: 'slide',
         steps: [
-            { name: 'Pre-warm', bath: '', kind: 'prep', temp: 38, time: 120, agitation: [0, 0, 0], note: 'Warm water at 38 °C' },
-            { name: 'First developer', bath: '1', kind: 'dev', temp: 38, time: 375, agitation: [15, 30, 2], note: '38 ± 0.3 °C — the critical bath' },
-            { name: 'Wash', bath: '', kind: 'wash', temp: 36, tempMax: 39, time: 150, agitation: [0, 0, 0] },
-            { name: 'Colour developer', bath: '2', kind: 'chem', temp: 38, time: 360, agitation: [15, 30, 2], note: '38 ± 0.5 °C' },
-            { name: 'Blix', bath: '3', kind: 'chem', temp: 36, tempMax: 39, time: 360, agitation: [15, 30, 2] },
-            { name: 'Wash', bath: '', kind: 'wash', temp: 36, tempMax: 39, time: 240, agitation: [0, 0, 0] },
-            { name: 'Stabilizer', bath: '4', kind: 'chem', temp: 20, tempMax: 25, time: 60, agitation: [15, 0, 0], note: 'Room temperature' }
+            { name: 'Pre-warm', bath: '', kind: 'prep', temp: 37.5, tempMax: 38.5, time: 120, agitation: [0, 0, 0], note: 'Warm water at 38 °C' },
+            { name: 'First developer', bath: 'FD', kind: 'dev', temp: 38, time: 375, agitation: [15, 15, 1], note: '38 ± 0.3 °C — the critical bath' },
+            { name: 'Wash', bath: '', kind: 'wash', temp: 37.5, tempMax: 38.5, time: 150, agitation: [0, 0, 0] },
+            { name: 'Colour developer', bath: 'CD', kind: 'chem', temp: 38, time: 360, reuseAdd: 60, agitation: [15, 15, 1], note: '38 ± 0.3 °C' },
+            { name: 'Wash', bath: '', kind: 'wash', temp: 33, tempMax: 39, time: 150, agitation: [0, 0, 0] },
+            { name: 'Blix', bath: 'BX', kind: 'chem', temp: 33, tempMax: 39, time: 360, reuseAdd: 60, agitation: [15, 15, 1] },
+            { name: 'Wash', bath: '', kind: 'wash', temp: 33, tempMax: 39, time: 240, agitation: [0, 0, 0], note: 'Change the water every 30 s; the tank can be open' },
+            { name: 'Stabilizer', bath: 'STAB', kind: 'chem', temp: 20, tempMax: 39, time: 60, agitation: [15, 0, 0], note: 'Mixed with demineralised water' }
         ]
     },
     {

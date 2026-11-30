@@ -605,6 +605,13 @@ const STEP_NOTES = {
     'Room temperature': { uk: 'Кімнатна температура', de: 'Raumtemperatur' },
     'Optional: plain water': { uk: 'Необов’язково: чиста вода', de: 'Optional: klares Wasser' },
     'Kodak: 5–7 inversions every 30 s': { uk: 'Kodak: 5–7 перевертань кожні 30 с', de: 'Kodak: alle 30 s 5–7 Mal kippen' },
+    'Optional: water at the developer temperature': { uk: 'Необов’язково: вода температури проявника', de: 'Optional: Wasser mit Entwicklertemperatur' },
+    '102 °F; +2 °F without a water bath': { uk: '39 °C; без водяної бані на 1 °C тепліше', de: '39 °C; ohne Wasserbad 1 °C wärmer' },
+    'No extra time when reused': { uk: 'При повторному використанні час не додається', de: 'Bei Wiederverwendung keine Zusatzzeit' },
+    'Running water, or fill and empty the tank 7 times': { uk: 'Проточна вода, або 7 разів налий і злий', de: 'Fließendes Wasser oder die Dose 7-mal füllen und leeren' },
+    '38 ± 0.3 °C': { uk: '38 ± 0.3 °C', de: '38 ± 0,3 °C' },
+    'Change the water every 30 s; the tank can be open': { uk: 'Міняй воду кожні 30 с; бачок можна відкрити', de: 'Wasser alle 30 s wechseln; die Dose darf offen sein' },
+    'Mixed with demineralised water': { uk: 'Розведений на демінералізованій воді', de: 'Mit entmineralisiertem Wasser angesetzt' },
     'Ilford method: fill and invert 5, 10, 20 times': { uk: 'Метод Ilford: налий і переверни 5, 10, 20 разів', de: 'Ilford-Methode: füllen und 5, 10, 20 Mal kippen' }
 };
 
