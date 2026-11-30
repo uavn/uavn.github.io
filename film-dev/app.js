@@ -27,6 +27,21 @@ const PRESETS = [
         ]
     },
     {
+        id: 'jobo-c41',
+        name: 'JOBO C-41 (#9240)',
+        note: 'JOBO #9240 sheet (2022.10), rotary, 1 L per 16 rolls: developer 3:15 at 38.0 ± 0.3 °C; rolls 5–8 3:30, 9–12 3:45, 13–16 4:00; bleach 6:30 → 8:00 the same way (+30 s every 4 rolls). Times include 10 s drain. Working developer keeps 1 week. JOBO gives no push or temperature table: +30 s a stop and 15 %/°C are the usual C-41 starting points. In a hand tank agitate more than usual: the kit is made for rotation.',
+        pushMode: 'add', pushAdd: 30, pullAdd: 30, pushPct: 25, pullPct: 20, pushTable: {},
+        tempCoef: 15, reusePct: 0, reuseAdd: 15, reuseBatch: 4, colour: true,
+        steps: [
+            { name: 'Prewash', bath: '', kind: 'prep', temp: 38, time: 180, agitation: [0, 0, 0], note: '38 ± 1 °C water; no need to change it' },
+            { name: 'Developer', bath: 'N1', kind: 'dev', temp: 38, time: 195, agitation: [30, 15, 2], note: '38.0 ± 0.3 °C — pour it in quickly' },
+            { name: 'Bleach', bath: 'N2', kind: 'chem', temp: 35, tempMax: 41, time: 390, reuseAdd: 30, agitation: [30, 30, 2], note: '38 ± 3 °C' },
+            { name: 'Fixer', bath: 'N3', kind: 'chem', temp: 35, tempMax: 41, time: 260, agitation: [30, 30, 2], note: '38 ± 3 °C' },
+            { name: 'Wash', bath: '', kind: 'wash', temp: 24, tempMax: 41, time: 180, agitation: [0, 0, 0], note: 'Change the water every 30–45 s' },
+            { name: 'Stabilizer', bath: 'N4', kind: 'chem', temp: 24, tempMax: 26, time: 60, agitation: [0, 0, 0], note: 'JOBO: in a separate tray, no agitation; rinse anything it touches' }
+        ]
+    },
+    {
         id: 'cinestill-cs41',
         name: 'CineStill Cs41 (2-bath)',
         note: 'Developer 3:30 at 38.9 °C (102 °F); push/pull and lower temperatures from CineStill’s chart (95 °F 5:45, 90 °F 8:30, 85 °F 13:00). Add 2% for every roll already developed.',
@@ -399,7 +414,9 @@ function stepTime(recipe, step) {
     let t = Number(step.time) || 0;
 
     if (step.kind !== 'dev') {
-        return Math.round(t);
+        // Some kits lengthen other baths with use too (JOBO bleach: +30 s every 4 rolls).
+        const used = Math.max(0, settings.rollsUsed || 0);
+        return Math.round(t + (step.reuseAdd || 0) * Math.floor(used / Math.max(1, recipe.reuseBatch || 1)));
     }
 
     const stops = effectiveStops(recipe);
@@ -1566,6 +1583,7 @@ const Editor = {
                 tempMax: num('tempMax'),
                 time: Number.isFinite(time) && time > 0 ? Math.round(time) : 60,
                 agitation: [num('initial') || 0, num('every') || 0, num('count') || 0],
+                ...(old.reuseAdd && kind !== 'dev' ? { reuseAdd: old.reuseAdd } : {}),
                 note: get('note').value.trim()
             };
         });
