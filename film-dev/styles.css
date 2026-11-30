@@ -251,20 +251,10 @@ input[type='checkbox'] {
     line-height: 1.45;
 }
 
-/* Push / pull: direction and stops */
-
-.shot-row {
-    display: grid;
-    grid-template-columns: 2fr 3fr;
-    gap: 8px;
-}
-
-.decades.push-dir {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
+/* Push / pull: −3 … +3 stops */
 
 .decades.push-stops {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(7, minmax(0, 1fr));
 }
 
 .push-readout {

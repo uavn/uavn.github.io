@@ -132,7 +132,6 @@ const BLANK_RECIPE = {
 const DEFAULT_SETTINGS = {
     recipeId: 'kodak-c41',
     stops: 0,
-    pushDir: 'push',
     expiredDecades: 0,
     storage: 'room',
     devTemp: null,
@@ -188,6 +187,7 @@ if ((settings.v || 1) < 2) {
 settings.stops = Math.max(-3, Math.min(3, Math.round(settings.stops) || 0));
 delete settings.isoBox;
 delete settings.isoShot;
+delete settings.pushDir;
 let customRecipes = readJson(KEYS.recipes, []);
 let run = readJson(KEYS.run, null);
 
@@ -1120,9 +1120,7 @@ function renderSetup() {
     $('recipe-delete').disabled = isPreset(recipe.id) && !isOverridden(recipe.id);
     $('recipe-delete').title = isOverridden(recipe.id) ? 'Reset to the original preset' : 'Delete this process';
 
-    const dir = pushDir();
-    document.querySelectorAll('[data-dir]').forEach(button => button.classList.toggle('is-on', button.dataset.dir === dir));
-    document.querySelectorAll('[data-stops]').forEach(button => button.classList.toggle('is-on', Number(button.dataset.stops) === Math.abs(settings.stops)));
+    document.querySelectorAll('[data-stops]').forEach(button => button.classList.toggle('is-on', Number(button.dataset.stops) === settings.stops));
     const eff = effectiveStops(recipe);
     const lost = lostStops(recipe);
     const shot = settings.stops === 0 ? 'at box speed' : `${settings.stops > 0 ? 'pushed' : 'pulled'} ${fmtStops(settings.stops)}`;
@@ -1179,11 +1177,6 @@ function escapeHtml(text) {
     return String(text).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
 }
 
-/* ---------------------------------------------------------------- push/pull */
-
-// Which way the stop buttons count; at 0 stops it is just remembered.
-const pushDir = () => (settings.stops < 0 ? 'pull' : settings.stops > 0 ? 'push' : settings.pushDir === 'pull' ? 'pull' : 'push');
-
 /* ------------------------------------------------------------------- inputs */
 
 function setSettings(patch) {
@@ -1195,14 +1188,7 @@ function setSettings(patch) {
 function bindSetup() {
     $('recipe').addEventListener('change', event => setSettings({ recipeId: event.target.value, devTemp: null }));
 
-    document.querySelectorAll('[data-dir]').forEach(button => button.addEventListener('click', () => {
-        const n = Math.abs(settings.stops);
-        setSettings({ pushDir: button.dataset.dir, stops: button.dataset.dir === 'pull' ? -n : n });
-    }));
-    document.querySelectorAll('[data-stops]').forEach(button => button.addEventListener('click', () => {
-        const n = Number(button.dataset.stops);
-        setSettings({ stops: pushDir() === 'pull' ? -n : n });
-    }));
+    document.querySelectorAll('[data-stops]').forEach(button => button.addEventListener('click', () => setSettings({ stops: Number(button.dataset.stops) })));
     document.querySelectorAll('[data-decades]').forEach(button => button.addEventListener('click', () => setSettings({ expiredDecades: Number(button.dataset.decades) })));
     $('storage').addEventListener('change', event => setSettings({ storage: event.target.value }));
     $('rolls-used').addEventListener('change', event => setSettings({ rollsUsed: Math.max(0, parseInt(event.target.value, 10) || 0) }));
