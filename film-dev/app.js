@@ -1050,7 +1050,7 @@ function renderPlan() {
     const plan = run ? run.plan : buildPlan(recipe);
 
     $('steps').innerHTML = plan.map((step, i) => {
-        const changed = step.kind === 'dev' && step.time !== step.base;
+        const changed = step.time !== step.base;
         const state = !run ? '' : run.phase === 'done' || i < run.index || (i === run.index && run.phase === 'between') ? 'is-done' : i === run.index ? 'is-current' : '';
         const meta = [tempText(step), agitationText(step), stepNote(step.note)].filter(Boolean).join(' · ');
         return `<li class="frame ${state}">
