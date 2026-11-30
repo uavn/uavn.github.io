@@ -24,6 +24,7 @@ const AppRegistry = [
     { key: 'PhotoReel', title: 'Photo Reel', url: './photo-reel/index.html', width: 1280, height: 820, icon: 'bi-film', image: './resources/icons/photo-reel.webp', colors: ['#39ff88', '#0b5d2c'], dock: true },
     { key: 'FilmDev', title: 'Film Dev', url: './film-dev/index.html', width: 1180, height: 800, icon: 'bi-hourglass-split', image: './resources/icons/film-dev.webp', colors: ['#ff6b4a', '#7a1408'], dock: true },
     { key: 'Thumbnail', title: 'Thumbnail', url: './thumbnail/index.html', width: 1360, height: 860, icon: 'bi-image', image: './resources/icons/thumbnail.webp', colors: ['#ffd400', '#7a4b00'], dock: true },
+    { key: 'VideoTrack', title: 'Video Track', url: './video-track/index.html', width: 1360, height: 860, icon: 'bi-bullseye', colors: ['#5e5ce6', '#1c1a6b'], dock: true },
     { key: 'TabStash', title: 'TabStash', url: './tab-stash/index.html', width: 900, height: 700, icon: 'bi-window-stack', image: './resources/icons/tab-stash.webp', colors: ['#8e8e93', '#3a3a3c'], dock: true }
 ];
 

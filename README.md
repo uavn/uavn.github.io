@@ -133,6 +133,19 @@ A YouTube-style feed preview (dark, light and sidebar sizes) shows how the
 thumbnail reads when small. The project, its photos and LUTs are kept in the
 browser's IndexedDB, with undo and redo.
 
+## Video Track
+
+`/video-track` pins text, emoji, icons, graphics and pictures to something in a
+video so they move with it. Pause on the thing, pick it with a box and track
+forwards or backwards. The tracker matches a patch of the frame from frame to
+frame and drops jumps that don't fit the motion. When the target is hidden it
+carries on along its last path, and it follows the target out of the frame and
+back in. The Surface mode is for water, smoke or grass. Drag the dot to fix a
+frame by hand. Layers can also drift at a set speed and direction, with or
+without a target. Text, stickers and drawing tools come from Thumbnail. The
+export plays the video once in real time and records it with its sound, at the
+original size by default. Projects are kept in the browser's IndexedDB.
+
 ## Wallpapers
 
 Desktop wallpapers are CSS gradients with a pattern on top, defined in the
