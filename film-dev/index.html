@@ -17,8 +17,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="./styles.css?v=19" />
-<script src="./i18n.js?v=2" defer></script>
-<script src="./app.js?v=33" defer></script>
+<script src="./i18n.js?v=3" defer></script>
+<script src="./app.js?v=34" defer></script>
 </head>
 <body>
 <div class="film-edge film-edge--top"><span class="edge-print" id="edge-top"></span></div>
@@ -70,6 +70,7 @@
         <section class="section">
             <h3><span data-i18n="chemistry">Chemistry</span><img class="h-icon" src="./art/thermometer.webp" alt="" /></h3>
             <div class="field"><label for="rolls-used" data-i18n="rollsUsed" data-i18n-title="rollsUsedTitle">Rolls used</label><input type="number" id="rolls-used" min="0" max="200" step="1" /></div>
+            <div class="field" id="smooth-reuse-field"><label for="smooth-reuse" data-i18n="smoothReuse" data-i18n-title="smoothReuseTitle">Add time every roll</label><input type="checkbox" id="smooth-reuse" /></div>
             <p class="note note--warn" id="capacity-tip"></p>
         </section>
 

@@ -13,14 +13,14 @@ const PRESETS = [
     {
         id: 'kodak-c41',
         name: 'Kodak Flexicolor C-41',
-        note: 'Developer 3:15 at 37.8 °C (water bath 38.5 °C). Kodak Z-131 push starting points: +1 → 3:45, +2 → 4:15 (+30 s a stop). Reused kit: +2% developer time per roll already through it (common C-41 practice; Kodak gives no home-kit figure). Other baths 24–41 °C.',
+        note: 'Kodak Z-131, sink line / small tank: developer 3:15 at 37.8 ± 0.15 °C (water bath 38.5 °C); bleach and fixer 6:30, washes 3:15, stabilizer 1:30, all 24–41 °C. Push (Portra 400UC/800): +1 → 3:45, +2 → 4:15, other baths unchanged. Unreplenished, 1 L of developer does 3 rolls of 135-36 ISO 400+ (4 of ISO 100–200; 120: 2 / 3) and is then discarded: Kodak gives no extra time for reuse. Bleach, fixer and stabilizer last twice as many rolls.',
         pushMode: 'add', pushAdd: 30, pullAdd: 30, pushPct: 25, pullPct: 20, pushTable: {},
-        tempCoef: 15, reusePct: 2, reuseAdd: 0, colour: true,
+        tempCoef: 15, reusePct: 0, reuseAdd: 0, capacity: 3, colour: true,
         steps: [
             { name: 'Pre-warm', bath: '', kind: 'prep', temp: 38.5, time: 60, agitation: [0, 0, 0], note: 'Rinse the tank with warm water under the tap' },
             { name: 'Developer', bath: '1', kind: 'dev', temp: 37.8, time: 195, agitation: [30, 15, 2], note: 'Keep it at 37.8 °C — water bath 38.5 °C' },
             { name: 'Bleach', bath: '2', kind: 'chem', temp: 24, tempMax: 41, time: 390, agitation: [30, 30, 2] },
-            { name: 'Wash', bath: '', kind: 'wash', temp: 24, tempMax: 41, time: 90, agitation: [0, 0, 0] },
+            { name: 'Wash', bath: '', kind: 'wash', temp: 24, tempMax: 41, time: 195, agitation: [0, 0, 0] },
             { name: 'Fixer', bath: '3', kind: 'chem', temp: 24, tempMax: 41, time: 390, agitation: [30, 30, 3], note: '2–3 inversions' },
             { name: 'Wash', bath: '', kind: 'wash', temp: 24, tempMax: 41, time: 195, agitation: [0, 0, 0] },
             { name: 'Stabilizer', bath: '4', kind: 'chem', temp: 24, tempMax: 41, time: 90, agitation: [30, 0, 0], note: 'Agitate only the first 30 s' }
@@ -136,6 +136,7 @@ const DEFAULT_SETTINGS = {
     storage: 'room',
     devTemp: null,
     rollsUsed: 0,
+    smoothReuse: true,
     pauseMode: 'manual',
     pauseSeconds: 15,
     drainLead: 0,
@@ -417,14 +418,29 @@ function tempFactor(recipe, ref, actual) {
     return Math.pow(1 + coef, ref - actual);
 }
 
+// How many "batches" of extra time the chemistry has earned. Kits give it in
+// steps (JOBO: +15 s for rolls 5–8, 9–12, 13–16). Smooth mode adds a little
+// every roll instead, drawn so the first and the last roll of the kit's table
+// land exactly on the maker's times (JOBO developer: +3 s a roll, 3:15 → 4:00).
+function reuseBatches(recipe) {
+    const used = Math.max(0, settings.rollsUsed || 0);
+    const batch = Math.max(1, recipe.reuseBatch || 1);
+
+    if (!settings.smoothReuse || batch === 1) {
+        return Math.floor(used / batch);
+    }
+
+    const last = (recipe.capacity || 0) - 1;
+    return last >= batch ? used * Math.floor(last / batch) / last : used / batch;
+}
+
 // The time of one step after push/pull, temperature and reuse corrections.
 function stepTime(recipe, step) {
     let t = Number(step.time) || 0;
 
     if (step.kind !== 'dev') {
         // Some kits lengthen other baths with use too (JOBO bleach: +30 s every 4 rolls).
-        const used = Math.max(0, settings.rollsUsed || 0);
-        return Math.round(t + (step.reuseAdd || 0) * Math.floor(used / Math.max(1, recipe.reuseBatch || 1)));
+        return Math.round(t + (step.reuseAdd || 0) * reuseBatches(recipe));
     }
 
     const stops = effectiveStops(recipe);
@@ -446,7 +462,7 @@ function stepTime(recipe, step) {
     const rolls = Math.max(0, settings.rollsUsed || 0);
     t *= 1 + ((recipe.reusePct || 0) / 100) * rolls;
     // Seconds are added per batch of rolls (Tetenal: +15 s every 4 films).
-    t += (recipe.reuseAdd || 0) * Math.floor(rolls / Math.max(1, recipe.reuseBatch || 1));
+    t += (recipe.reuseAdd || 0) * reuseBatches(recipe);
 
     return Math.max(5, Math.round(t));
 }
@@ -568,8 +584,38 @@ function announce(type, step, extra) {
 /* ---------------------------------------------------------------- wake lock */
 
 let wakeLock = null;
+let awakeVideo = null;
+
+// Fallback for phones without a working Wake Lock (older iOS, the iOS home-screen
+// app before 18.4, a framed page): a tiny silent video playing on a loop keeps
+// the screen on, the same trick NoSleep.js uses.
+function awakeVideoOn(on) {
+    if (!on) {
+        awakeVideo?.pause();
+        return;
+    }
+
+    if (!awakeVideo) {
+        awakeVideo = document.createElement('video');
+        awakeVideo.src = './art/awake.mp4';
+        awakeVideo.muted = true;
+        awakeVideo.loop = true;
+        awakeVideo.playsInline = true;
+        awakeVideo.setAttribute('muted', '');
+        awakeVideo.setAttribute('playsinline', '');
+        awakeVideo.setAttribute('aria-hidden', 'true');
+        awakeVideo.style.cssText = 'position:fixed;left:0;bottom:0;width:1px;height:1px;opacity:0.01;pointer-events:none;';
+        document.body.append(awakeVideo);
+    }
+
+    awakeVideo.play().catch(() => {});
+}
 
 async function keepAwake(on) {
+    if (!on) {
+        awakeVideoOn(false);
+    }
+
     try {
         if (on && !wakeLock && 'wakeLock' in navigator) {
             wakeLock = await navigator.wakeLock.request('screen');
@@ -579,7 +625,15 @@ async function keepAwake(on) {
             wakeLock = null;
         }
     } catch (error) {
-        // Not available (or the page is hidden); the timer still works.
+        // Not allowed here (or the page is hidden); the video below takes over.
+    }
+
+    // iOS home-screen apps before 18.4 hand out a lock that does nothing, so
+    // iPhones and iPads always get the video too.
+    const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+    if (on && (!wakeLock || ios)) {
+        awakeVideoOn(true);
     }
 }
 
@@ -1138,6 +1192,8 @@ function renderSetup() {
     const dev = recipe.steps.find(step => step.kind === 'dev');
 
     $('rolls-used').value = settings.rollsUsed;
+    $('smooth-reuse').checked = settings.smoothReuse;
+    $('smooth-reuse-field').hidden = !((recipe.reuseBatch || 1) > 1 && (recipe.reuseAdd || recipe.steps.some(step => step.reuseAdd)));
     $('capacity-tip').textContent = overCapacity(recipe) ? t('capacityTip', settings.rollsUsed, recipe.capacity) : '';
 
 
@@ -1177,6 +1233,7 @@ function bindSetup() {
     document.querySelectorAll('[data-decades]').forEach(button => button.addEventListener('click', () => setSettings({ expiredDecades: Number(button.dataset.decades) })));
     $('storage').addEventListener('change', event => setSettings({ storage: event.target.value }));
     $('rolls-used').addEventListener('change', event => setSettings({ rollsUsed: Math.max(0, parseInt(event.target.value, 10) || 0) }));
+    $('smooth-reuse').addEventListener('change', event => setSettings({ smoothReuse: event.target.checked }));
 
     document.querySelectorAll('input[name="pause"]').forEach(radio => radio.addEventListener('change', () => setSettings({ pauseMode: radio.value })));
     $('pause-seconds').addEventListener('change', event => setSettings({ pauseSeconds: Math.max(0, parseInt(event.target.value, 10) || 0) }));

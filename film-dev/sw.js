@@ -1,5 +1,5 @@
 // Offline support: network first (so updates arrive), cache as fallback.
-const CACHE = 'film-dev-v7';
+const CACHE = 'film-dev-v8';
 
 self.addEventListener('install', (event) => {
     event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll([
@@ -9,7 +9,7 @@ self.addEventListener('install', (event) => {
         './art/tank.webp', './art/pour.webp', './art/drain.webp', './art/wash.webp',
         './art/thermometer.webp', './art/developer.webp', './art/bleach.webp', './art/fixer.webp',
         './art/stabilizer.webp', './art/drying.webp', './art/loading.webp', './art/canister.webp',
-        './art/stopwatch.webp',
+        './art/stopwatch.webp', './art/awake.mp4',
     ])).then(() => self.skipWaiting()));
 });
 
