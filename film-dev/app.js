@@ -175,7 +175,7 @@ function writeJson(key, value) {
     }
 }
 
-let settings = { ...DEFAULT_SETTINGS, ...readJson(KEYS.settings, {}) };
+let settings = { ...DEFAULT_SETTINGS, voiceLang: guessLang(), ...readJson(KEYS.settings, {}) };
 // The developer always runs at the process temperature.
 settings.devTemp = null;
 
@@ -261,11 +261,11 @@ function agitationText(step) {
     const parts = [];
 
     if (initial) {
-        parts.push(`${initial} s agitate`);
+        parts.push(t('agitText', initial));
     }
 
     if (every && count) {
-        parts.push(`${parts.length ? 'then ' : ''}${count}× with ${every} s rest`);
+        parts.push(t('invertText', count, every, parts.length > 0));
     }
 
     return parts.join(', ');
@@ -309,23 +309,23 @@ function nonStandard(recipe) {
     const eff = effectiveStops(recipe);
 
     if (settings.stops !== 0) {
-        items.push(`${settings.stops > 0 ? 'Shot pushed' : 'Shot pulled'} ${fmtStops(settings.stops)}`);
+        items.push(t('nsShot', settings.stops > 0, fmtStops(settings.stops)));
     }
 
     if (settings.expiredDecades > 0) {
-        items.push(`Expired ${settings.expiredDecades * 10} y`);
+        items.push(t('nsExpired', settings.expiredDecades * 10));
     }
 
     if (eff !== 0) {
-        items.push(`Develop ${eff > 0 ? 'push' : 'pull'} ${fmtStops(eff)}`);
+        items.push(t('develop', eff > 0, fmtStops(eff)));
     }
 
     if (dev && Number.isFinite(settings.devTemp) && Math.abs(settings.devTemp - dev.temp) >= 0.1) {
-        items.push(`Developer at ${settings.devTemp} °C (not ${dev.temp})`);
+        items.push(t('nsDevTemp', settings.devTemp, dev.temp));
     }
 
     if (settings.rollsUsed > 0 && (recipe.reusePct || recipe.reuseAdd)) {
-        items.push(`Chemistry reused · ${settings.rollsUsed} roll${settings.rollsUsed === 1 ? '' : 's'}`);
+        items.push(t('nsReused', settings.rollsUsed));
     }
 
     return items;
@@ -335,7 +335,7 @@ function renderNonStandard() {
     const items = nonStandard(currentRecipe());
     const box = $('nonstd');
     box.hidden = !items.length || run?.phase === 'done';
-    box.innerHTML = items.length ? `<b>⚠ Non-standard</b> ${items.map(escapeHtml).join(' · ')}` : '';
+    box.innerHTML = items.length ? `<b>${escapeHtml(t('nsBadge'))}</b> ${items.map(escapeHtml).join(' · ')}` : '';
 }
 
 /* -------------------------------------------------------------- calculation */
@@ -487,31 +487,6 @@ function stepEvents(plan, index, T) {
 
 /* ------------------------------------------------------------ voice + beeps */
 
-const PHRASES = {
-    en: {
-        pour: s => (s.kind === 'wash' ? 'Fill with water' : s.kind === 'prep' ? `${s.name}` : `Pour in ${s.name}${s.agitation?.[0] ? ' and agitate' : ''}`),
-        agitate: () => 'Agitate',
-        rest: () => 'Rest',
-        invert: n => `Invert ${n} ${n === 1 ? 'time' : 'times'}`,
-        prep: s => `Next: ${s.name}. Get it ready.`,
-        drainSoon: () => 'Get ready to drain',
-        end: () => 'Drain now.',
-        endWait: () => 'Drain now. Press next when the tank is empty.',
-        finish: () => 'Drain now. All done — hang the film to dry.'
-    },
-    uk: {
-        pour: s => (s.kind === 'wash' ? 'Заливай воду' : s.kind === 'prep' ? `${s.name}` : `Заливай ${s.name}${s.agitation?.[0] ? ' і крути' : ''}`),
-        agitate: () => 'Крути',
-        rest: () => 'Стоп',
-        invert: n => `Переверни ${n} ${n === 1 ? 'раз' : n < 5 ? 'рази' : 'разів'}`,
-        prep: s => `Далі ${s.name}. Готуй.`,
-        drainSoon: () => 'Готуйся зливати',
-        end: () => 'Зливай.',
-        endWait: () => 'Зливай. Тисни далі, коли зіллєш.',
-        finish: () => 'Зливай. Все готово — вішай плівку сушитись.'
-    }
-};
-
 let audio = null;
 
 function unlockAudio() {
@@ -558,7 +533,7 @@ function speak(text) {
         return;
     }
 
-    const lang = settings.voiceLang === 'uk' ? 'uk-UA' : 'en-US';
+    const lang = LANGS[settings.voiceLang] || LANGS.en;
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = lang;
     const voice = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2)));
@@ -572,10 +547,11 @@ function speak(text) {
 }
 
 function announce(type, step, extra) {
-    const phrases = PHRASES[settings.voiceLang] || PHRASES.en;
+    const phrases = t('voice_');
+    const arg = type === 'invert' ? extra : step && { ...step, label: stepName(step.name) };
     BEEPS[type]?.(extra);
     // Let the beep land first.
-    setTimeout(() => speak(phrases[type]?.(type === 'invert' ? extra : step)), settings.beeps ? 350 : 0);
+    setTimeout(() => speak(phrases[type]?.(arg)), settings.beeps ? 350 : 0);
 
     if (navigator.vibrate) {
         navigator.vibrate(['end', 'endWait', 'finish'].includes(type) ? [200, 100, 200] : 120);
@@ -631,7 +607,7 @@ function requestStart() {
     unlockAudio();
     const dev = buildPlan(recipe).find(step => step.kind === 'dev');
     $('confirm-list').innerHTML = items.map(item => `<li>${escapeHtml(item)}</li>`).join('');
-    $('confirm-time').textContent = dev && dev.time !== dev.base ? `${dev.name}: ${fmt(dev.time)} instead of ${fmt(dev.base)}` : '';
+    $('confirm-time').textContent = dev && dev.time !== dev.base ? t('insteadOf', stepName(dev.name), fmt(dev.time), fmt(dev.base)) : '';
     $('confirm').showModal();
     $('confirm-start').focus();
 }
@@ -658,7 +634,7 @@ function startRun() {
     const items = nonStandard(recipe);
 
     if (items.length) {
-        speak(settings.voiceLang === 'uk' ? `Увага, нестандартна проявка: ${items.join(', ')}.` : `Heads up, non-standard run: ${items.join(', ')}.`);
+        speak(t('voice_').headsUp(items.join(', ')));
     }
 }
 
@@ -790,43 +766,43 @@ function currentAction(step, T, e, events) {
     const soon = events.find(ev => ev.type === 'drainSoon');
 
     if (soon && e >= soon.at) {
-        return { text: 'Get ready to drain', cls: 'is-wait' };
+        return { text: t('getReadyDrain'), cls: 'is-wait' };
     }
 
     const agitate = events.find(ev => ev.type === 'agitate');
 
     if (agitate && e < agitate.until) {
-        return { text: 'Agitate', cls: 'is-alert' };
+        return { text: t('agitate'), cls: 'is-alert' };
     }
 
     const invert = events.find(ev => ev.type === 'invert' && e >= ev.at && e < ev.until);
 
     if (invert) {
-        return { text: `Invert ×${invert.count}`, cls: 'is-alert' };
+        return { text: t('invertX', invert.count), cls: 'is-alert' };
     }
 
     if (step.kind === 'wash') {
-        return { text: 'Washing', cls: '' };
+        return { text: t('washing'), cls: '' };
     }
 
     if (step.kind === 'prep') {
-        return { text: step.name, cls: '' };
+        return { text: stepName(step.name), cls: '' };
     }
 
-    return { text: 'Rest', cls: '' };
+    return { text: t('rest'), cls: '' };
 }
 
 function nextText(step, T, e, events) {
     const agitate = events.find(ev => ev.type === 'agitate');
 
     if (agitate && e < agitate.until) {
-        return `Keep agitating · ${fmt(Math.ceil(agitate.until - e))} left`;
+        return t('keepAgitating', fmt(Math.ceil(agitate.until - e)));
     }
 
     const inverting = events.find(ev => ev.type === 'invert' && e >= ev.at && e < ev.until);
 
     if (inverting) {
-        return `${Math.ceil(inverting.until - e)} s, then stand for ${step.agitation[1]} s`;
+        return t('thenStand', Math.ceil(inverting.until - e), step.agitation[1]);
     }
 
     const upcoming = events.find(ev => ev.at > e && ['invert', 'end', 'agitate'].includes(ev.type));
@@ -840,9 +816,9 @@ function nextText(step, T, e, events) {
 
     switch (upcoming.type) {
         case 'invert':
-            return `Invert ×${upcoming.count} in ${left}`;
+            return t('invertIn', upcoming.count, left);
         default:
-            return following ? `Drain in ${left}, then ${following.name}${following.bath ? ` (bath ${following.bath})` : ''}` : `Drain in ${left} — last step`;
+            return following ? t('drainThen', left, stepName(following.name), following.bath) : t('drainLast', left);
     }
 }
 
@@ -924,13 +900,13 @@ function renderClock() {
         const plan = buildPlan(currentRecipe());
         label.textContent = currentRecipe().name;
         time.textContent = fmt(plan.reduce((sum, step) => sum + step.time, 0));
-        action.textContent = 'Ready';
+        action.textContent = t('ready');
         action.className = 'action';
-        next.textContent = `${plan.length} steps · develop ${effectiveStops(currentRecipe()) === 0 ? 'normally' : fmtStops(effectiveStops(currentRecipe()))}`;
-        hint.textContent = 'Space starts, pauses and moves to the next step.';
+        next.textContent = t('summary', plan.length, effectiveStops(currentRecipe()) === 0 ? '' : fmtStops(effectiveStops(currentRecipe())));
+        hint.textContent = t('hintSpace');
         setProgress(0);
         drawMarks([], 1);
-        setTank('extra', null, { art: 'loading', caption: 'Load the reel in the dark, close the lid' });
+        setTank('extra', null, { art: 'loading', caption: t('loadReel') });
         return;
     }
 
@@ -941,54 +917,54 @@ function renderClock() {
 
     if (draining && run.phase !== 'step') {
         const done = run.plan[run.index];
-        label.textContent = `${run.index + 1}/${run.plan.length} · ${done.name}${done.bath ? ` · bath ${done.bath}` : ''}`;
+        label.textContent = `${run.index + 1}/${run.plan.length} · ${stepName(done.name)}${done.bath ? ` · ${t('bath')} ${done.bath}` : ''}`;
         time.textContent = '0:00';
-        action.textContent = 'Drain';
+        action.textContent = t('drain');
         action.className = 'action is-drain is-alert';
-        next.textContent = run.phase === 'done' ? 'Last step — then hang the film to dry'
-            : run.betweenEndsAt ? `Next: ${run.plan[run.index + 1].name} in ${fmt(Math.ceil((run.betweenEndsAt - (run.pausedAt ?? now())) / 1000))}`
-            : `Next: ${run.plan[run.index + 1].name} — press Next when the tank is empty`;
+        next.textContent = run.phase === 'done' ? t('lastStep')
+            : run.betweenEndsAt ? t('nextIn', stepName(run.plan[run.index + 1].name), fmt(Math.ceil((run.betweenEndsAt - (run.pausedAt ?? now())) / 1000)))
+            : t('nextPress', stepName(run.plan[run.index + 1].name));
         hint.textContent = '';
         setProgress(1);
         drawMarks([], 1);
-        setTank('drain', done, { caption: 'Pour it out' });
+        setTank('drain', done, { caption: t('pourItOut') });
         return;
     }
 
     if (run.phase === 'done') {
-        label.textContent = 'Done';
+        label.textContent = t('done');
         time.textContent = '0:00';
-        action.textContent = 'Hang to dry';
+        action.textContent = t('hangToDry');
         action.className = 'action';
-        next.textContent = `${run.recipe} · finished`;
+        next.textContent = t('finished', run.recipe);
         hint.textContent = '';
         setProgress(1);
         drawMarks([], 1);
-        setTank('extra', null, { art: 'drying', caption: 'Hang it to dry' });
+        setTank('extra', null, { art: 'drying', caption: t('hangItToDry') });
         return;
     }
 
     if (run.phase === 'between') {
         const following = run.plan[run.index + 1];
-        label.textContent = `Next · step ${run.index + 2} of ${run.plan.length}`;
-        action.textContent = `Pour ${following.name}${following.bath ? ` · bath ${following.bath}` : ''}`;
+        label.textContent = t('nextOf', run.index + 2, run.plan.length);
+        action.textContent = `${t('pour', stepName(following.name))}${following.bath ? ` · ${t('bath')} ${following.bath}` : ''}`;
         action.className = 'action is-wait';
 
         if (run.betweenEndsAt) {
             const left = ((run.pausedAt ?? now()) - run.betweenEndsAt) / -1000;
             time.textContent = fmt(Math.ceil(left));
-            next.textContent = run.pausedAt ? 'Paused' : `Starts by itself in ${fmt(Math.ceil(left))} — or press Next`;
+            next.textContent = run.pausedAt ? t('paused') : t('startsIn', fmt(Math.ceil(left)));
             setProgress(1 - left / Math.max(1, settings.pauseSeconds));
         } else {
             time.textContent = fmt(following.time);
-            next.textContent = `${tempText(following)} · press Next as you start pouring`;
+            next.textContent = t('pressNextPouring', tempText(following));
             setProgress(0);
         }
 
-        hint.textContent = following.note || '';
+        hint.textContent = stepNote(following.note);
         drawMarks([], 1);
         const art = stepArt(following);
-        setTank(art === 'wash' ? 'wash' : 'extra', following, { art: art === 'wash' ? null : art, caption: following.kind === 'wash' ? 'Get the water ready' : `Get bath ${following.bath || ''} ready`.trim() });
+        setTank(art === 'wash' ? 'wash' : 'extra', following, { art: art === 'wash' ? null : art, caption: following.kind === 'wash' ? t('getWater') : t('getBath', following.bath || '') });
         return;
     }
 
@@ -997,29 +973,29 @@ function renderClock() {
     const events = stepEvents(run.plan, run.index, T);
     const current = currentAction(step, T, e, events);
 
-    label.textContent = `${run.index + 1}/${run.plan.length} · ${step.name}${step.bath ? ` · bath ${step.bath}` : ''}`;
+    label.textContent = `${run.index + 1}/${run.plan.length} · ${stepName(step.name)}${step.bath ? ` · ${t('bath')} ${step.bath}` : ''}`;
     time.textContent = fmt(Math.ceil(T - e));
-    action.textContent = run.pausedAt ? 'Paused' : current.text;
+    action.textContent = run.pausedAt ? t('paused') : current.text;
     action.className = `action ${run.pausedAt ? 'is-wait' : current.cls}`;
     next.textContent = nextText(step, T, e, events);
-    hint.textContent = [tempText(step), step.note].filter(Boolean).join(' · ');
+    hint.textContent = [tempText(step), stepNote(step.note)].filter(Boolean).join(' · ');
     setProgress(e / T);
     drawMarks(events, T);
 
     const agitate = events.find(ev => ev.type === 'agitate');
     const invert = events.find(ev => ev.type === 'invert' && e >= ev.at && e < ev.until);
-    const each = `${INVERT_SECONDS} s each`;
+    const each = t('eachSec', INVERT_SECONDS);
 
     if (step.kind === 'wash' || step.kind === 'prep') {
-        setTank('wash', step, { caption: step.kind === 'wash' ? 'Fresh water through the tank' : step.name });
+        setTank('wash', step, { caption: step.kind === 'wash' ? t('freshWater') : stepName(step.name) });
     } else if (e < 4) {
-        setTank('pour', step, { caption: 'Pour in' });
+        setTank('pour', step, { caption: t('pourIn') });
     } else if (agitate && e < agitate.until) {
-        setTank('agitate', step, { caption: `Keep inverting · ${each}` });
+        setTank('agitate', step, { caption: t('keepInverting', each) });
     } else if (invert) {
-        setTank('invert', step, { key: invert.at, count: invert.count, caption: `Invert ×${invert.count} · ${each}` });
+        setTank('invert', step, { key: invert.at, count: invert.count, caption: t('invertEach', invert.count, each) });
     } else {
-        setTank('rest', step, { caption: 'Stand still' });
+        setTank('rest', step, { caption: t('standStill') });
     }
 }
 
@@ -1030,9 +1006,9 @@ function renderControls() {
     $('q-voice').classList.toggle('is-on', settings.voice);
     $('q-beeps').classList.toggle('is-on', settings.beeps);
     $('start').hidden = running;
-    $('start').innerHTML = run && run.phase === 'done' ? '<i class="bi bi-arrow-repeat"></i> Start again' : '<i class="bi bi-play-fill"></i> Start';
+    $('start').innerHTML = run && run.phase === 'done' ? `<i class="bi bi-arrow-repeat"></i> ${t('startAgain')}` : `<i class="bi bi-play-fill"></i> ${t('start')}`;
     $('pause').hidden = !running;
-    $('pause').innerHTML = run?.pausedAt ? '<i class="bi bi-play-fill"></i> Resume' : '<i class="bi bi-pause-fill"></i> Pause';
+    $('pause').innerHTML = run?.pausedAt ? `<i class="bi bi-play-fill"></i> ${t('resume')}` : `<i class="bi bi-pause-fill"></i> ${t('pause')}`;
     $('go-next').hidden = !(running && run.phase === 'between');
     $('plus10').hidden = !(running && run.phase === 'step');
     $('skip').hidden = !(running && run.phase === 'step');
@@ -1076,11 +1052,11 @@ function renderPlan() {
     $('steps').innerHTML = plan.map((step, i) => {
         const changed = step.kind === 'dev' && step.time !== step.base;
         const state = !run ? '' : run.phase === 'done' || i < run.index || (i === run.index && run.phase === 'between') ? 'is-done' : i === run.index ? 'is-current' : '';
-        const meta = [tempText(step), agitationText(step), step.note].filter(Boolean).join(' · ');
+        const meta = [tempText(step), agitationText(step), stepNote(step.note)].filter(Boolean).join(' · ');
         return `<li class="frame ${state}">
             <span class="frame-no">▸${i + 1}</span>
-            ${step.bath ? `<span class="frame-bath">BATH ${escapeHtml(step.bath)}</span>` : ''}
-            <div class="frame-name">${escapeHtml(step.name)}</div>
+            ${step.bath ? `<span class="frame-bath">${escapeHtml(t('bath').toUpperCase())} ${escapeHtml(step.bath)}</span>` : ''}
+            <div class="frame-name">${escapeHtml(stepName(step.name))}</div>
             <div class="frame-time">${changed ? `<s>${fmt(step.base)}</s> <span class="changed">${fmt(step.time)}</span>` : fmt(step.time)}</div>
             <div class="frame-meta">${escapeHtml(meta)}</div>
             <img class="frame-icon" src="./art/${stepArt(step)}.webp" alt="" loading="lazy" />
@@ -1110,40 +1086,41 @@ function renderPlan() {
 }
 
 function renderSetup() {
+    applyStaticText();
     const recipes = allRecipes();
     const select = $('recipe');
-    select.innerHTML = recipes.map(item => `<option value="${escapeHtml(item.id)}">${escapeHtml(item.name)}${isOverridden(item.id) ? ' (edited)' : ''}</option>`).join('');
+    select.innerHTML = recipes.map(item => `<option value="${escapeHtml(item.id)}">${escapeHtml(item.name)}${isOverridden(item.id) ? t('edited') : ''}</option>`).join('');
     select.value = currentRecipe().id;
 
     const recipe = currentRecipe();
     $('recipe-note').textContent = recipe.note || '';
     $('recipe-delete').disabled = isPreset(recipe.id) && !isOverridden(recipe.id);
-    $('recipe-delete').title = isOverridden(recipe.id) ? 'Reset to the original preset' : 'Delete this process';
+    $('recipe-delete').title = isOverridden(recipe.id) ? t('resetPreset') : t('deleteProcess');
 
     document.querySelectorAll('[data-stops]').forEach(button => button.classList.toggle('is-on', Number(button.dataset.stops) === settings.stops));
     const eff = effectiveStops(recipe);
     const lost = lostStops(recipe);
-    const shot = settings.stops === 0 ? 'at box speed' : `${settings.stops > 0 ? 'pushed' : 'pulled'} ${fmtStops(settings.stops)}`;
-    $('stops-out').textContent = eff === 0 ? 'Develop normally' : `Develop ${eff > 0 ? 'push' : 'pull'} ${fmtStops(eff)}`;
+    const shot = settings.stops === 0 ? t('shotAtBox') : t(settings.stops > 0 ? 'shotPushed' : 'shotPulled', fmtStops(settings.stops));
+    $('stops-out').textContent = eff === 0 ? t('developNormally') : t('develop', eff > 0, fmtStops(eff));
 
     if (lost > 0) {
-        $('stops-note').textContent = `${settings.expiredDecades * 10} years out (${STORAGE[settings.storage].label.toLowerCase()}): lost ≈ ${fmtStops(lost).slice(1)} ${lost > 1 ? 'stops' : 'stop'} of speed. Shot ${shot}.`;
+        $('stops-note').textContent = t('expiredNote', settings.expiredDecades * 10, t('storage')[settings.storage], fmtStops(lost).slice(1), shot);
     } else {
-        $('stops-note').textContent = `Shot ${shot}`;
+        $('stops-note').textContent = t('shotNote', shot);
     }
 
     const tips = [];
 
     if (lost > 0 && eff !== 0) {
-        tips.push(`To develop normally, rate it ${fmtStops(lost).slice(1)} ${lost > 1 ? 'stops' : 'stop'} below box speed.`);
+        tips.push(t('tipRate', fmtStops(lost).slice(1)));
     }
 
     if (lost > 0 && eff > 0) {
-        tips.push('Pushing old film also develops its base fog: expect flat, grainy shadows.');
+        tips.push(t('tipPushOld'));
     }
 
     if (lost > 0 && filmType(recipe) === 'slide') {
-        tips.push('Slide film: go easy on extra exposure — overexposed slides wash out.');
+        tips.push(t('tipSlide'));
     }
 
     $('expired-tip').textContent = tips.join(' ');
@@ -1206,12 +1183,12 @@ function bindSetup() {
         setSettings({ voice: event.target.checked });
 
         if (event.target.checked) {
-            speak(settings.voiceLang === 'uk' ? 'Голос увімкнено' : 'Voice on');
+            speak(t('voice_').voiceOn());
         }
     });
     $('voice-lang').addEventListener('change', event => {
         setSettings({ voiceLang: event.target.value });
-        speak(settings.voiceLang === 'uk' ? 'Крути' : 'Agitate');
+        speak(t('voice_').voiceOn());
     });
     $('beeps').addEventListener('change', event => {
         unlockAudio();
@@ -1220,8 +1197,8 @@ function bindSetup() {
     });
 
     $('recipe-edit').addEventListener('click', () => Editor.open(currentRecipe(), false));
-    $('recipe-copy').addEventListener('click', () => Editor.open({ ...structuredClone(currentRecipe()), name: `${currentRecipe().name} (copy)` }, true));
-    $('recipe-new').addEventListener('click', () => Editor.open(structuredClone(BLANK_RECIPE), true));
+    $('recipe-copy').addEventListener('click', () => Editor.open({ ...structuredClone(currentRecipe()), name: `${currentRecipe().name}${t('copySuffix')}` }, true));
+    $('recipe-new').addEventListener('click', () => Editor.open({ ...structuredClone(BLANK_RECIPE), name: t('myProcess') }, true));
     $('recipe-delete').addEventListener('click', () => {
         const recipe = currentRecipe();
         const button = $('recipe-delete');
@@ -1229,7 +1206,7 @@ function bindSetup() {
         // Two clicks, no dialog: the first one arms it.
         if (!button.dataset.armed) {
             button.dataset.armed = '1';
-            button.innerHTML = isOverridden(recipe.id) ? 'Reset?' : 'Delete?';
+            button.innerHTML = isOverridden(recipe.id) ? t('resetQ') : t('deleteQ');
             setTimeout(() => {
                 delete button.dataset.armed;
                 button.innerHTML = '<i class="bi bi-trash3"></i>';
@@ -1269,16 +1246,16 @@ function bindSetup() {
 
         if (run.phase !== 'done' && !button.dataset.armed) {
             button.dataset.armed = '1';
-            button.innerHTML = '<i class="bi bi-stop-fill"></i> Stop the run?';
+            button.innerHTML = `<i class="bi bi-stop-fill"></i> ${t('stopConfirm')}`;
             setTimeout(() => {
                 delete button.dataset.armed;
-                button.innerHTML = '<i class="bi bi-stop-fill"></i> Stop';
+                button.innerHTML = `<i class="bi bi-stop-fill"></i> <span data-i18n="stop">${t('stop')}</span>`;
             }, 3000);
             return;
         }
 
         delete button.dataset.armed;
-        button.innerHTML = '<i class="bi bi-stop-fill"></i> Stop';
+        button.innerHTML = `<i class="bi bi-stop-fill"></i> <span data-i18n="stop">${t('stop')}</span>`;
         stopRun();
     });
 
@@ -1431,7 +1408,7 @@ const Editor = {
         $('ed-save').addEventListener('click', () => this.save());
         $('ed-add-step').addEventListener('click', () => {
             this.readSteps();
-            this.recipe.steps.push({ name: 'New step', bath: '', kind: 'chem', temp: 20, time: 60, agitation: [30, 30, 2] });
+            this.recipe.steps.push({ name: t('newStep'), bath: '', kind: 'chem', temp: 20, time: 60, agitation: [30, 30, 2] });
             this.renderSteps();
         });
         $('ed-steps').addEventListener('click', event => {

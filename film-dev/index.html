@@ -16,8 +16,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-<link rel="stylesheet" href="./styles.css?v=18" />
-<script src="./app.js?v=30" defer></script>
+<link rel="stylesheet" href="./styles.css?v=19" />
+<script src="./i18n.js?v=1" defer></script>
+<script src="./app.js?v=31" defer></script>
 </head>
 <body>
 <div class="film-edge film-edge--top"><span class="edge-print" id="edge-top"></span></div>
@@ -25,22 +26,22 @@
 <div class="app">
     <aside class="panel setup">
         <section class="section">
-            <h3>Process</h3>
-            <div class="row"><select id="recipe" aria-label="Process"></select></div>
+            <h3 data-i18n="process">Process</h3>
+            <div class="row"><select id="recipe" aria-label="Process" data-i18n-aria="process"></select></div>
             <div class="row row--buttons">
-                <button type="button" class="btn btn--mini" id="recipe-edit"><i class="bi bi-pencil"></i> Edit</button>
-                <button type="button" class="btn btn--mini" id="recipe-copy"><i class="bi bi-copy"></i> Duplicate</button>
-                <button type="button" class="btn btn--mini" id="recipe-new"><i class="bi bi-plus-lg"></i> New</button>
+                <button type="button" class="btn btn--mini" id="recipe-edit"><i class="bi bi-pencil"></i> <span data-i18n="edit">Edit</span></button>
+                <button type="button" class="btn btn--mini" id="recipe-copy"><i class="bi bi-copy"></i> <span data-i18n="duplicate">Duplicate</span></button>
+                <button type="button" class="btn btn--mini" id="recipe-new"><i class="bi bi-plus-lg"></i> <span data-i18n="new">New</span></button>
                 <button type="button" class="btn btn--mini btn--danger" id="recipe-delete" title="Delete this process"><i class="bi bi-trash3"></i></button>
             </div>
             <p class="note" id="recipe-note"></p>
         </section>
 
         <section class="section">
-            <h3><span>Film</span><img class="h-icon" src="./art/canister.webp" alt="" /></h3>
+            <h3><span data-i18n="film">Film</span><img class="h-icon" src="./art/canister.webp" alt="" /></h3>
             <div class="field field--stack">
-                <label>Push / pull</label>
-                <div class="decades push-stops" role="group" aria-label="Push or pull, stops">
+                <label data-i18n="pushPull">Push / pull</label>
+                <div class="decades push-stops" role="group" aria-label="Push or pull, stops" data-i18n-aria="pushPullAria">
                     <button type="button" class="btn btn--mini" data-stops="-3">−3</button>
                     <button type="button" class="btn btn--mini" data-stops="-2">−2</button>
                     <button type="button" class="btn btn--mini" data-stops="-1">−1</button>
@@ -51,8 +52,8 @@
                 </div>
             </div>
             <div class="field field--stack">
-                <label>Expired</label>
-                <div class="decades" role="group" aria-label="Years past the date">
+                <label data-i18n="expired">Expired</label>
+                <div class="decades" role="group" aria-label="Years past the date" data-i18n-aria="expiredAria">
                     <button type="button" class="btn btn--mini" data-decades="0">Fresh</button>
                     <button type="button" class="btn btn--mini" data-decades="1">10 y</button>
                     <button type="button" class="btn btn--mini" data-decades="2">20 y</button>
@@ -61,37 +62,38 @@
                     <button type="button" class="btn btn--mini" data-decades="5">50 y</button>
                 </div>
             </div>
-            <div class="field"><label for="storage">Stored</label><select id="storage"><option value="frozen">Frozen</option><option value="fridge">Fridge</option><option value="room">Room temperature</option><option value="hot">Hot / unknown</option></select></div>
+            <div class="field"><label for="storage" data-i18n="stored">Stored</label><select id="storage"><option value="frozen">Frozen</option><option value="fridge">Fridge</option><option value="room">Room temperature</option><option value="hot">Hot / unknown</option></select></div>
             <div class="push-readout"><span id="stops-out"></span><span class="note" id="stops-note"></span></div>
             <p class="note note--warn" id="expired-tip"></p>
         </section>
 
         <section class="section">
-            <h3><span>Chemistry</span><img class="h-icon" src="./art/thermometer.webp" alt="" /></h3>
-            <div class="field"><label for="rolls-used" title="Rolls already developed in this chemistry">Rolls used</label><input type="number" id="rolls-used" min="0" max="200" step="1" /></div>
+            <h3><span data-i18n="chemistry">Chemistry</span><img class="h-icon" src="./art/thermometer.webp" alt="" /></h3>
+            <div class="field"><label for="rolls-used" data-i18n="rollsUsed" data-i18n-title="rollsUsedTitle">Rolls used</label><input type="number" id="rolls-used" min="0" max="200" step="1" /></div>
         </section>
 
         <section class="section">
-            <h3>Between steps</h3>
-            <div class="segmented" role="radiogroup" aria-label="Between steps">
-                <label><input type="radio" name="pause" value="manual" /> Wait for my click</label>
-                <label><input type="radio" name="pause" value="auto" /> Go on by itself after</label>
+            <h3 data-i18n="betweenSteps">Between steps</h3>
+            <div class="segmented" role="radiogroup" aria-label="Between steps" data-i18n-aria="betweenSteps">
+                <label><input type="radio" name="pause" value="manual" /> <span data-i18n="waitClick">Wait for my click</span></label>
+                <label><input type="radio" name="pause" value="auto" /> <span data-i18n="goAuto">Go on by itself after</span></label>
             </div>
-            <div class="field"><label for="pause-seconds">Pause</label><div class="field-inline"><input type="number" id="pause-seconds" min="0" max="300" step="1" /><span class="unit">s</span></div></div>
+            <div class="field"><label for="pause-seconds" data-i18n="pause">Pause</label><div class="field-inline"><input type="number" id="pause-seconds" min="0" max="300" step="1" /><span class="unit">s</span></div></div>
         </section>
 
         <section class="section">
-            <h3>Alerts</h3>
-            <div class="field"><label for="drain-lead" title="Optional: say “get ready to drain” this many seconds before the end. 0 = off; “drain” itself comes when the time is up.">Drain heads-up</label><div class="field-inline"><input type="number" id="drain-lead" min="0" max="60" step="1" /><span class="unit">s</span></div></div>
-            <div class="field"><label for="prep-lead" title="Remind to get the next bath ready this many seconds before the end">Next bath</label><div class="field-inline"><input type="number" id="prep-lead" min="0" max="300" step="5" /><span class="unit">s</span></div></div>
-            <div class="field"><label for="voice">Voice</label><div class="field-inline"><input type="checkbox" id="voice" /><select id="voice-lang"><option value="en">English</option><option value="uk">Українська</option></select></div></div>
-            <div class="field"><label for="beeps">Beeps</label><input type="checkbox" id="beeps" /></div>
+            <h3 data-i18n="alerts">Alerts</h3>
+            <div class="field"><label for="drain-lead" data-i18n="drainLead" data-i18n-title="drainLeadTitle">Drain heads-up</label><div class="field-inline"><input type="number" id="drain-lead" min="0" max="60" step="1" /><span class="unit">s</span></div></div>
+            <div class="field"><label for="prep-lead" data-i18n="prepLead" data-i18n-title="prepLeadTitle">Next bath</label><div class="field-inline"><input type="number" id="prep-lead" min="0" max="300" step="5" /><span class="unit">s</span></div></div>
+            <div class="field"><label for="voice-lang" data-i18n="language">Language</label><select id="voice-lang"><option value="en">English</option><option value="uk">Українська</option><option value="de">Deutsch</option></select></div>
+            <div class="field"><label for="voice" data-i18n="voice">Voice</label><input type="checkbox" id="voice" /></div>
+            <div class="field"><label for="beeps" data-i18n="beeps">Beeps</label><input type="checkbox" id="beeps" /></div>
         </section>
     </aside>
 
     <main class="main">
-        <section class="strip" aria-label="Plan">
-            <div class="strip-head"><span>Plan</span><span class="total"><img class="h-icon" src="./art/stopwatch.webp" alt="" /><span id="total"></span></span></div>
+        <section class="strip" aria-label="Plan" data-i18n-aria="plan">
+            <div class="strip-head"><span data-i18n="plan">Plan</span><span class="total"><img class="h-icon" src="./art/stopwatch.webp" alt="" /><span id="total"></span></span></div>
             <ol class="frames" id="steps"></ol>
         </section>
 
@@ -121,15 +123,15 @@
                 <div class="controls">
                     <button type="button" class="btn btn--primary btn--big" id="start"><i class="bi bi-play-fill"></i> Start</button>
                     <button type="button" class="btn btn--big" id="pause" hidden><i class="bi bi-pause-fill"></i> Pause</button>
-                    <button type="button" class="btn btn--primary btn--big" id="go-next" hidden><i class="bi bi-skip-forward-fill"></i> Next step</button>
-                    <button type="button" class="btn" id="plus10" hidden title="Add 10 seconds to this step">+10 s</button>
-                    <button type="button" class="btn" id="skip" hidden title="End this step now"><i class="bi bi-skip-end-fill"></i> Skip</button>
-                    <button type="button" class="btn btn--danger" id="stop" hidden title="Stop the run"><i class="bi bi-stop-fill"></i> Stop</button>
+                    <button type="button" class="btn btn--primary btn--big" id="go-next" hidden><i class="bi bi-skip-forward-fill"></i> <span data-i18n="nextStep">Next step</span></button>
+                    <button type="button" class="btn" id="plus10" hidden title="Add 10 seconds to this step" data-i18n-title="plus10Title">+10 s</button>
+                    <button type="button" class="btn" id="skip" hidden title="End this step now" data-i18n-title="skipTitle"><i class="bi bi-skip-end-fill"></i> <span data-i18n="skip">Skip</span></button>
+                    <button type="button" class="btn btn--danger" id="stop" hidden title="Stop the run" data-i18n-title="stopTitle"><i class="bi bi-stop-fill"></i> <span data-i18n="stop">Stop</span></button>
                 </div>
                 <div class="quick">
-                    <button type="button" class="btn btn--toggle" id="q-voice" title="Voice"><i class="bi bi-chat-square-quote"></i></button>
-                    <button type="button" class="btn btn--toggle" id="q-beeps" title="Beeps"><i class="bi bi-bell"></i></button>
-                    <button type="button" class="btn" id="install" hidden><i class="bi bi-phone"></i> Install app</button>
+                    <button type="button" class="btn btn--toggle" id="q-voice" title="Voice" data-i18n-title="voice"><i class="bi bi-chat-square-quote"></i></button>
+                    <button type="button" class="btn btn--toggle" id="q-beeps" title="Beeps" data-i18n-title="beeps"><i class="bi bi-bell"></i></button>
+                    <button type="button" class="btn" id="install" hidden><i class="bi bi-phone"></i> <span data-i18n="installApp">Install app</span></button>
                 </div>
                 <p class="hint" id="hint"></p>
             </div>
@@ -141,21 +143,21 @@
 
 <dialog class="confirm" id="confirm" aria-labelledby="confirm-title">
     <div class="confirm-body">
-        <h2 id="confirm-title">⚠ Non-standard run</h2>
-        <p>This isn’t a regular development. Check before you pour:</p>
+        <h2 id="confirm-title" data-i18n="confirmTitle">⚠ Non-standard run</h2>
+        <p data-i18n="confirmIntro">This isn’t a regular development. Check before you pour:</p>
         <ul id="confirm-list"></ul>
         <p class="confirm-time" id="confirm-time"></p>
         <div class="confirm-actions">
-            <button type="button" class="btn" id="confirm-cancel">Cancel</button>
-            <button type="button" class="btn btn--primary" id="confirm-start"><i class="bi bi-play-fill"></i> Start anyway</button>
+            <button type="button" class="btn" id="confirm-cancel" data-i18n="cancel">Cancel</button>
+            <button type="button" class="btn btn--primary" id="confirm-start"><i class="bi bi-play-fill"></i> <span data-i18n="startAnyway">Start anyway</span></button>
         </div>
     </div>
 </dialog>
 
 <dialog class="confirm confirm--plain" id="ios-install" aria-labelledby="ios-install-title">
     <div class="confirm-body">
-        <h2 id="ios-install-title">Install on iPhone / iPad</h2>
-        <ol class="install-steps">
+        <h2 id="ios-install-title" data-i18n="iosTitle">Install on iPhone / iPad</h2>
+        <ol class="install-steps" id="ios-steps">
             <li>Tap <b>Share</b> <i class="bi bi-box-arrow-up"></i> in Safari’s toolbar.</li>
             <li>Choose <b>Add to Home Screen</b> <i class="bi bi-plus-square"></i>.</li>
             <li>Tap <b>Add</b>. Film Dev opens full screen and works offline.</li>
@@ -167,46 +169,46 @@
 <dialog class="editor" id="editor">
     <form method="dialog" class="editor-body" id="editor-form">
         <header class="editor-head">
-            <input type="text" id="ed-name" class="editor-title" maxlength="60" aria-label="Process name" />
-            <button type="button" class="btn btn--icon" id="ed-close" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+            <input type="text" id="ed-name" class="editor-title" maxlength="60" aria-label="Process name" data-i18n-aria="processName" />
+            <button type="button" class="btn btn--icon" id="ed-close" aria-label="Close" data-i18n-aria="close"><i class="bi bi-x-lg"></i></button>
         </header>
         <div class="editor-grid">
-            <label>Push / pull
+            <label><span data-i18n="edPushMode">Push / pull</span>
                 <select id="ed-push-mode">
-                    <option value="add">Add seconds per stop</option>
-                    <option value="percent">Percent per stop</option>
-                    <option value="table">Table (time per stop)</option>
+                    <option value="add" data-i18n="edModeAdd">Add seconds per stop</option>
+                    <option value="percent" data-i18n="edModePercent">Percent per stop</option>
+                    <option value="table" data-i18n="edModeTable">Table (time per stop)</option>
                 </select>
             </label>
-            <label data-push="add">Push, s / stop <input type="number" id="ed-push-add" step="1" /></label>
-            <label data-push="add">Pull, s / stop <input type="number" id="ed-pull-add" step="1" /></label>
-            <label data-push="percent">Push, % / stop <input type="number" id="ed-push-pct" step="1" /></label>
-            <label data-push="percent">Pull, % / stop <input type="number" id="ed-pull-pct" step="1" /></label>
-            <label data-push="table" class="wide">Times, stops −2…+3 <input type="text" id="ed-push-table" placeholder="-1: 2:45, +1: 4:33, +2: 6:08, +3: 8:45" /></label>
-            <label>Temp. compensation, % / °C <input type="number" id="ed-temp-coef" step="0.5" title="How much longer per degree colder (and shorter per degree warmer); used outside the table" /></label>
-            <label class="wide">Temp. table, °C: normal time <input type="text" id="ed-temp-table" placeholder="38.9: 3:30, 35: 5:45, 32.2: 8:30" /></label>
-            <label>Colour process <input type="checkbox" id="ed-colour" title="Warn when the developer is away from its temperature" /></label>
-            <label>Film type (for expiry)
+            <label data-push="add"><span data-i18n="edPushAdd">Push, s / stop</span> <input type="number" id="ed-push-add" step="1" /></label>
+            <label data-push="add"><span data-i18n="edPullAdd">Pull, s / stop</span> <input type="number" id="ed-pull-add" step="1" /></label>
+            <label data-push="percent"><span data-i18n="edPushPct">Push, % / stop</span> <input type="number" id="ed-push-pct" step="1" /></label>
+            <label data-push="percent"><span data-i18n="edPullPct">Pull, % / stop</span> <input type="number" id="ed-pull-pct" step="1" /></label>
+            <label data-push="table" class="wide"><span data-i18n="edPushTable">Times, stops −2…+3</span> <input type="text" id="ed-push-table" placeholder="-1: 2:45, +1: 4:33, +2: 6:08, +3: 8:45" /></label>
+            <label><span data-i18n="edTempCoef">Temp. compensation, % / °C</span> <input type="number" id="ed-temp-coef" step="0.5" data-i18n-title="edTempCoefTitle" /></label>
+            <label class="wide"><span data-i18n="edTempTable">Temp. table, °C: normal time</span> <input type="text" id="ed-temp-table" placeholder="38.9: 3:30, 35: 5:45, 32.2: 8:30" /></label>
+            <label><span data-i18n="edColour">Colour process</span> <input type="checkbox" id="ed-colour" data-i18n-title="edColourTitle" /></label>
+            <label><span data-i18n="edFilmType">Film type (for expiry)</span>
                 <select id="ed-film-type">
-                    <option value="neg">Colour negative</option>
-                    <option value="slide">Slide</option>
-                    <option value="bw">Black &amp; white</option>
+                    <option value="neg" data-i18n="filmNeg">Colour negative</option>
+                    <option value="slide" data-i18n="filmSlide">Slide</option>
+                    <option value="bw" data-i18n="filmBw">Black &amp; white</option>
                 </select>
             </label>
-            <label>Reuse, % / roll <input type="number" id="ed-reuse-pct" step="0.5" /></label>
-            <label>Reuse, s per <input type="number" id="ed-reuse-add" step="1" /></label>
-            <label>…every N rolls <input type="number" id="ed-reuse-batch" min="1" step="1" /></label>
-            <label class="wide">Notes <input type="text" id="ed-note" maxlength="240" /></label>
+            <label><span data-i18n="edReusePct">Reuse, % / roll</span> <input type="number" id="ed-reuse-pct" step="0.5" /></label>
+            <label><span data-i18n="edReuseAdd">Reuse, s per</span> <input type="number" id="ed-reuse-add" step="1" /></label>
+            <label><span data-i18n="edReuseBatch">…every N rolls</span> <input type="number" id="ed-reuse-batch" min="1" step="1" /></label>
+            <label class="wide"><span data-i18n="edNotes">Notes</span> <input type="text" id="ed-note" maxlength="240" /></label>
         </div>
         <div class="editor-steps-head">
-            <span>Step</span><span>Bath</span><span>°C</span><span>to °C</span><span>Time</span><span title="Affected by push/pull, temperature and reuse">Dev</span><span title="Continuous agitation at the start, seconds">Agit. s</span><span title="Rest between inversion rounds, seconds">Rest</span><span title="Inversions each round">×</span><span>Note</span><span></span>
+            <span data-i18n="colStep">Step</span><span data-i18n="colBath">Bath</span><span>°C</span><span data-i18n="colTo">to °C</span><span data-i18n="colTime">Time</span><span data-i18n="colDev" data-i18n-title="colDevTitle">Dev</span><span data-i18n="colAgit" data-i18n-title="colAgitTitle">Agit. s</span><span data-i18n="colRest" data-i18n-title="colRestTitle">Rest</span><span data-i18n-title="colCountTitle">×</span><span data-i18n="colNote">Note</span><span></span>
         </div>
         <div class="editor-steps" id="ed-steps"></div>
         <footer class="editor-foot">
-            <button type="button" class="btn" id="ed-add-step"><i class="bi bi-plus-lg"></i> Add step</button>
+            <button type="button" class="btn" id="ed-add-step"><i class="bi bi-plus-lg"></i> <span data-i18n="addStep">Add step</span></button>
             <span class="spacer"></span>
-            <button type="button" class="btn" id="ed-cancel">Cancel</button>
-            <button type="button" class="btn btn--primary" id="ed-save">Save</button>
+            <button type="button" class="btn" id="ed-cancel" data-i18n="cancel">Cancel</button>
+            <button type="button" class="btn btn--primary" id="ed-save" data-i18n="save">Save</button>
         </footer>
     </form>
 </dialog>
