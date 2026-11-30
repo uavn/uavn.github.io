@@ -140,6 +140,10 @@ const I18N = {
         nsExpired: years => `Expired ${years} y`,
         nsDevTemp: (t, base) => `Developer at ${t} °C (not ${base})`,
         nsReused: n => `Chemistry reused · ${n} roll${n === 1 ? '' : 's'}`,
+        nsSpent: (n, cap) => `Chemistry spent: ${n} rolls through it, the kit is good for ${cap} per litre`,
+        capacityTip: (n, cap) => `⚠ ${n} rolls already through this chemistry: the maker’s table ends at ${cap} rolls per litre. Mix fresh chemistry — times past this are a guess.`,
+        edCapacity: 'Capacity, rolls (0 = none)',
+        edCapacityTitle: 'Rolls one litre can develop; warn after this many',
         nsBadge: '⚠ Non-standard',
         insteadOf: (name, a, b) => `${name}: ${a} instead of ${b}`,
 
@@ -316,6 +320,10 @@ const I18N = {
         nsExpired: years => `Прострочена на ${years} р`,
         nsDevTemp: (t, base) => `Проявник ${t} °C (а не ${base})`,
         nsReused: n => `Хімія вже була в роботі · ${n} ${ukPlural(n, 'плівка', 'плівки', 'плівок')}`,
+        nsSpent: (n, cap) => `Хімія вичерпана: через неї пройшло ${n} ${ukPlural(n, 'плівка', 'плівки', 'плівок')}, набір розрахований на ${cap} на літр`,
+        capacityTip: (n, cap) => `⚠ Через цю хімію вже пройшло ${n} ${ukPlural(n, 'плівка', 'плівки', 'плівок')}: таблиця виробника закінчується на ${cap} плівках на літр. Розведи свіжу хімію — далі час лише приблизний.`,
+        edCapacity: 'Ємність, плівок (0 — без ліміту)',
+        edCapacityTitle: 'Скільки плівок проявляє один літр; після цього попереджати',
         nsBadge: '⚠ Нестандартно',
         insteadOf: (name, a, b) => `${name}: ${a} замість ${b}`,
 
@@ -489,6 +497,10 @@ const I18N = {
         nsExpired: years => `${years} J abgelaufen`,
         nsDevTemp: (t, base) => `Entwickler bei ${t} °C (statt ${base})`,
         nsReused: n => `Chemie wiederverwendet · ${n} ${n === 1 ? 'Film' : 'Filme'}`,
+        nsSpent: (n, cap) => `Chemie erschöpft: ${n} Filme entwickelt, das Kit reicht für ${cap} pro Liter`,
+        capacityTip: (n, cap) => `⚠ Schon ${n} Filme durch diese Chemie: die Tabelle des Herstellers endet bei ${cap} Filmen pro Liter. Frische Chemie ansetzen — Zeiten darüber hinaus sind geschätzt.`,
+        edCapacity: 'Kapazität, Filme (0 = keine)',
+        edCapacityTitle: 'Wie viele Filme ein Liter entwickelt; danach warnen',
         nsBadge: '⚠ Abweichend',
         insteadOf: (name, a, b) => `${name}: ${a} statt ${b}`,
 

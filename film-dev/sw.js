@@ -1,5 +1,5 @@
 // Offline support: network first (so updates arrive), cache as fallback.
-const CACHE = 'film-dev-v6';
+const CACHE = 'film-dev-v7';
 
 self.addEventListener('install', (event) => {
     event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll([

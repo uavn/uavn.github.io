@@ -31,7 +31,7 @@ const PRESETS = [
         name: 'JOBO C-41 (#9240)',
         note: 'JOBO #9240 sheet (2022.10), rotary, 1 L per 16 rolls: developer 3:15 at 38.0 ± 0.3 °C; rolls 5–8 3:30, 9–12 3:45, 13–16 4:00; bleach 6:30 → 8:00 the same way (+30 s every 4 rolls). Times include 10 s drain. Working developer keeps 1 week. JOBO gives no push or temperature table: +30 s a stop and 15 %/°C are the usual C-41 starting points. In a hand tank agitate more than usual: the kit is made for rotation.',
         pushMode: 'add', pushAdd: 30, pullAdd: 30, pushPct: 25, pullPct: 20, pushTable: {},
-        tempCoef: 15, reusePct: 0, reuseAdd: 15, reuseBatch: 4, colour: true,
+        tempCoef: 15, reusePct: 0, reuseAdd: 15, reuseBatch: 4, capacity: 16, colour: true,
         steps: [
             { name: 'Prewash', bath: '', kind: 'prep', temp: 38, time: 180, agitation: [0, 0, 0], note: '38 ± 1 °C water; no need to change it' },
             { name: 'Developer', bath: 'N1', kind: 'dev', temp: 38, time: 195, agitation: [30, 15, 2], note: '38.0 ± 0.3 °C — pour it in quickly' },
@@ -302,6 +302,9 @@ function effectiveStops(recipe) {
     return Math.max(-3, Math.min(4, whole));
 }
 
+// The maker's table stops here: past it the chemistry is spent (JOBO: 16 rolls per litre).
+const overCapacity = recipe => recipe.capacity > 0 && settings.rollsUsed >= recipe.capacity;
+
 // Everything about this run that isn't a standard, fresh, box-speed development.
 function nonStandard(recipe) {
     const items = [];
@@ -326,6 +329,10 @@ function nonStandard(recipe) {
 
     if (settings.rollsUsed > 0 && (recipe.reusePct || recipe.reuseAdd)) {
         items.push(t('nsReused', settings.rollsUsed));
+    }
+
+    if (overCapacity(recipe)) {
+        items.push(t('nsSpent', settings.rollsUsed, recipe.capacity));
     }
 
     return items;
@@ -1131,6 +1138,7 @@ function renderSetup() {
     const dev = recipe.steps.find(step => step.kind === 'dev');
 
     $('rolls-used').value = settings.rollsUsed;
+    $('capacity-tip').textContent = overCapacity(recipe) ? t('capacityTip', settings.rollsUsed, recipe.capacity) : '';
 
 
     document.querySelectorAll('input[name="pause"]').forEach(radio => { radio.checked = radio.value === settings.pauseMode; });
@@ -1303,6 +1311,7 @@ const Editor = {
         $('ed-reuse-pct').value = this.recipe.reusePct ?? 0;
         $('ed-reuse-add').value = this.recipe.reuseAdd ?? 0;
         $('ed-reuse-batch').value = this.recipe.reuseBatch ?? 1;
+        $('ed-capacity').value = this.recipe.capacity ?? 0;
         $('ed-note').value = this.recipe.note || '';
         this.syncPushFields();
         this.renderSteps();
@@ -1390,6 +1399,7 @@ const Editor = {
         r.reusePct = Number($('ed-reuse-pct').value) || 0;
         r.reuseAdd = Number($('ed-reuse-add').value) || 0;
         r.reuseBatch = Math.max(1, parseInt($('ed-reuse-batch').value, 10) || 1);
+        r.capacity = Math.max(0, parseInt($('ed-capacity').value, 10) || 0);
         r.note = $('ed-note').value.trim();
 
         if (this.isNew || !r.id) {

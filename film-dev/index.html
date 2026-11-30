@@ -17,8 +17,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="./styles.css?v=19" />
-<script src="./i18n.js?v=1" defer></script>
-<script src="./app.js?v=32" defer></script>
+<script src="./i18n.js?v=2" defer></script>
+<script src="./app.js?v=33" defer></script>
 </head>
 <body>
 <div class="film-edge film-edge--top"><span class="edge-print" id="edge-top"></span></div>
@@ -70,6 +70,7 @@
         <section class="section">
             <h3><span data-i18n="chemistry">Chemistry</span><img class="h-icon" src="./art/thermometer.webp" alt="" /></h3>
             <div class="field"><label for="rolls-used" data-i18n="rollsUsed" data-i18n-title="rollsUsedTitle">Rolls used</label><input type="number" id="rolls-used" min="0" max="200" step="1" /></div>
+            <p class="note note--warn" id="capacity-tip"></p>
         </section>
 
         <section class="section">
@@ -198,6 +199,7 @@
             <label><span data-i18n="edReusePct">Reuse, % / roll</span> <input type="number" id="ed-reuse-pct" step="0.5" /></label>
             <label><span data-i18n="edReuseAdd">Reuse, s per</span> <input type="number" id="ed-reuse-add" step="1" /></label>
             <label><span data-i18n="edReuseBatch">…every N rolls</span> <input type="number" id="ed-reuse-batch" min="1" step="1" /></label>
+            <label><span data-i18n="edCapacity">Capacity, rolls (0 = none)</span> <input type="number" id="ed-capacity" min="0" step="1" data-i18n-title="edCapacityTitle" /></label>
             <label class="wide"><span data-i18n="edNotes">Notes</span> <input type="text" id="ed-note" maxlength="240" /></label>
         </div>
         <div class="editor-steps-head">
