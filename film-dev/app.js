@@ -13,9 +13,9 @@ const PRESETS = [
     {
         id: 'kodak-c41',
         name: 'Kodak Flexicolor C-41',
-        note: 'Kodak Z-131, sink line / small tank: developer 3:15 at 37.8 ± 0.15 °C (water bath 38.5 °C); bleach and fixer 6:30, washes 3:15, stabilizer 1:30, all 24–41 °C. Push (Portra 400UC/800): +1 → 3:45, +2 → 4:15, other baths unchanged. Unreplenished, 1 L of developer does 3 rolls of 135-36 ISO 400+ (4 of ISO 100–200; 120: 2 / 3) and is then discarded: Kodak gives no extra time for reuse. Bleach, fixer and stabilizer last twice as many rolls.',
+        note: 'Kodak Z-131, sink line / small tank: developer 3:15 at 37.8 ± 0.15 °C (water bath 38.5 °C); bleach and fixer 6:30, washes 3:15, stabilizer 1:30, all 24–41 °C. Push (Portra 400UC/800): +1 → 3:45, +2 → 4:15, other baths unchanged. Unreplenished, 1 L of developer does 3 rolls of 135-36 ISO 400+ (4 of ISO 100–200; 120: 2 / 3) and is then discarded. Kodak gives no extra time for reuse; +2% developer time per roll already through it is common home practice. Bleach, fixer and stabilizer last twice as many rolls.',
         pushMode: 'add', pushAdd: 30, pullAdd: 30, pushPct: 25, pullPct: 20, pushTable: {},
-        tempCoef: 15, reusePct: 0, reuseAdd: 0, capacity: 3, colour: true,
+        tempCoef: 15, reusePct: 2, reuseAdd: 0, capacity: 3, colour: true,
         steps: [
             { name: 'Pre-warm', bath: '', kind: 'prep', temp: 38.5, time: 60, agitation: [0, 0, 0], note: 'Rinse the tank with warm water under the tap' },
             { name: 'Developer', bath: '1', kind: 'dev', temp: 37.8, time: 195, agitation: [30, 15, 2], note: 'Keep it at 37.8 °C — water bath 38.5 °C' },
