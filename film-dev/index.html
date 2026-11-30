@@ -38,9 +38,20 @@
 
         <section class="section">
             <h3><span>Film</span><img class="h-icon" src="./art/canister.webp" alt="" /></h3>
-            <div class="dials">
-                <figure class="dial" id="dial-box"><figcaption>Box speed</figcaption></figure>
-                <figure class="dial" id="dial-shot"><figcaption>Shot at</figcaption></figure>
+            <div class="field field--stack">
+                <label>Shot</label>
+                <div class="shot-row">
+                    <div class="decades push-dir" role="group" aria-label="Push or pull">
+                        <button type="button" class="btn btn--mini" data-dir="pull">Pull</button>
+                        <button type="button" class="btn btn--mini" data-dir="push">Push</button>
+                    </div>
+                    <div class="decades push-stops" role="group" aria-label="Stops">
+                        <button type="button" class="btn btn--mini" data-stops="0">0</button>
+                        <button type="button" class="btn btn--mini" data-stops="1">1</button>
+                        <button type="button" class="btn btn--mini" data-stops="2">2</button>
+                        <button type="button" class="btn btn--mini" data-stops="3">3</button>
+                    </div>
+                </div>
             </div>
             <div class="field field--stack">
                 <label>Expired</label>

@@ -131,9 +131,8 @@ const BLANK_RECIPE = {
 
 const DEFAULT_SETTINGS = {
     recipeId: 'kodak-c41',
-    isoBox: 400,
-    isoShot: 400,
     stops: 0,
+    pushDir: 'push',
     expiredDecades: 0,
     storage: 'room',
     devTemp: null,
@@ -186,7 +185,9 @@ if ((settings.v || 1) < 2) {
     settings.drainLead = 0;
     settings.v = 2;
 }
-settings.stops = Math.round(settings.stops) || 0;
+settings.stops = Math.max(-3, Math.min(3, Math.round(settings.stops) || 0));
+delete settings.isoBox;
+delete settings.isoShot;
 let customRecipes = readJson(KEYS.recipes, []);
 let run = readJson(KEYS.run, null);
 
@@ -1036,8 +1037,6 @@ function renderControls() {
     $('plus10').hidden = !(running && run.phase === 'step');
     $('skip').hidden = !(running && run.phase === 'step');
     $('stop').hidden = !run;
-    boxDial?.setDisabled(running);
-    shotDial?.setDisabled(running);
     document.querySelectorAll('.setup input, .setup select, .setup button').forEach(node => {
         node.disabled = running && !['voice', 'voice-lang', 'beeps'].includes(node.id);
     });
@@ -1098,7 +1097,7 @@ function renderPlan() {
 
     // Edge print, like the rebate of a roll of film.
     const name = (run ? run.recipe : recipe.name).toUpperCase();
-    const top = `${name}   ▸ ISO ${settings.isoBox}   ▸ EI ${niceIso(settings.isoBox * Math.pow(2, settings.stops))}   ▸ DEV ${fmtStops(effectiveStops(recipe))}${settings.expiredDecades ? `   ▸ EXP ${settings.expiredDecades * 10}Y` : ''}   `;
+    const top = `${name}   ▸ SHOT ${fmtStops(settings.stops)}   ▸ DEV ${fmtStops(effectiveStops(recipe))}${settings.expiredDecades ? `   ▸ EXP ${settings.expiredDecades * 10}Y` : ''}   `;
     // Two identical halves, so moving by -50% loops without a jump; the speed
     // matches the sprocket holes (26 px a second).
     const fill = (node, unit) => {
@@ -1121,32 +1120,24 @@ function renderSetup() {
     $('recipe-delete').disabled = isPreset(recipe.id) && !isOverridden(recipe.id);
     $('recipe-delete').title = isOverridden(recipe.id) ? 'Reset to the original preset' : 'Delete this process';
 
-    if (!BOX_SPEEDS.includes(settings.isoBox)) {
-        settings.isoBox = BOX_SPEEDS.reduce((best, v) => (Math.abs(Math.log2(v / settings.isoBox)) < Math.abs(Math.log2(best / settings.isoBox)) ? v : best), 400);
-    }
-
-    if (!shotDial || shotDial.box !== settings.isoBox) {
-        buildShotDial();
-    }
-
-    boxDial.setValue(settings.isoBox);
-    shotDial.setValue(Math.max(-3, Math.min(3, Math.round(settings.stops))));
+    const dir = pushDir();
+    document.querySelectorAll('[data-dir]').forEach(button => button.classList.toggle('is-on', button.dataset.dir === dir));
+    document.querySelectorAll('[data-stops]').forEach(button => button.classList.toggle('is-on', Number(button.dataset.stops) === Math.abs(settings.stops)));
     const eff = effectiveStops(recipe);
     const lost = lostStops(recipe);
-    const shotEi = niceIso(settings.isoBox * Math.pow(2, settings.stops));
+    const shot = settings.stops === 0 ? 'at box speed' : `${settings.stops > 0 ? 'pushed' : 'pulled'} ${fmtStops(settings.stops)}`;
     $('stops-out').textContent = eff === 0 ? 'Develop normally' : `Develop ${eff > 0 ? 'push' : 'pull'} ${fmtStops(eff)}`;
 
     if (lost > 0) {
-        const now = niceIso(settings.isoBox / Math.pow(2, lost));
-        $('stops-note').textContent = `ISO ${settings.isoBox} film, ${settings.expiredDecades * 10} years out (${STORAGE[settings.storage].label.toLowerCase()}): behaves like ≈ ISO ${now}. Shot at EI ${shotEi}.`;
+        $('stops-note').textContent = `${settings.expiredDecades * 10} years out (${STORAGE[settings.storage].label.toLowerCase()}): lost ≈ ${fmtStops(lost).slice(1)} ${lost > 1 ? 'stops' : 'stop'} of speed. Shot ${shot}.`;
     } else {
-        $('stops-note').textContent = `ISO ${settings.isoBox} → EI ${shotEi}`;
+        $('stops-note').textContent = `Shot ${shot}`;
     }
 
     const tips = [];
 
     if (lost > 0 && eff !== 0) {
-        tips.push(`To develop normally, shoot it at EI ${niceIso(settings.isoBox / Math.pow(2, lost))}.`);
+        tips.push(`To develop normally, rate it ${fmtStops(lost).slice(1)} ${lost > 1 ? 'stops' : 'stop'} below box speed.`);
     }
 
     if (lost > 0 && eff > 0) {
@@ -1188,200 +1179,10 @@ function escapeHtml(text) {
     return String(text).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
 }
 
-/* ---------------------------------------------------------------- ISO dials */
+/* ---------------------------------------------------------------- push/pull */
 
-const BOX_SPEEDS = [25, 50, 100, 200, 400, 800, 1600, 3200, 6400];
-const ISO_SERIES = [3, 4, 5, 6, 8, 10, 12, 16, 20, 25, 32, 40, 50, 64, 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000, 1250, 1600, 2000, 2500, 3200, 4000, 5000, 6400, 8000, 10000, 12800, 16000, 20000, 25600, 32000, 40000, 51200];
-
-// Nearest standard speed on the 1/3-stop scale.
-const niceIso = value => ISO_SERIES.reduce((best, iso) => (Math.abs(Math.log2(iso / value)) < Math.abs(Math.log2(best / value)) ? iso : best), ISO_SERIES[0]);
-
-/*
- * A rotary dial: the knob turns so the chosen value sits under the orange index
- * at the top. Drag (mouse or finger), scroll, arrow keys, or click a number.
- */
-function createDial(host, { values, labels, sub, onChange }) {
-    // Like a real dial: the chosen value and a few neighbours show at the top.
-    const step = values.length > 9 ? 24 : 30;
-    const face = document.createElement('div');
-    face.className = 'dial-face';
-    face.tabIndex = 0;
-    face.setAttribute('role', 'slider');
-    host.prepend(face);
-
-    const ticks = Array.from({ length: 72 }, (_, i) => {
-        const a = (i / 72) * Math.PI * 2;
-        return `<line x1="${(60 + Math.cos(a) * 56).toFixed(2)}" y1="${(60 + Math.sin(a) * 56).toFixed(2)}" x2="${(60 + Math.cos(a) * 60).toFixed(2)}" y2="${(60 + Math.sin(a) * 60).toFixed(2)}" />`;
-    }).join('');
-    const nums = values.map((_, i) => {
-        const a = ((i * step - 90) * Math.PI) / 180;
-        const x = 60 + Math.cos(a) * 45;
-        const y = 60 + Math.sin(a) * 45;
-        return `<text class="dial-num" data-i="${i}" x="${x.toFixed(2)}" y="${y.toFixed(2)}" text-anchor="middle" dominant-baseline="central" transform="rotate(${i * step} ${x.toFixed(2)} ${y.toFixed(2)})">${labels[i]}</text>`;
-    }).join('');
-
-    // Square view box centred on the knob, so the focus ring and the value
-    // overlay line up with the dial itself.
-    face.innerHTML = `<svg viewBox="-14 -14 148 148">
-        <circle class="dial-focus" cx="60" cy="60" r="66" />
-        <polygon class="dial-index" points="54,-11 66,-11 60,-2" />
-        <g class="dial-knob">
-            <circle class="dial-rim" cx="60" cy="60" r="60" />
-            <g class="dial-knurl">${ticks}</g>
-            ${nums}
-            <circle class="dial-cap" cx="60" cy="60" r="30" />
-        </g>
-    </svg>
-    <div class="dial-value"><b></b><small></small></div>`;
-
-    const knob = face.querySelector('.dial-knob');
-    let index = 0;
-
-    const set = (i, notify = true) => {
-        const next = Math.max(0, Math.min(values.length - 1, i));
-        const changed = next !== index;
-        index = next;
-        knob.style.transform = `rotate(${-index * step}deg)`;
-        knob.style.transformOrigin = '60px 60px';
-        face.querySelectorAll('.dial-num').forEach(node => {
-            const distance = Math.abs(Number(node.dataset.i) - index) * step;
-            node.classList.toggle('is-on', distance === 0);
-            node.style.opacity = distance > 75 ? '0' : distance > 50 ? '0.45' : '1';
-        });
-        face.querySelector('.dial-value b').textContent = labels[index];
-        face.querySelector('.dial-value small').textContent = sub ? sub(index) : '';
-        face.setAttribute('aria-valuenow', String(values[index]));
-        face.setAttribute('aria-valuetext', `${labels[index]} ${sub ? sub(index) : ''}`.trim());
-
-        if (changed && notify) {
-            onChange(values[index]);
-        }
-    };
-
-    // Dragging: the knob follows the pointer freely, then clicks into the
-    // nearest value when released. A tap on a number selects it.
-    let drag = null;
-    const center = () => {
-        const r = face.getBoundingClientRect();
-        return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
-    };
-    const angleAt = event => {
-        const c = center();
-        return (Math.atan2(event.clientY - c.y, event.clientX - c.x) * 180) / Math.PI;
-    };
-    const turnTo = degrees => {
-        knob.style.transition = 'none';
-        knob.style.transform = `rotate(${degrees}deg)`;
-    };
-
-    face.addEventListener('pointerdown', event => {
-        if (event.button !== 0) {
-            return;
-        }
-
-        event.preventDefault();
-        face.focus();
-        face.setPointerCapture(event.pointerId);
-        drag = { last: angleAt(event), turned: 0, x: event.clientX, y: event.clientY, start: index, moved: false, target: event.target };
-    });
-
-    face.addEventListener('pointermove', event => {
-        if (!drag) {
-            return;
-        }
-
-        const angle = angleAt(event);
-        let delta = angle - drag.last;
-        delta = ((delta + 540) % 360) - 180;
-        drag.last = angle;
-        drag.turned += delta;
-
-        if (Math.hypot(event.clientX - drag.x, event.clientY - drag.y) > 4) {
-            drag.moved = true;
-        }
-
-        // Turning the knob clockwise brings lower values to the index, like a camera dial.
-        const raw = -drag.start * step + drag.turned;
-        const clamped = Math.max(-(values.length - 1) * step, Math.min(0, raw));
-        turnTo(clamped);
-        const live = Math.round(-clamped / step);
-
-        if (live !== index) {
-            set(live);
-            turnTo(clamped);
-        }
-    });
-
-    const end = event => {
-        if (!drag) {
-            return;
-        }
-
-        const num = !drag.moved && drag.target.closest?.('.dial-num');
-        drag = null;
-        knob.style.transition = '';
-
-        if (num) {
-            set(Number(num.dataset.i));
-        } else {
-            set(index, false);
-        }
-    };
-
-    face.addEventListener('pointerup', end);
-    face.addEventListener('pointercancel', end);
-
-    face.addEventListener('wheel', event => {
-        event.preventDefault();
-        set(index + (event.deltaY > 0 ? -1 : 1));
-    }, { passive: false });
-
-    face.addEventListener('keydown', event => {
-        const keys = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 };
-
-        if (keys[event.key]) {
-            event.preventDefault();
-            set(index + keys[event.key]);
-        }
-    });
-
-    return {
-        setValue(value) {
-            const i = values.indexOf(value);
-            set(i >= 0 ? i : 0, false);
-        },
-        setDisabled(disabled) {
-            face.style.pointerEvents = disabled ? 'none' : '';
-            face.style.opacity = disabled ? '0.5' : '';
-        }
-    };
-}
-
-const STOP_STEPS = [-3, -2, -1, 0, 1, 2, 3];
-let boxDial = null;
-let shotDial = null;
-
-function buildDials() {
-    boxDial = createDial($('dial-box'), {
-        values: BOX_SPEEDS,
-        labels: BOX_SPEEDS.map(String),
-        sub: () => 'ISO',
-        onChange: value => setSettings({ isoBox: value, isoShot: niceIso(value * Math.pow(2, settings.stops)) })
-    });
-}
-
-// The shot dial lists the box speed pushed or pulled by whole stops.
-function buildShotDial() {
-    const host = $('dial-shot');
-    host.querySelector('.dial-face')?.remove();
-    shotDial = createDial(host, {
-        values: STOP_STEPS,
-        labels: STOP_STEPS.map(n => String(niceIso(settings.isoBox * Math.pow(2, n)))),
-        sub: i => (STOP_STEPS[i] === 0 ? 'EI · BOX' : `EI · ${fmtStops(STOP_STEPS[i])}`),
-        onChange: stops => setSettings({ stops, isoShot: niceIso(settings.isoBox * Math.pow(2, stops)) })
-    });
-    shotDial.box = settings.isoBox;
-}
+// Which way the stop buttons count; at 0 stops it is just remembered.
+const pushDir = () => (settings.stops < 0 ? 'pull' : settings.stops > 0 ? 'push' : settings.pushDir === 'pull' ? 'pull' : 'push');
 
 /* ------------------------------------------------------------------- inputs */
 
@@ -1394,6 +1195,14 @@ function setSettings(patch) {
 function bindSetup() {
     $('recipe').addEventListener('change', event => setSettings({ recipeId: event.target.value, devTemp: null }));
 
+    document.querySelectorAll('[data-dir]').forEach(button => button.addEventListener('click', () => {
+        const n = Math.abs(settings.stops);
+        setSettings({ pushDir: button.dataset.dir, stops: button.dataset.dir === 'pull' ? -n : n });
+    }));
+    document.querySelectorAll('[data-stops]').forEach(button => button.addEventListener('click', () => {
+        const n = Number(button.dataset.stops);
+        setSettings({ stops: pushDir() === 'pull' ? -n : n });
+    }));
     document.querySelectorAll('[data-decades]').forEach(button => button.addEventListener('click', () => setSettings({ expiredDecades: Number(button.dataset.decades) })));
     $('storage').addEventListener('change', event => setSettings({ storage: event.target.value }));
     $('rolls-used').addEventListener('change', event => setSettings({ rollsUsed: Math.max(0, parseInt(event.target.value, 10) || 0) }));
@@ -1667,7 +1476,6 @@ const Editor = {
 
 /* --------------------------------------------------------------------- init */
 
-buildDials();
 bindSetup();
 Editor.bind();
 

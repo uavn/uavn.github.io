@@ -251,116 +251,20 @@ input[type='checkbox'] {
     line-height: 1.45;
 }
 
-/* ISO dials, like the speed dial on a camera */
+/* Push / pull: direction and stops */
 
-.dials {
+.shot-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    grid-template-columns: 2fr 3fr;
+    gap: 8px;
 }
 
-.dial {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
-    margin: 0;
+.decades.push-dir {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.dial figcaption {
-    order: 2;
-    color: var(--ink-2);
-    font-size: 11px;
-}
-
-.dial-face {
-    position: relative;
-    width: 114px;
-    height: 114px;
-    border-radius: 50%;
-    outline: none;
-    cursor: grab;
-    touch-action: none;
-}
-
-.dial-face:active {
-    cursor: grabbing;
-}
-
-.dial-focus {
-    fill: none;
-    stroke: var(--accent);
-    stroke-width: 2;
-    opacity: 0;
-    transition: opacity 0.15s;
-}
-
-.dial-face:focus-visible .dial-focus {
-    opacity: 1;
-}
-
-.dial-face svg {
-    display: block;
-    width: 100%;
-    height: 100%;
-    overflow: visible;
-}
-
-.dial-knob {
-    transition: transform 0.18s cubic-bezier(0.3, 0.7, 0.4, 1.2);
-}
-
-.dial-rim {
-    fill: #0a0807;
-    stroke: var(--ink-3);
-    stroke-width: 1;
-}
-
-.dial-knurl line {
-    stroke: #2c2520;
-    stroke-width: 1.2;
-}
-
-.dial-cap {
-    fill: #17130f;
-    stroke: #2c2520;
-}
-
-.dial-num {
-    fill: var(--ink-2);
-    font: 700 8.5px 'JetBrains Mono', monospace;
-    cursor: pointer;
-    transition: opacity 0.18s;
-}
-
-.dial-num.is-on {
-    fill: var(--accent);
-    font-size: 10px;
-}
-
-.dial-index {
-    fill: var(--accent);
-}
-
-.dial-value {
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-content: center;
-    gap: 0;
-    text-align: center;
-    pointer-events: none;
-}
-
-.dial-value b {
-    color: var(--ink);
-    font: 800 18px/1 'JetBrains Mono', monospace;
-}
-
-.dial-value small {
-    color: var(--ink-3);
-    font: 700 8px 'JetBrains Mono', monospace;
-    letter-spacing: 0.1em;
+.decades.push-stops {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .push-readout {
