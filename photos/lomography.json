@@ -1,8 +1,26 @@
 {
   "user": "artbonvic",
   "profile": "https://www.lomography.com/homes/artbonvic",
-  "syncedAt": "2026-11-16T02:54:00.453Z",
+  "syncedAt": "2026-12-07T02:45:32.182Z",
   "albums": [
+    {
+      "slug": "2545551-nineteenth-roll-canadian-west-vol-3",
+      "url": "https://www.lomography.com/homes/artbonvic/albums/2545551-nineteenth-roll-canadian-west-vol-3",
+      "title": "Nineteenth Roll - Canadian West vol.3",
+      "cover": "https://cdn.assets.lomography.com/1f/8646041e9d83018a90672c3d30b939d2ea9629/704x481x1.jpg?auth=a2d8dc64c87957c6121fe977cbc7e16f7a8e0efdff64a469b70b7544d011db9a"
+    },
+    {
+      "slug": "2545224-eighteenth-roll-canadian-west-vol-2",
+      "url": "https://www.lomography.com/homes/artbonvic/albums/2545224-eighteenth-roll-canadian-west-vol-2",
+      "title": "Eighteenth Roll - Canadian West vol.2",
+      "cover": "https://cdn.assets.lomography.com/22/e01d5f7358cec42100a77ea8ec12535bdfd1a5/704x464x1.jpg?auth=7effb45e9c883f2bcd7a8b6710c7a85d7d808c5fea8296286dcd67ae6c689810"
+    },
+    {
+      "slug": "2545200-seventeenth-roll-canadian-west-vol-1",
+      "url": "https://www.lomography.com/homes/artbonvic/albums/2545200-seventeenth-roll-canadian-west-vol-1",
+      "title": "Seventeenth Roll - Canadian West vol.1",
+      "cover": "https://cdn.assets.lomography.com/1a/8345fff16e0fdbf69e29b614c12765c90aaadc/704x463x1.jpg?auth=fac098bb6e2b5c2c4d5fc3a2349a6b6b879d7408d817c16a47b16393b2b52f3b"
+    },
     {
       "slug": "2543686-sixteenth-roll-p-s-random-shots-overexposed",
       "url": "https://www.lomography.com/homes/artbonvic/albums/2543686-sixteenth-roll-p-s-random-shots-overexposed",
@@ -12,13 +30,13 @@
     {
       "slug": "2543412-fifteenth-roll-canadiana",
       "url": "https://www.lomography.com/homes/artbonvic/albums/2543412-fifteenth-roll-canadiana",
-      "title": "FIFTEENTH ROLL - CANADIANA",
+      "title": "Fifteenth Roll - Canadiana",
       "cover": "https://cdn.assets.lomography.com/aa/6845759af0b47c10edbf3783bf9ea425c5f8f1/704x461x1.jpg?auth=910197b08b3a8427537da0de73147965cb235e0928168249fa565690398ec8ef"
     },
     {
       "slug": "2543411-fourteenth-roll-albertiana",
       "url": "https://www.lomography.com/homes/artbonvic/albums/2543411-fourteenth-roll-albertiana",
-      "title": "FOURTEENTH ROLL - ALBERTIANA",
+      "title": "Fourteenth Roll - Albertiana",
       "cover": "https://cdn.assets.lomography.com/aa/c2f7d77764ee5d28cece127a1ca3cbe4daa368/704x459x1.jpg?auth=a4a53c4e742f3cc95f84db60b3335c3b26b08eb408d77e605513119c7f3a980c"
     },
     {
@@ -101,6 +119,1626 @@
     }
   ],
   "photos": [
+    {
+      "id": "30139812",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139812",
+      "thumb": "https://cdn.assets.lomography.com/62/6fea9c8a9772a0b159b322d259f1073abcd473/374x256x1.jpg?auth=3e47668e99a2da2c44f5ee140b1335698c20f4dcd8ab3d636812c6ba0cc4a5b4",
+      "image": "https://cdn.assets.lomography.com/62/6fea9c8a9772a0b159b322d259f1073abcd473/1216x832x1.jpg?auth=42c95bd4819746469d35711690c404dd5ec93c179d2de23ef2b75f4d6f319f0c",
+      "image2x": "https://cdn.assets.lomography.com/62/6fea9c8a9772a0b159b322d259f1073abcd473/1216x832x2.jpg?auth=54082061e8a2428fa264edfdbfb74512b69ae66eb51b21e12842543ff24b29b0",
+      "width": 4298,
+      "height": 2942,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139811",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139811",
+      "thumb": "https://cdn.assets.lomography.com/a2/880caa0512f1ca5ff0a79a7a4bc1f7dbd135fa/390x256x1.jpg?auth=13b2b8340f360394eff01b944824785b9d63ab661bd6c5627e9c568f642a3855",
+      "image": "https://cdn.assets.lomography.com/a2/880caa0512f1ca5ff0a79a7a4bc1f7dbd135fa/1216x797x1.jpg?auth=26626b30560b3f5f0111649b1a12a8304d3e013a30faf1f91598d3a10631eb96",
+      "image2x": "https://cdn.assets.lomography.com/a2/880caa0512f1ca5ff0a79a7a4bc1f7dbd135fa/1216x797x2.jpg?auth=f234d49a348c5aaf0e55414a7b00eafb4d6d3c5658ad5a358050c5e0459a3dfe",
+      "width": 4450,
+      "height": 2918,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139810",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139810",
+      "thumb": "https://cdn.assets.lomography.com/05/7e1a38c35b130cad7519484fd1f863a0fce8b8/390x256x1.jpg?auth=513399f003166638fc00277b1ebb53a13bd4ae146d224146c96e7d7245c46a07",
+      "image": "https://cdn.assets.lomography.com/05/7e1a38c35b130cad7519484fd1f863a0fce8b8/1216x798x1.jpg?auth=ff13bc11d529844528836b8e3d76c17decc48a5ff755df4b8d61054202832d4d",
+      "image2x": "https://cdn.assets.lomography.com/05/7e1a38c35b130cad7519484fd1f863a0fce8b8/1216x798x2.jpg?auth=f6e639b123df9bde12c6a99c22c5656b82274d41e74e574b07c3568d83a13604",
+      "width": 4326,
+      "height": 2838,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139809",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139809",
+      "thumb": "https://cdn.assets.lomography.com/1c/f8792946e6d1bacbf0d8bb1b42a94bca8cf463/158x256x1.jpg?auth=8e5aa4cdb2841415fe91b74d37d286fe528371aba3e83237e01900cf066037c3",
+      "image": "https://cdn.assets.lomography.com/1c/f8792946e6d1bacbf0d8bb1b42a94bca8cf463/1216x1968x1.jpg?auth=285f2c438e8b00b4b3e13f98300191292228d9124d92815bde5358eeaac68839",
+      "image2x": "https://cdn.assets.lomography.com/1c/f8792946e6d1bacbf0d8bb1b42a94bca8cf463/1216x1968x2.jpg?auth=a9f24c74e3c43b660559550845ae25607c9a0b610f567fbe1b94e73b0164d206",
+      "width": 2710,
+      "height": 4386,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139808",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139808",
+      "thumb": "https://cdn.assets.lomography.com/f9/b1e214e3076ab1e3b8b8c5c05b2c78b85a19ce/157x256x1.jpg?auth=4220a702f393203858109d0365c2003f45f1cd0e591af3280f27740fdeb3cd28",
+      "image": "https://cdn.assets.lomography.com/f9/b1e214e3076ab1e3b8b8c5c05b2c78b85a19ce/1216x1977x1.jpg?auth=92c1ef6a192fe707f220caa50a1c11557805749224a13272d885d7dd2f064574",
+      "image2x": "https://cdn.assets.lomography.com/f9/b1e214e3076ab1e3b8b8c5c05b2c78b85a19ce/1216x1977x2.jpg?auth=899dfed933da827181ae5b31d765b64951a67963b9b51fd439b5613992d60387",
+      "width": 2670,
+      "height": 4340,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139807",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139807",
+      "thumb": "https://cdn.assets.lomography.com/eb/6f28353fd263ef59e12b80e095938b44d1ae89/408x256x1.jpg?auth=fa23ab2d49d24e10428f24049386ee0acfcbce7bf43b34ebf18100a30f456408",
+      "image": "https://cdn.assets.lomography.com/eb/6f28353fd263ef59e12b80e095938b44d1ae89/1216x763x1.jpg?auth=0f122b98f711ca3c9b0f4f55a4ea2f6bcde06d2606ba2073941b5a6e3d745463",
+      "image2x": "https://cdn.assets.lomography.com/eb/6f28353fd263ef59e12b80e095938b44d1ae89/1216x763x2.jpg?auth=52c3dfc3b7d670b72b24da4f767225a35898ecee13c3dc82926781b7334ad30c",
+      "width": 4454,
+      "height": 2796,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139806",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139806",
+      "thumb": "https://cdn.assets.lomography.com/c7/304037d75bb43351131505723a6d35f4bc0d32/168x256x1.jpg?auth=a5be11cafcfe4ba8e59fc0a01ef1e7e98bebc058ccfb1dafedc9eeec4468e286",
+      "image": "https://cdn.assets.lomography.com/c7/304037d75bb43351131505723a6d35f4bc0d32/1216x1848x1.jpg?auth=873472c21001fc7e59988e338f3327e6b910c61e82f16774a6552f4b108a18d1",
+      "image2x": "https://cdn.assets.lomography.com/c7/304037d75bb43351131505723a6d35f4bc0d32/1216x1848x2.jpg?auth=9717b4323c1642cb9681f5729b6ad1d5652ababf29fdde99c754de66fe7ec9e2",
+      "width": 3000,
+      "height": 4558,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139805",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139805",
+      "thumb": "https://cdn.assets.lomography.com/d1/ec944e4846f107422d11733966eec43a08741d/386x256x1.jpg?auth=4f34b205bfa5b398e5da4984507cd483c162452b0e0ec7b1717476e2b713915c",
+      "image": "https://cdn.assets.lomography.com/d1/ec944e4846f107422d11733966eec43a08741d/1216x807x1.jpg?auth=c4fb3f2747b1e5580c843895e85dc548cd8ead71182934d76557a084bbab2b37",
+      "image2x": "https://cdn.assets.lomography.com/d1/ec944e4846f107422d11733966eec43a08741d/1216x807x2.jpg?auth=2be53b326b5ef604fd00f68382b42219234ebfb1c7b7d019b0c7c40285f6bbc8",
+      "width": 4518,
+      "height": 2999,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139804",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139804",
+      "thumb": "https://cdn.assets.lomography.com/6c/6ca2d5bd33f8c3ac45f4ee2353205e28325411/170x256x1.jpg?auth=c91d79e6f5bd90304606bb9b25fe77658b38712b8dc019685282c21a33ced812",
+      "image": "https://cdn.assets.lomography.com/6c/6ca2d5bd33f8c3ac45f4ee2353205e28325411/1216x1832x1.jpg?auth=96f6e936ded0a130d5178a847a1af21c4605110f05c8dfce9f62f14397b05f9f",
+      "image2x": "https://cdn.assets.lomography.com/6c/6ca2d5bd33f8c3ac45f4ee2353205e28325411/1216x1832x2.jpg?auth=05e40f153372534d1b50852071c0f2deb0c13f50f8290aca00736635d8c395b6",
+      "width": 2962,
+      "height": 4462,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139803",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139803",
+      "thumb": "https://cdn.assets.lomography.com/18/7e4f5ae5caa65f01144eb82bef2c2afa0fb1c4/167x256x1.jpg?auth=4de427a1836f49a7b7fe7cd08672e3d917536e89ea187ae33f686e16cce8b9d7",
+      "image": "https://cdn.assets.lomography.com/18/7e4f5ae5caa65f01144eb82bef2c2afa0fb1c4/1216x1863x1.jpg?auth=fa4f6a38e0206b8aa5f171a4aeb3175c7c408c1b49b878d403886fc9e9a40c64",
+      "image2x": "https://cdn.assets.lomography.com/18/7e4f5ae5caa65f01144eb82bef2c2afa0fb1c4/1216x1863x2.jpg?auth=799165ddbfcfb4413bb99b6e834ae9fb92d8559fcd5a79bc820ba5dc53078daf",
+      "width": 2914,
+      "height": 4464,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139802",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139802",
+      "thumb": "https://cdn.assets.lomography.com/75/748b91a1dedc392836ec6eaec1007e26c8957c/387x256x1.jpg?auth=8ba2ae0ee1b4ebe8e765f99c2f054d3841dd6f75cd9e661b067f138a25f71e01",
+      "image": "https://cdn.assets.lomography.com/75/748b91a1dedc392836ec6eaec1007e26c8957c/1216x804x1.jpg?auth=3ede249c579390453ac6039e373493237d5d2ee604deee4d5ee96920707d8fa8",
+      "image2x": "https://cdn.assets.lomography.com/75/748b91a1dedc392836ec6eaec1007e26c8957c/1216x804x2.jpg?auth=ffcafedfe11f5d3d101c69e95b2ec231657fa0aed37cdecf848c7ae0a47e7d9f",
+      "width": 4546,
+      "height": 3007,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139801",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139801",
+      "thumb": "https://cdn.assets.lomography.com/1f/8646041e9d83018a90672c3d30b939d2ea9629/375x256x1.jpg?auth=c5f31fae3955710491ef0671e470f750ef0ccc720f1eaccb8a83235bb850408a",
+      "image": "https://cdn.assets.lomography.com/1f/8646041e9d83018a90672c3d30b939d2ea9629/1216x830x1.jpg?auth=893d97a58bed9673a158f03925d0dd3dc7e59e6395d0a2193a729d7bcb946a87",
+      "image2x": "https://cdn.assets.lomography.com/1f/8646041e9d83018a90672c3d30b939d2ea9629/1216x830x2.jpg?auth=9dc592acf13c07253744c8751306ead3e5346141fe3e0f0164fd78d0a1c41e3d",
+      "width": 4332,
+      "height": 2958,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139800",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139800",
+      "thumb": "https://cdn.assets.lomography.com/97/e67ce9cf2e847af99207623a975fcc5f600f92/169x256x1.jpg?auth=2caeab6832b1f93f9a85673c2a3541d1dae88952737c313ba9480c627d19d131",
+      "image": "https://cdn.assets.lomography.com/97/e67ce9cf2e847af99207623a975fcc5f600f92/1216x1847x1.jpg?auth=a5599e27a40d6b194f1e4e0cec681bc2cb4ccce61c78a0ca47559153d83e169f",
+      "image2x": "https://cdn.assets.lomography.com/97/e67ce9cf2e847af99207623a975fcc5f600f92/1216x1847x2.jpg?auth=0f67428c660ce06b9d90add6d3e8b6e3ec64793f39efeef7a2980e1ea79c4d00",
+      "width": 2918,
+      "height": 4432,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139799",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139799",
+      "thumb": "https://cdn.assets.lomography.com/ba/f34ce462924ccc58f06391a9d4e85bf7090b3f/391x256x1.jpg?auth=151bb72fdcc0e44ea9dca426df62baaea6debd994da1b54a098f2a831323a898",
+      "image": "https://cdn.assets.lomography.com/ba/f34ce462924ccc58f06391a9d4e85bf7090b3f/1216x796x1.jpg?auth=1a53ced181ee140da5c9c348f42ed3aad9b36cd74ae84951fb09aa8abef7ce61",
+      "image2x": "https://cdn.assets.lomography.com/ba/f34ce462924ccc58f06391a9d4e85bf7090b3f/1216x796x2.jpg?auth=7a53b4ac7e17763e985d90c36e81f8759b84c85ffbe95441f59cada92d65efc4",
+      "width": 4460,
+      "height": 2920,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139798",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139798",
+      "thumb": "https://cdn.assets.lomography.com/5c/7bc5a96f93e792276b250bcecbcbf6d92b2cf3/166x256x1.jpg?auth=2e998b662cef42a76e983845196fe3fb2088a44c79b7b6a851232aea00cf3ff8",
+      "image": "https://cdn.assets.lomography.com/5c/7bc5a96f93e792276b250bcecbcbf6d92b2cf3/1216x1873x1.jpg?auth=13f13c0058a796a1d7d6aa901c88c38809365800320eb8a9f8c35d3ffa14bdc0",
+      "image2x": "https://cdn.assets.lomography.com/5c/7bc5a96f93e792276b250bcecbcbf6d92b2cf3/1216x1873x2.jpg?auth=ccd14098afa2c752bab1c89555cb4a7f88aefd7cca9db588bf5c4653a218d37b",
+      "width": 2788,
+      "height": 4294,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139797",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139797",
+      "thumb": "https://cdn.assets.lomography.com/ef/4df3a7c334b3c9d7e0c2f042f1906231d65ec3/388x256x1.jpg?auth=e2681258ad99f0d0dca305655169e43de636082a05ec39f0a41a55cfc6160e83",
+      "image": "https://cdn.assets.lomography.com/ef/4df3a7c334b3c9d7e0c2f042f1906231d65ec3/1216x802x1.jpg?auth=0a820dc188b7e3b152a9838e2d13984213b534baee64b0b0b9a474596780491f",
+      "image2x": "https://cdn.assets.lomography.com/ef/4df3a7c334b3c9d7e0c2f042f1906231d65ec3/1216x802x2.jpg?auth=0becab81593029a6393447e63bdf5d154248bde773da57c40db3c688d327b90a",
+      "width": 4336,
+      "height": 2860,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139796",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139796",
+      "thumb": "https://cdn.assets.lomography.com/e6/1502788da51eef611c1d38d2cfc8bb11dd3f5c/388x256x1.jpg?auth=e6cead52bcf285cd5f607903dbef9c20599f921f976b12e96ac58268eba57d42",
+      "image": "https://cdn.assets.lomography.com/e6/1502788da51eef611c1d38d2cfc8bb11dd3f5c/1216x802x1.jpg?auth=f9efd00191b68f98e24784b8a1ced01456ae8d0e50820ea28c39017485d9f9e7",
+      "image2x": "https://cdn.assets.lomography.com/e6/1502788da51eef611c1d38d2cfc8bb11dd3f5c/1216x802x2.jpg?auth=8f44c4881efdc502f34f33ab7cae37960e77a9f100e8412999ea075fce786f00",
+      "width": 4550,
+      "height": 3000,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139795",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139795",
+      "thumb": "https://cdn.assets.lomography.com/ad/5f861d055a57a3aeab6e0dc60201ddedf79b45/173x256x1.jpg?auth=6cc32ec377ececbfa9570f06d23201a48a8b3cc289ca50e1dcc3722fff1da8ef",
+      "image": "https://cdn.assets.lomography.com/ad/5f861d055a57a3aeab6e0dc60201ddedf79b45/1216x1804x1.jpg?auth=3e33885231ce435cc365973113c9276d4b451360a3f0c4deb45c127c1c5fc9a1",
+      "image2x": "https://cdn.assets.lomography.com/ad/5f861d055a57a3aeab6e0dc60201ddedf79b45/1216x1804x2.jpg?auth=6adbddce3ae4f9935ccd7b3a0bc8230362a568c663312d302c9a72a9eb9909d1",
+      "width": 3003,
+      "height": 4454,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139794",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139794",
+      "thumb": "https://cdn.assets.lomography.com/cb/4194fa248d2222db695c7ae78ebabc6d4495e0/169x256x1.jpg?auth=9569f976331df1227cd710f604de3fa54130f31908bb867cb76bb31c86de3e9a",
+      "image": "https://cdn.assets.lomography.com/cb/4194fa248d2222db695c7ae78ebabc6d4495e0/1216x1837x1.jpg?auth=632c1693b966f8950e1b34e620837181cadbda6a26f4836ebd602d1d733f8b8c",
+      "image2x": "https://cdn.assets.lomography.com/cb/4194fa248d2222db695c7ae78ebabc6d4495e0/1216x1837x2.jpg?auth=821ab226cc4cf87800965fc5d46328760af14a546d2853b323d9ab506ed7b3e2",
+      "width": 2978,
+      "height": 4498,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139793",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139793",
+      "thumb": "https://cdn.assets.lomography.com/9c/9544a1f5208210265de565a2861aa2e1737e2a/404x256x1.jpg?auth=3f6844447b5f4a2239af35ca580f90690b5f4aaf0be8e41b6b3436118562c227",
+      "image": "https://cdn.assets.lomography.com/9c/9544a1f5208210265de565a2861aa2e1737e2a/1216x771x1.jpg?auth=cf94f3af0bbd262968ff92835101c0ced1e49094aa74c4233b081597bfa330d7",
+      "image2x": "https://cdn.assets.lomography.com/9c/9544a1f5208210265de565a2861aa2e1737e2a/1216x771x2.jpg?auth=32480658b86867de00ded05fb32b94d3d49d117da47f79aa5e218e2d09593060",
+      "width": 4714,
+      "height": 2989,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139792",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139792",
+      "thumb": "https://cdn.assets.lomography.com/e6/8df0994b5dff094db755f0a318f51a3790378c/392x256x1.jpg?auth=2ae69f4dd461e54968c8c67dcc7f54c1f6beec540886ea2d738708200fe5f6ea",
+      "image": "https://cdn.assets.lomography.com/e6/8df0994b5dff094db755f0a318f51a3790378c/1216x795x1.jpg?auth=63af3817eec9a049a29777ce2df1040e88fbf4ce2280eb07e9313b8f01b1b015",
+      "image2x": "https://cdn.assets.lomography.com/e6/8df0994b5dff094db755f0a318f51a3790378c/1216x795x2.jpg?auth=62d5342d5159b89e8ed63c99d81d031d4203355f69787679d10a190884a3deb5",
+      "width": 4550,
+      "height": 2975,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139791",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139791",
+      "thumb": "https://cdn.assets.lomography.com/4a/3b237e3cd89b1b77c3101665dde19f93f251ac/388x256x1.jpg?auth=7a94d0fc4b70df8ba035657b75d48ae3e4f11a126533c5e61217398601bace22",
+      "image": "https://cdn.assets.lomography.com/4a/3b237e3cd89b1b77c3101665dde19f93f251ac/1216x803x1.jpg?auth=b7f696e2fedbb52d7ef3bdbadc10e0592d4281ba268146b59f20f413c6b7ca23",
+      "image2x": "https://cdn.assets.lomography.com/4a/3b237e3cd89b1b77c3101665dde19f93f251ac/1216x803x2.jpg?auth=fdd40caeb3650e365a426e9efddc999af5223c90189d2e8ca178cb6b9174ac6f",
+      "width": 4440,
+      "height": 2932,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139790",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139790",
+      "thumb": "https://cdn.assets.lomography.com/4f/584894a2ae54cce9e9b63e777e13193f3b0745/169x256x1.jpg?auth=03a7d8394ffeed4ea718f3001ec034f6430e04e3e41fe4f0161f1a499c4c088a",
+      "image": "https://cdn.assets.lomography.com/4f/584894a2ae54cce9e9b63e777e13193f3b0745/1216x1847x1.jpg?auth=7c52da2166f422e281b87fc22c974f4c0380e5bfeb3e112f630703875e58a5b7",
+      "image2x": "https://cdn.assets.lomography.com/4f/584894a2ae54cce9e9b63e777e13193f3b0745/1216x1847x2.jpg?auth=b5f316732f9cb35eb2c7ad2453919192f675a0de1f75cad0c7d556f59db8f37d",
+      "width": 2938,
+      "height": 4462,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139789",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139789",
+      "thumb": "https://cdn.assets.lomography.com/01/1d0304adad5521386cf3d5349047da1b547d87/388x256x1.jpg?auth=27dabd9303d0a399f17711116d85f2936293f2fd136276a0f14b664f8dc2f556",
+      "image": "https://cdn.assets.lomography.com/01/1d0304adad5521386cf3d5349047da1b547d87/1216x803x1.jpg?auth=3cf3ab0846c47da4f97a8648f145571d2cb05c4e376d7202014bbec52ff1b35b",
+      "image2x": "https://cdn.assets.lomography.com/01/1d0304adad5521386cf3d5349047da1b547d87/1216x803x2.jpg?auth=444b49f89d46eb774ab52d51ddd6835c1c35daeef2e9e970923c947625383577",
+      "width": 4502,
+      "height": 2972,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139788",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139788",
+      "thumb": "https://cdn.assets.lomography.com/7e/f0f2731a3f4601e479e60d6c9f062ad6f9e8be/391x256x1.jpg?auth=d323cd459a2c47600050284274846259b25ab0ece63fb1c2bf0e7c9545d2b893",
+      "image": "https://cdn.assets.lomography.com/7e/f0f2731a3f4601e479e60d6c9f062ad6f9e8be/1216x796x1.jpg?auth=4c963ca18cc7446714c30115638dcd16637b99d8e86897d331ebd996d7a22830",
+      "image2x": "https://cdn.assets.lomography.com/7e/f0f2731a3f4601e479e60d6c9f062ad6f9e8be/1216x796x2.jpg?auth=8c53633d21ea51e7ef8e90c1fdb6b01f9a6668dd17213a5aa1597eb6559655fe",
+      "width": 4398,
+      "height": 2880,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139787",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139787",
+      "thumb": "https://cdn.assets.lomography.com/ce/9a5f60e26e46c335692c310438166c0c739c2b/389x256x1.jpg?auth=a56a4ec786334f6ad62f3d30219609a778f60960edf6364fb71468b6663d0424",
+      "image": "https://cdn.assets.lomography.com/ce/9a5f60e26e46c335692c310438166c0c739c2b/1216x801x1.jpg?auth=9fbce3f121ef123183cad0439964de0da85b620c067c438b44d0a8072fc0c924",
+      "image2x": "https://cdn.assets.lomography.com/ce/9a5f60e26e46c335692c310438166c0c739c2b/1216x801x2.jpg?auth=339df6f207cbe2ca0477e4c0ab0e79f3fa37aaa66c951d37cf6c72f60fb46fea",
+      "width": 4532,
+      "height": 2986,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139786",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139786",
+      "thumb": "https://cdn.assets.lomography.com/96/56f0fb7d3594ea2439c08d47738bfa766e4283/389x256x1.jpg?auth=70863c6d8b6de1494e50d12340084fc4a09fb4f5c4af1f88f1d393aff0a6fcc2",
+      "image": "https://cdn.assets.lomography.com/96/56f0fb7d3594ea2439c08d47738bfa766e4283/1216x799x1.jpg?auth=4a24dfbb6a447417b7222893c60c069dd03ecdd21802cbcf171680fb28528c60",
+      "image2x": "https://cdn.assets.lomography.com/96/56f0fb7d3594ea2439c08d47738bfa766e4283/1216x799x2.jpg?auth=3af4a0f4c1010dbbd8db41cf93585abee5c2028c6f97b1295b90d66e96a05273",
+      "width": 4542,
+      "height": 2986,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139785",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139785",
+      "thumb": "https://cdn.assets.lomography.com/70/d15b8c1ccb25b57ae1f0eaf02d358959af629b/169x256x1.jpg?auth=d9e53cf272c060d823cebbbd7473e21b10a8cd1b1931ab9123623feffd4413e6",
+      "image": "https://cdn.assets.lomography.com/70/d15b8c1ccb25b57ae1f0eaf02d358959af629b/1216x1844x1.jpg?auth=5f911554e71aa1b6fb81844c76de8ba9652284e46d936dfba05ac9d137df48e5",
+      "image2x": "https://cdn.assets.lomography.com/70/d15b8c1ccb25b57ae1f0eaf02d358959af629b/1216x1844x2.jpg?auth=741f03f61ba09517f7e66074fc471ab55d58ff2ccb689cfc408bb374e6500cf2",
+      "width": 3000,
+      "height": 4550,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139784",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139784",
+      "thumb": "https://cdn.assets.lomography.com/45/ad1cf8e7a21a5e1d2c450e27fb921e934ceea3/389x256x1.jpg?auth=532c0de3b35906b7311347c4669e5cae9470d1b3b8d3550eef482c220bf2d808",
+      "image": "https://cdn.assets.lomography.com/45/ad1cf8e7a21a5e1d2c450e27fb921e934ceea3/1216x801x1.jpg?auth=6b2b94d255fb7cc31034911646a6e952a84d1fd1e0cb242219096567afa712e8",
+      "image2x": "https://cdn.assets.lomography.com/45/ad1cf8e7a21a5e1d2c450e27fb921e934ceea3/1216x801x2.jpg?auth=0a3e1e3d46c1324859f3d06ea07e6994fce3dfb2b013292a72dc0994bb65fbb5",
+      "width": 4390,
+      "height": 2890,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139783",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139783",
+      "thumb": "https://cdn.assets.lomography.com/4b/cdfdb528f83e1e37474a42b5a508f639be25c6/378x256x1.jpg?auth=0a40dd1b608810a0457a5d7dee5f620d855d9c616c9be704bfd0d6a171cf6ed4",
+      "image": "https://cdn.assets.lomography.com/4b/cdfdb528f83e1e37474a42b5a508f639be25c6/1216x823x1.jpg?auth=2809dc0d132ccaa72bf913aaf4b0bb5526313e8143d2a4e09a223a4f74470ed6",
+      "image2x": "https://cdn.assets.lomography.com/4b/cdfdb528f83e1e37474a42b5a508f639be25c6/1216x823x2.jpg?auth=7cc0f1d7cc76234c966a497dc867090434269ee35445769659fc95c9281176b9",
+      "width": 4148,
+      "height": 2806,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139782",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139782",
+      "thumb": "https://cdn.assets.lomography.com/43/56f2b5b7aeeaee7b2e3ffcd7c6420fab323698/168x256x1.jpg?auth=0de844d584ba336c0f90dadb7fcdc40504d9f4b2922af3811a593ee1d3d85e78",
+      "image": "https://cdn.assets.lomography.com/43/56f2b5b7aeeaee7b2e3ffcd7c6420fab323698/1216x1854x1.jpg?auth=1c9079c6f20ed68e36e711e919d314b55298af414da4b7f096b35dc5db1dbb7a",
+      "image2x": "https://cdn.assets.lomography.com/43/56f2b5b7aeeaee7b2e3ffcd7c6420fab323698/1216x1854x2.jpg?auth=ba2a7cf8fef806577ea5e28b88942b829ca38db9adabf87978ac9f07e5440ffe",
+      "width": 2986,
+      "height": 4552,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139781",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139781",
+      "thumb": "https://cdn.assets.lomography.com/a1/8d7cd93a493206d044451ae77ad0cf0f67dba0/390x256x1.jpg?auth=1b8161f64fa611e65e163a199152a8c24e1fa52c59038aef88c1e953cb24e22d",
+      "image": "https://cdn.assets.lomography.com/a1/8d7cd93a493206d044451ae77ad0cf0f67dba0/1216x798x1.jpg?auth=acbda6e787b7aafc72e5a1789a34af0cc1880e1173b3779747c8c3120ef67510",
+      "image2x": "https://cdn.assets.lomography.com/a1/8d7cd93a493206d044451ae77ad0cf0f67dba0/1216x798x2.jpg?auth=54c6d6265dbc3cb7e2b72f2786370f09aac2619f8fe418959ef6e49a35102d4a",
+      "width": 4354,
+      "height": 2856,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139780",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139780",
+      "thumb": "https://cdn.assets.lomography.com/10/a6da9fddb9a66838f700616dab2e03fed5135f/389x256x1.jpg?auth=f72fccfb3240179dfaf5cae5d0a988fd9b32ea1c438aee09398c47bd4446ba57",
+      "image": "https://cdn.assets.lomography.com/10/a6da9fddb9a66838f700616dab2e03fed5135f/1216x800x1.jpg?auth=c50050e4a78744492e7cddaf5de167b777a6ecdda889590f3cd03c8b7ead35af",
+      "image2x": "https://cdn.assets.lomography.com/10/a6da9fddb9a66838f700616dab2e03fed5135f/1216x800x2.jpg?auth=c4c619591a7cb47a92d95fd1222dceba4aa0d6c45796ecdccc256cee33b33bc7",
+      "width": 4550,
+      "height": 2993,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139779",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139779",
+      "thumb": "https://cdn.assets.lomography.com/94/16e9462cd925976d7f4515861d216244a9c788/391x256x1.jpg?auth=d60814d37c028d066e8db770c14e441a6e73c61feac8b07d976bdd8c35b16f74",
+      "image": "https://cdn.assets.lomography.com/94/16e9462cd925976d7f4515861d216244a9c788/1216x797x1.jpg?auth=4865c6340a8c206d2ee2ee571b2f77714d4b26a40dba28cc1695029059bbe7ad",
+      "image2x": "https://cdn.assets.lomography.com/94/16e9462cd925976d7f4515861d216244a9c788/1216x797x2.jpg?auth=7d32355680f2200abf2201dc50591e0f05f17e1e18791b937d07312e633e853b",
+      "width": 4442,
+      "height": 2910,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139778",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139778",
+      "thumb": "https://cdn.assets.lomography.com/20/27fe44a7e3598a38316cfd3316e98df46d0308/393x256x1.jpg?auth=9c2a989aaa90d49df5ff1ed62535ed657b7e4cacd9324b0b491cc39d261d8e6e",
+      "image": "https://cdn.assets.lomography.com/20/27fe44a7e3598a38316cfd3316e98df46d0308/1216x793x1.jpg?auth=4061ed72d1b0c8831968898f177d489957ff192dc06c0be428f2812ea33c6219",
+      "image2x": "https://cdn.assets.lomography.com/20/27fe44a7e3598a38316cfd3316e98df46d0308/1216x793x2.jpg?auth=2a3f217b4e8760162410eba82d9f0b5aa14a820be0ca4f295af2f14b67a47817",
+      "width": 4144,
+      "height": 2702,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30139777",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30139777",
+      "thumb": "https://cdn.assets.lomography.com/b6/d5e491f8c815fd4d643bca8034ad92c24d5b63/376x256x1.jpg?auth=8b15229e82a172e02490b00eb7c5abeff0ba2d76afa3c392f92bd098b8750a81",
+      "image": "https://cdn.assets.lomography.com/b6/d5e491f8c815fd4d643bca8034ad92c24d5b63/1216x828x1.jpg?auth=f2df803854295360bfb9bf15f1d40b83412aea905d9e0036c1f0f8f1f1bd2d8d",
+      "image2x": "https://cdn.assets.lomography.com/b6/d5e491f8c815fd4d643bca8034ad92c24d5b63/1216x828x2.jpg?auth=853bb5245be1595f73675d945522491a324faf8871620c0fe39e21212e782bd8",
+      "width": 4292,
+      "height": 2924,
+      "uploaded": "2026-12-07",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545551-nineteenth-roll-canadian-west-vol-3"
+      ]
+    },
+    {
+      "id": "30127335",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127335",
+      "thumb": "https://cdn.assets.lomography.com/db/2d5385d9f1dfecbf9cb43c9c04d9cb1ea5bef5/168x256x1.jpg?auth=c83e2e52f2c6e0fa1e0b2b7a4e18e5b7be216db598bff64196607affa2be2efa",
+      "image": "https://cdn.assets.lomography.com/db/2d5385d9f1dfecbf9cb43c9c04d9cb1ea5bef5/1216x1852x1.jpg?auth=a4cc1a22569aec20ba93522da6dd5159d0d872e4275cdfbfd270f55c99cf7889",
+      "image2x": "https://cdn.assets.lomography.com/db/2d5385d9f1dfecbf9cb43c9c04d9cb1ea5bef5/1216x1852x2.jpg?auth=4ad2eeb3b511aeac6f4f57446aa00b3cfd20ee9058554f20a2606f3050cc6cba",
+      "width": 2977,
+      "height": 4533,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127334",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127334",
+      "thumb": "https://cdn.assets.lomography.com/3a/e7ba01720f2155c93bdca8f9549be6f2aeb99d/390x256x1.jpg?auth=d948e6cfcfae3876a780b557eb95177bb4983d31b7ee19ea14ce366c1732d090",
+      "image": "https://cdn.assets.lomography.com/3a/e7ba01720f2155c93bdca8f9549be6f2aeb99d/1216x799x1.jpg?auth=c2d6d7a4b5338e021e1f3c4ad047bd6b93e717c9f4717c04e68bf0d1010ae5ff",
+      "image2x": "https://cdn.assets.lomography.com/3a/e7ba01720f2155c93bdca8f9549be6f2aeb99d/1216x799x2.jpg?auth=b07c29b213887046fe0b41fc0b5ce587db4540fa1b542e52aa9a4c411218e248",
+      "width": 4236,
+      "height": 2782,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127333",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127333",
+      "thumb": "https://cdn.assets.lomography.com/87/d6f7325b8021474a02d66811606db450389241/402x256x1.jpg?auth=4ccd318857519241540388298ed69444f0ffc485b5b5aa9a10c5adb6d0e0001c",
+      "image": "https://cdn.assets.lomography.com/87/d6f7325b8021474a02d66811606db450389241/1216x774x1.jpg?auth=6e72485ab57e04f6df7c4ba9813a1051b7d922b831e378e5fba70d0ba0a91630",
+      "image2x": "https://cdn.assets.lomography.com/87/d6f7325b8021474a02d66811606db450389241/1216x774x2.jpg?auth=e4bbdafba12e1ce4332abd247da42fe63c4477164332cb69bca47d1d07101a18",
+      "width": 4404,
+      "height": 2802,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127332",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127332",
+      "thumb": "https://cdn.assets.lomography.com/20/924dfabd58eb2adccf0c760961d4acbb31eabd/390x256x1.jpg?auth=30311998678fc8ce836d1c29c4b76c5f8a5c8bd6e1de3408b76679e93e4e2800",
+      "image": "https://cdn.assets.lomography.com/20/924dfabd58eb2adccf0c760961d4acbb31eabd/1216x799x1.jpg?auth=a8343acc1ebf7da6b5f30e903ad9813523eb923317b1bd7d8e3bcbfb5c9b6707",
+      "image2x": "https://cdn.assets.lomography.com/20/924dfabd58eb2adccf0c760961d4acbb31eabd/1216x799x2.jpg?auth=acf465f762755057228e337c7c2a1df42749c5acaf62a6e454fd38971d895300",
+      "width": 4308,
+      "height": 2830,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127331",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127331",
+      "thumb": "https://cdn.assets.lomography.com/0e/0a97bb6273c9debd7da644188f7150afe86b4b/168x256x1.jpg?auth=f9ad04240f800ea277b6beedc5c4a664cda609f7885274ad5c59e845c2f6c541",
+      "image": "https://cdn.assets.lomography.com/0e/0a97bb6273c9debd7da644188f7150afe86b4b/1216x1852x1.jpg?auth=55186767f5be50379d85805dd2c67a9fb2be218546b5df074fe2642b979eb118",
+      "image2x": "https://cdn.assets.lomography.com/0e/0a97bb6273c9debd7da644188f7150afe86b4b/1216x1852x2.jpg?auth=18b1a0212a25d8ac339c1c39330470e9cfbcf3880fbc10c98b3ba4ff2ccb5ea8",
+      "width": 2984,
+      "height": 4545,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127330",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127330",
+      "thumb": "https://cdn.assets.lomography.com/1c/aefd61d5b1d0d6a932b9992fcd74335465cbe3/168x256x1.jpg?auth=f6e24937fc7b9ca009a1e47bb704840d6fcebac7d5d093a8f702d2e4bf4361c1",
+      "image": "https://cdn.assets.lomography.com/1c/aefd61d5b1d0d6a932b9992fcd74335465cbe3/1216x1851x1.jpg?auth=cfa2015bdc65418237bb26884ba748e16514ec76a42232ba5fea03d42cea76fc",
+      "image2x": "https://cdn.assets.lomography.com/1c/aefd61d5b1d0d6a932b9992fcd74335465cbe3/1216x1851x2.jpg?auth=368b55ade70526a5b677b249365b542dd39607f0f539987f534c00f5461558c4",
+      "width": 2981,
+      "height": 4538,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127329",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127329",
+      "thumb": "https://cdn.assets.lomography.com/7c/fe2ef7d8d4f3785ba99366e50b4e24d2dc6b0c/384x256x1.jpg?auth=2f3d285f610801114bf6f921a68d61161cf8ceed6243917c60726e2ff6778756",
+      "image": "https://cdn.assets.lomography.com/7c/fe2ef7d8d4f3785ba99366e50b4e24d2dc6b0c/1216x811x1.jpg?auth=689b34b5aa42470a6b0fa05577a3e2a5fae54b92b6b164b750b47461a87de650",
+      "image2x": "https://cdn.assets.lomography.com/7c/fe2ef7d8d4f3785ba99366e50b4e24d2dc6b0c/1216x811x2.jpg?auth=3551c26ce2afac72fed35c5e0e28c24569e6f870c41b79bdbac40ef0e6a66259",
+      "width": 4262,
+      "height": 2844,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127328",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127328",
+      "thumb": "https://cdn.assets.lomography.com/fd/36c6535f57108df1f667192bf2c361c51f4a6a/168x256x1.jpg?auth=b11757c99d46ff4aee46ff70a7333a726c49fc3da3a8fc0fe0608906cf4aca8c",
+      "image": "https://cdn.assets.lomography.com/fd/36c6535f57108df1f667192bf2c361c51f4a6a/1216x1851x1.jpg?auth=79a9d15e380337116f75387233243e58cab94f7b050c5fe5c027db5b28ab2e28",
+      "image2x": "https://cdn.assets.lomography.com/fd/36c6535f57108df1f667192bf2c361c51f4a6a/1216x1851x2.jpg?auth=9bab02b94c7d827f462a8c3ac2efc1a3fea8f29f97193c4adba344826786b373",
+      "width": 2806,
+      "height": 4272,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127327",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127327",
+      "thumb": "https://cdn.assets.lomography.com/e2/945e01083c9f5a9f6017a7444b1e5e21c519ce/389x256x1.jpg?auth=9663c840488c489b00f18e3da37b84770954ade64ffe23eba8e16bd049166343",
+      "image": "https://cdn.assets.lomography.com/e2/945e01083c9f5a9f6017a7444b1e5e21c519ce/1216x801x1.jpg?auth=6452fa6c48dc97aa0ca9fd8dc8a789851090ccdea273509c737a1a766eae1081",
+      "image2x": "https://cdn.assets.lomography.com/e2/945e01083c9f5a9f6017a7444b1e5e21c519ce/1216x801x2.jpg?auth=a633245a67310f70226198d2b62fcd3d659cdd02ee515b9c839f04dd6bc976d5",
+      "width": 4370,
+      "height": 2878,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127326",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127326",
+      "thumb": "https://cdn.assets.lomography.com/08/40b812e32a1c468e0ddb68362ed5203c459c57/389x256x1.jpg?auth=820496d27aad0b7f8581920c504fab03c4af0ae2de2cad90521d02679b5d72a1",
+      "image": "https://cdn.assets.lomography.com/08/40b812e32a1c468e0ddb68362ed5203c459c57/1216x801x1.jpg?auth=50648932b61dc58c51b056dbe991c25c6ac5cefbb6744d2786e4bebd067899f8",
+      "image2x": "https://cdn.assets.lomography.com/08/40b812e32a1c468e0ddb68362ed5203c459c57/1216x801x2.jpg?auth=96a9e1f85bbb7c67f4db0d3d70d55fdfb8af9a0b388b9cabb02f151c357b4573",
+      "width": 4318,
+      "height": 2844,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127325",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127325",
+      "thumb": "https://cdn.assets.lomography.com/2d/bf3d5a94fd7490cea0785dda197d98eb3855ff/169x256x1.jpg?auth=2b670d191a2dcd4a0c51308d6d87dd6fb9c242acc57218047827a3f56486717a",
+      "image": "https://cdn.assets.lomography.com/2d/bf3d5a94fd7490cea0785dda197d98eb3855ff/1216x1847x1.jpg?auth=c8133554bcaa51739e50fabf1b9f61839b7623f392488126baa43d4bde61e189",
+      "image2x": "https://cdn.assets.lomography.com/2d/bf3d5a94fd7490cea0785dda197d98eb3855ff/1216x1847x2.jpg?auth=bfc97f036348c5c3c190d7dfbcc0c03d098c7b7cc6835a0691e6029cd8c6b80e",
+      "width": 2914,
+      "height": 4426,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127324",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127324",
+      "thumb": "https://cdn.assets.lomography.com/19/f9debd6149cffebc7627c3c65f34e337fa947d/388x256x1.jpg?auth=48060cd1486f5bb2daae64be05bb004b1cb042fdac5359822de43dd5418ca12a",
+      "image": "https://cdn.assets.lomography.com/19/f9debd6149cffebc7627c3c65f34e337fa947d/1216x803x1.jpg?auth=d98ee67452f0ed0bba2aa4d2872a3fb29d59a26340714d120d3a9b3d4f5a948d",
+      "image2x": "https://cdn.assets.lomography.com/19/f9debd6149cffebc7627c3c65f34e337fa947d/1216x803x2.jpg?auth=3d6d76fcbd76d246b023871d53ebd7c2ec46b97fca3be469dba3c963664f583b",
+      "width": 4513,
+      "height": 2981,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127323",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127323",
+      "thumb": "https://cdn.assets.lomography.com/72/ceceb278ed3986c6bed6421f1c1af524174916/380x256x1.jpg?auth=69c92cf09f280ec796bfbb57f2dda7d52069cb8ee118b093a9506175013f1626",
+      "image": "https://cdn.assets.lomography.com/72/ceceb278ed3986c6bed6421f1c1af524174916/1216x819x1.jpg?auth=781efbbeaf9c66c518304c0f9688fc45ed7939d3bf0fe6395f689831d2f14181",
+      "image2x": "https://cdn.assets.lomography.com/72/ceceb278ed3986c6bed6421f1c1af524174916/1216x819x2.jpg?auth=d4c68667f2a740ba6d9708adeb9dc5ce0fc8b00ca1a1249756e829800a1f3ef8",
+      "width": 4459,
+      "height": 3004,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127322",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127322",
+      "thumb": "https://cdn.assets.lomography.com/81/4d809f9fb3a553026346c79fd9fa22170e7eeb/386x256x1.jpg?auth=d5a22b923e477648b5c3fc2fd1c45db52b2a22e366aabf0368629ca388fa20ce",
+      "image": "https://cdn.assets.lomography.com/81/4d809f9fb3a553026346c79fd9fa22170e7eeb/1216x807x1.jpg?auth=006785ec9ae89c474261d0d9163bf42a1b35e464181082ae86e9a6b3ca2ddb71",
+      "image2x": "https://cdn.assets.lomography.com/81/4d809f9fb3a553026346c79fd9fa22170e7eeb/1216x807x2.jpg?auth=1bc3913c2a134cb92c633c6fa5145bbc93875418326084cf41f7d7e11be914a7",
+      "width": 4440,
+      "height": 2946,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127321",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127321",
+      "thumb": "https://cdn.assets.lomography.com/3a/e8b5322d62d747215d94c2054585006b29e795/392x256x1.jpg?auth=d7f5136adce0029db2d25bb2bda0296d602731c1c2e208654fe63d6fb5d204ab",
+      "image": "https://cdn.assets.lomography.com/3a/e8b5322d62d747215d94c2054585006b29e795/1216x794x1.jpg?auth=b5050c2efbaf1acfbdb3d31d5691c46e9c12344bd034a5921ae91b62b7e79d48",
+      "image2x": "https://cdn.assets.lomography.com/3a/e8b5322d62d747215d94c2054585006b29e795/1216x794x2.jpg?auth=51eb9a62cf0f5e0709739d5e98e7e19c228104496899e92a23d0a3a3b7d5c8d9",
+      "width": 4290,
+      "height": 2800,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127320",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127320",
+      "thumb": "https://cdn.assets.lomography.com/d8/b495cb95a6bb9552aa931882f0592a72c466d1/391x256x1.jpg?auth=3ac1f56fb41e93db215b951947fbd97c71c45047a0d3df289841929d18473cd1",
+      "image": "https://cdn.assets.lomography.com/d8/b495cb95a6bb9552aa931882f0592a72c466d1/1216x797x1.jpg?auth=ce5f1300cf3acf69b734933c7041c87baf9a311dd448e8fd1d5e1fb1a2d57b8e",
+      "image2x": "https://cdn.assets.lomography.com/d8/b495cb95a6bb9552aa931882f0592a72c466d1/1216x797x2.jpg?auth=eb31838a10b929bee9e5aabed90e7d53122c2bb24d85c0a45d87105716ca48e9",
+      "width": 4420,
+      "height": 2896,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127319",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127319",
+      "thumb": "https://cdn.assets.lomography.com/fc/576506c090dfcf9092f7ea1c09c314c233dd3a/168x256x1.jpg?auth=6f844f3556674078f51ccbe6febccdbc49a4eae01992ea6db9dea17a2195ab8a",
+      "image": "https://cdn.assets.lomography.com/fc/576506c090dfcf9092f7ea1c09c314c233dd3a/1216x1852x1.jpg?auth=0da29ea8fd371d9a8c2135f57e25de268d5246e10b0d17ffc9999fef4abb0804",
+      "image2x": "https://cdn.assets.lomography.com/fc/576506c090dfcf9092f7ea1c09c314c233dd3a/1216x1852x2.jpg?auth=f0b23db5a3ce65f17bc5ed62127b874da76a2e7c8c50c4ac6381b91d0663cda2",
+      "width": 2963,
+      "height": 4512,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127318",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127318",
+      "thumb": "https://cdn.assets.lomography.com/a9/faef8b51616aea66b1146593ef15783bff5e6a/167x256x1.jpg?auth=4a6fc3e1985558f65d14fe21c169ab025265a579d7a10b07e8053ae32ebf32ca",
+      "image": "https://cdn.assets.lomography.com/a9/faef8b51616aea66b1146593ef15783bff5e6a/1216x1859x1.jpg?auth=451f0553e168f9dd5dd37e115a10544aa6fdcc2b7bd55fdbaf450b1b13f912cc",
+      "image2x": "https://cdn.assets.lomography.com/a9/faef8b51616aea66b1146593ef15783bff5e6a/1216x1859x2.jpg?auth=f79ea699e0028de93d817688f9e99397c4d1df85df8f20d3cbab533fdb76c007",
+      "width": 2952,
+      "height": 4513,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127317",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127317",
+      "thumb": "https://cdn.assets.lomography.com/1f/3f6dceb4ef349d79716f18e18e9fac1fb63f8a/174x256x1.jpg?auth=94521b6e3c03df83baed4b24907d781294cb340a3c34c29d78c9e1b43d87b36d",
+      "image": "https://cdn.assets.lomography.com/1f/3f6dceb4ef349d79716f18e18e9fac1fb63f8a/1216x1790x1.jpg?auth=1e7e974f701c7819294f95340a8b5c6e2043c772c6abc4d96c0807d356f3d312",
+      "image2x": "https://cdn.assets.lomography.com/1f/3f6dceb4ef349d79716f18e18e9fac1fb63f8a/1216x1790x2.jpg?auth=c8bf4b0ddfaf3aa81a2387159293ac9cd1ab9abb3da4b52cfdac57677c9926f7",
+      "width": 3000,
+      "height": 4417,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127316",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127316",
+      "thumb": "https://cdn.assets.lomography.com/5b/4110fd74d96e9655e7d95ea53d1b20b0be638e/171x256x1.jpg?auth=819c3f5f7784294e92850548d75514d59a09dabfdc8923b446b41c9f530a23e3",
+      "image": "https://cdn.assets.lomography.com/5b/4110fd74d96e9655e7d95ea53d1b20b0be638e/1216x1821x1.jpg?auth=5fb754bbf3fc56e267303e0b593ad7eef47e5a9f7d4ed06cb80725a2821dd581",
+      "image2x": "https://cdn.assets.lomography.com/5b/4110fd74d96e9655e7d95ea53d1b20b0be638e/1216x1821x2.jpg?auth=4889922f99e651c81934f12b8f94f11b76b31979bc44977df162651ef52c988f",
+      "width": 2872,
+      "height": 4302,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127315",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127315",
+      "thumb": "https://cdn.assets.lomography.com/37/f8d1f1233ff9ec7df0c1c6ce0c6515b8fe0de8/391x256x1.jpg?auth=23458938fa2a759e3be10e411986d867065b43d533ebfaf90777b0f304d757c9",
+      "image": "https://cdn.assets.lomography.com/37/f8d1f1233ff9ec7df0c1c6ce0c6515b8fe0de8/1216x797x1.jpg?auth=31e496669c9cc063551e0626b881ecffb1ad987a007b9d4757db04a21e43e3c5",
+      "image2x": "https://cdn.assets.lomography.com/37/f8d1f1233ff9ec7df0c1c6ce0c6515b8fe0de8/1216x797x2.jpg?auth=af93ec629970a64ab29d79f16a676477b0f222a76a70eaa06f94e00d039c3b18",
+      "width": 4533,
+      "height": 2970,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127314",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127314",
+      "thumb": "https://cdn.assets.lomography.com/64/70f739977eccbb94ef1babc72eeed25435ff74/169x256x1.jpg?auth=eb00314a5a5c4b89b12ff6940b5a8d70c123dcf3810e580b25feabfe5b2588af",
+      "image": "https://cdn.assets.lomography.com/64/70f739977eccbb94ef1babc72eeed25435ff74/1216x1843x1.jpg?auth=68a42b8dea6d874492465b26a87908b1b78c44007f0989d6a904cf81d06f0a53",
+      "image2x": "https://cdn.assets.lomography.com/64/70f739977eccbb94ef1babc72eeed25435ff74/1216x1843x2.jpg?auth=09af68598273cbfe5b0809ff04b5334d416ad7430629354a62fc94c094a94a2e",
+      "width": 2987,
+      "height": 4527,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127313",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127313",
+      "thumb": "https://cdn.assets.lomography.com/82/9a27b00f42fb047847fee40fa14ab5e75d4a49/393x256x1.jpg?auth=d3e532dcc3f72e1ffac0ef2ddd43321661ad18a3756bd4664181711f6538b0d9",
+      "image": "https://cdn.assets.lomography.com/82/9a27b00f42fb047847fee40fa14ab5e75d4a49/1216x792x1.jpg?auth=81a00b510c7a64b1763512e2cfd493240f4bec5236406d7fc0b9803c4de7d4d4",
+      "image2x": "https://cdn.assets.lomography.com/82/9a27b00f42fb047847fee40fa14ab5e75d4a49/1216x792x2.jpg?auth=7c7681f46a162e53e26fa59ad867c8e72d15bb90ab91f1ebc5b6c3fcb2964b5f",
+      "width": 4290,
+      "height": 2794,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127312",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127312",
+      "thumb": "https://cdn.assets.lomography.com/3a/7f62b06e43fbdd0e9fdd840ad649578a4cf843/392x256x1.jpg?auth=51bbc84999ad2537787ac31f42d7fd812ccfa14f810c3a1a0adc9c38760c3cb6",
+      "image": "https://cdn.assets.lomography.com/3a/7f62b06e43fbdd0e9fdd840ad649578a4cf843/1216x793x1.jpg?auth=27aefa08111ebbd7c0e00b4f86ecdcb4d4252dab363d991363ec14db7695e9f2",
+      "image2x": "https://cdn.assets.lomography.com/3a/7f62b06e43fbdd0e9fdd840ad649578a4cf843/1216x793x2.jpg?auth=16863d766fcd8d21f01684f2fbae24bf765a22c6b3c6da268bcb558c16697714",
+      "width": 4546,
+      "height": 2966,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127311",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127311",
+      "thumb": "https://cdn.assets.lomography.com/06/cc43264bdfe0dc0e911988f9c386144f6d94b4/390x256x1.jpg?auth=d027b0d5aa452715da0fc0659bbf27e9f879ef9e5eec97c7b7e6a0190f503944",
+      "image": "https://cdn.assets.lomography.com/06/cc43264bdfe0dc0e911988f9c386144f6d94b4/1216x799x1.jpg?auth=eb4567b63789f5ac24284d3c34ecf355a083e4098043f864a6eed313745f0c55",
+      "image2x": "https://cdn.assets.lomography.com/06/cc43264bdfe0dc0e911988f9c386144f6d94b4/1216x799x2.jpg?auth=c7832fefddd7ac5865a68896946e49468f5bedd6dcf5040f66d203fdc4f2102a",
+      "width": 4557,
+      "height": 2993,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127310",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127310",
+      "thumb": "https://cdn.assets.lomography.com/09/1f92b256ac112b0c600766a7da673c3a344b1d/168x256x1.jpg?auth=0ee6c61dced8c125d27c6dc9d908e40fe9998a3f77a2e60999e1bf0f99efcf4f",
+      "image": "https://cdn.assets.lomography.com/09/1f92b256ac112b0c600766a7da673c3a344b1d/1216x1855x1.jpg?auth=57504b000d8f923af6f2dfed1cccc3571897aa15ad6174181879e47e8c229c23",
+      "image2x": "https://cdn.assets.lomography.com/09/1f92b256ac112b0c600766a7da673c3a344b1d/1216x1855x2.jpg?auth=5198773c2f6fe7041cfff5ec23ee91f7ae1115dbdd9069194f9fe93cf8423678",
+      "width": 2974,
+      "height": 4537,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127309",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127309",
+      "thumb": "https://cdn.assets.lomography.com/ff/9e3abeb730898cf3bec8d5f02c77470a7f5fb7/168x256x1.jpg?auth=1d46086287952007726cf41880b4e84b6ba581a19d0506da8de8a453a77231fa",
+      "image": "https://cdn.assets.lomography.com/ff/9e3abeb730898cf3bec8d5f02c77470a7f5fb7/1216x1849x1.jpg?auth=4e6bafb5fd51081ca7e15ca4f308b376b4582470b7bfbfe56a5775155c2e9443",
+      "image2x": "https://cdn.assets.lomography.com/ff/9e3abeb730898cf3bec8d5f02c77470a7f5fb7/1216x1849x2.jpg?auth=9ab7d13d8492d616a53215dcd8f7a3ab3d325b3476c1a8abe0b09222359b31a0",
+      "width": 2984,
+      "height": 4537,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127308",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127308",
+      "thumb": "https://cdn.assets.lomography.com/6b/f8370cb404f66e0e104904d6ec08d1742f8c7d/168x256x1.jpg?auth=fd635e1f9b627ea90469bcc84f25487b09b8f293be356cbb46ba868c6668169a",
+      "image": "https://cdn.assets.lomography.com/6b/f8370cb404f66e0e104904d6ec08d1742f8c7d/1216x1852x1.jpg?auth=962c9ee7d0cf4f69952611b3feff7c6552d0c3f0d32630c9f6a824b374d66144",
+      "image2x": "https://cdn.assets.lomography.com/6b/f8370cb404f66e0e104904d6ec08d1742f8c7d/1216x1852x2.jpg?auth=513f569afd7fa931847e89e83cc123f905a34c1e51012a32281e6fc6cc54912d",
+      "width": 2977,
+      "height": 4535,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127307",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127307",
+      "thumb": "https://cdn.assets.lomography.com/8a/c6407f0d0e95d401e6fb8f0bc7ee2492e02bcb/390x256x1.jpg?auth=b4b6fe8c5f85781d3156b026e933574768bd7944f969ee0d60d9a5391d5bd44b",
+      "image": "https://cdn.assets.lomography.com/8a/c6407f0d0e95d401e6fb8f0bc7ee2492e02bcb/1216x797x1.jpg?auth=86f19b45369feb3754cddfc05bfb4539632eddf3fb4f140b45185007d89786be",
+      "image2x": "https://cdn.assets.lomography.com/8a/c6407f0d0e95d401e6fb8f0bc7ee2492e02bcb/1216x797x2.jpg?auth=430bc3f0110d62599a7fc4e31ea106abe94963c3080dfef647aea16b265b37f3",
+      "width": 4534,
+      "height": 2973,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127306",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127306",
+      "thumb": "https://cdn.assets.lomography.com/e9/4490476cdf7d6340d56321afe93299a4cb4348/390x256x1.jpg?auth=b9e7885f1069b346d9c60d5f5b1b3cb9e680d399c4ec37a0914608378cc37f6b",
+      "image": "https://cdn.assets.lomography.com/e9/4490476cdf7d6340d56321afe93299a4cb4348/1216x799x1.jpg?auth=4527f09989dca49291734edf0e29bcb08922f26c85dee19055a581c3227380f6",
+      "image2x": "https://cdn.assets.lomography.com/e9/4490476cdf7d6340d56321afe93299a4cb4348/1216x799x2.jpg?auth=d43f3693ece1bbd0e3111e7ed8441d546be4f59a49073014d5193a3c88fce7a0",
+      "width": 4549,
+      "height": 2988,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127305",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127305",
+      "thumb": "https://cdn.assets.lomography.com/1f/8cb8a230c9480a67bbb82d61f4fafdfbd322df/377x256x1.jpg?auth=b78124d189720191c5a35c386f230e4139edab6b0c381f7bae19de47ab132e81",
+      "image": "https://cdn.assets.lomography.com/1f/8cb8a230c9480a67bbb82d61f4fafdfbd322df/1216x825x1.jpg?auth=63dddc4db12372e541cdd593c07ba756b0b2f8da42a240f5d3699fc9de89aabc",
+      "image2x": "https://cdn.assets.lomography.com/1f/8cb8a230c9480a67bbb82d61f4fafdfbd322df/1216x825x2.jpg?auth=bac33988ad099946a0f53122ed736471434d2dc7d3f8a90762ddfc704dbcd7c3",
+      "width": 4406,
+      "height": 2989,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127304",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127304",
+      "thumb": "https://cdn.assets.lomography.com/1c/8c5a68e16d23d1a5be8e17eb269966487a209b/385x256x1.jpg?auth=6d3deb999a26e0219faa11ea9280f458e59a331491762818c4b6d87bd75737ad",
+      "image": "https://cdn.assets.lomography.com/1c/8c5a68e16d23d1a5be8e17eb269966487a209b/1216x808x1.jpg?auth=74db85cbd05f1b93c69e732678629aa8cc85cf09855adb352731cb0ab13fef81",
+      "image2x": "https://cdn.assets.lomography.com/1c/8c5a68e16d23d1a5be8e17eb269966487a209b/1216x808x2.jpg?auth=9697cd64ce1e3b0df3e338cf2352bfbc9539cdd8c153e89f1a49d5c077af92e8",
+      "width": 4430,
+      "height": 2942,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127303",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127303",
+      "thumb": "https://cdn.assets.lomography.com/c4/8aedf0c16fc77ec55a40668b16e0680dec15b7/391x256x1.jpg?auth=f25fda82aae2ec20ffebfb91afff0f7a70f28657bb2ba0b7a70a1c19d63872ac",
+      "image": "https://cdn.assets.lomography.com/c4/8aedf0c16fc77ec55a40668b16e0680dec15b7/1216x797x1.jpg?auth=a3b4b6982726db0d5cf5bf53b8a300d692c45164d0a660da196c11bdee2a0f92",
+      "image2x": "https://cdn.assets.lomography.com/c4/8aedf0c16fc77ec55a40668b16e0680dec15b7/1216x797x2.jpg?auth=a80d031540fbc9a752224a8beabb42f5cbc524e803a6357d792f5df6653632b4",
+      "width": 4537,
+      "height": 2974,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127302",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127302",
+      "thumb": "https://cdn.assets.lomography.com/39/8dc6a5f126e7dc197db4b1a0f12019be80cb9a/391x256x1.jpg?auth=7ca52ebe97532bbd47b8c433035ca4b082880b52e12ba8f5b4cdf7002284f536",
+      "image": "https://cdn.assets.lomography.com/39/8dc6a5f126e7dc197db4b1a0f12019be80cb9a/1216x796x1.jpg?auth=4902eaf726e75f8b91e95667adab6068cfc7b11c002ca486827624689b043cfc",
+      "image2x": "https://cdn.assets.lomography.com/39/8dc6a5f126e7dc197db4b1a0f12019be80cb9a/1216x796x2.jpg?auth=978f9aee1a672920597192cf8e619a009e6667d55e96cf227ce72040c6b05512",
+      "width": 4488,
+      "height": 2938,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127301",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127301",
+      "thumb": "https://cdn.assets.lomography.com/22/e01d5f7358cec42100a77ea8ec12535bdfd1a5/389x256x1.jpg?auth=1a210f5e281c51eb025a54a2d4b7ef5893c257e37711aa3c45e4cc7c2453e736",
+      "image": "https://cdn.assets.lomography.com/22/e01d5f7358cec42100a77ea8ec12535bdfd1a5/1216x801x1.jpg?auth=40a97b86f3ef9f3ff5853c31ba99f5e078deb698437d9e999f07b1d2b7dc2f01",
+      "image2x": "https://cdn.assets.lomography.com/22/e01d5f7358cec42100a77ea8ec12535bdfd1a5/1216x801x2.jpg?auth=42683583005fcafe3e179dbd831f3b3cc16d9b858c9386b5e189191d685de26a",
+      "width": 4482,
+      "height": 2952,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127300",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127300",
+      "thumb": "https://cdn.assets.lomography.com/e7/a44553f2966a137f4a77f8343ecf98e5ec9608/168x256x1.jpg?auth=3a74c8834723c84b6288babe2e779cb6338dd650ba4a4d514ec9c3f90851d70e",
+      "image": "https://cdn.assets.lomography.com/e7/a44553f2966a137f4a77f8343ecf98e5ec9608/1216x1851x1.jpg?auth=56357d14f1461f5a29b805f476f7162992e5b25950c6cd5abce9ff554894f521",
+      "image2x": "https://cdn.assets.lomography.com/e7/a44553f2966a137f4a77f8343ecf98e5ec9608/1216x1851x2.jpg?auth=5cd503e5eec31a9f048f488808a6bae13429312b68eec33b86dfebf355a75a49",
+      "width": 2940,
+      "height": 4476,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30127299",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30127299",
+      "thumb": "https://cdn.assets.lomography.com/f0/d4b110f96e7efa358ce5e5cbfcc4b9b09d6310/389x256x1.jpg?auth=508e2fb9796943eefe87c4423cb894e44de371606066e649cfe9f81a7399cd5f",
+      "image": "https://cdn.assets.lomography.com/f0/d4b110f96e7efa358ce5e5cbfcc4b9b09d6310/1216x800x1.jpg?auth=365fe7a6d73e914de6818a20dbe85dd46e34eb3866169a3a80b2390dc64c5185",
+      "image2x": "https://cdn.assets.lomography.com/f0/d4b110f96e7efa358ce5e5cbfcc4b9b09d6310/1216x800x2.jpg?auth=267d0e1455ae52b7134562d75c8308e217cc89fdff7b614549747091e1c11cb2",
+      "width": 4542,
+      "height": 2989,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200",
+      "albums": [
+        "2545224-eighteenth-roll-canadian-west-vol-2"
+      ]
+    },
+    {
+      "id": "30126208",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126208",
+      "thumb": "https://cdn.assets.lomography.com/17/ab04eaccc3e4453c2a50ad2410201096d63bd7/390x256x1.jpg?auth=9afe5f3e318dd6ddfea776ab5fcfe0d7049299c2268de809c4a506024ed854e6",
+      "image": "https://cdn.assets.lomography.com/17/ab04eaccc3e4453c2a50ad2410201096d63bd7/1216x799x1.jpg?auth=afc62aba6e831904f356e5535e80b9869fd6d2fa2c076ee5061d21dfb14a9ed9",
+      "image2x": "https://cdn.assets.lomography.com/17/ab04eaccc3e4453c2a50ad2410201096d63bd7/1216x799x2.jpg?auth=37461011826f0038de7a9e79c3641973eb332e18e4234de0256438fda4012a0a",
+      "width": 4534,
+      "height": 2978,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126207",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126207",
+      "thumb": "https://cdn.assets.lomography.com/8e/f49be066c791d8431770275ce0de5f749501ea/168x256x1.jpg?auth=03e260c431060b331f896412c87efbb0b83f9a2dfcd71b33a8bfcb892352dc8b",
+      "image": "https://cdn.assets.lomography.com/8e/f49be066c791d8431770275ce0de5f749501ea/1216x1855x1.jpg?auth=e315ae1d613dd4678e4eb92d472177e2b8e04c3123a7ba098684be515ffdcdbb",
+      "image2x": "https://cdn.assets.lomography.com/8e/f49be066c791d8431770275ce0de5f749501ea/1216x1855x2.jpg?auth=6fd16dd376bb49a7aeaea501e61971b6d982a341c057698f8ca52b73d6bba0c3",
+      "width": 2828,
+      "height": 4314,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126206",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126206",
+      "thumb": "https://cdn.assets.lomography.com/e6/9cce0f57554e4904b814482192ff54470cc722/389x256x1.jpg?auth=9219831a5e8941186f7aafee372bf7e4ffbb1d992cafdc32a65d3c8d0a5c22e4",
+      "image": "https://cdn.assets.lomography.com/e6/9cce0f57554e4904b814482192ff54470cc722/1216x801x1.jpg?auth=ee4fa48972b35f2f1e4d956c401627e8eb90febde8ac86d27cce2abbd0a1d246",
+      "image2x": "https://cdn.assets.lomography.com/e6/9cce0f57554e4904b814482192ff54470cc722/1216x801x2.jpg?auth=43582149fbfb72be36db9e02b47a28f85f23aead41b552e5a65668355efce8b0",
+      "width": 4468,
+      "height": 2944,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126205",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126205",
+      "thumb": "https://cdn.assets.lomography.com/c7/63bbcd9c3089da82b57cc18ced00ea46fa4f45/168x256x1.jpg?auth=374bf3c33d44a217688b6139ae0bb4d2947eb4341cd0f2418204ab9810895fdd",
+      "image": "https://cdn.assets.lomography.com/c7/63bbcd9c3089da82b57cc18ced00ea46fa4f45/1216x1848x1.jpg?auth=297c1d661d2a2653420df6ddb36b40554a0277953cec729c043f5a1a215f6e0a",
+      "image2x": "https://cdn.assets.lomography.com/c7/63bbcd9c3089da82b57cc18ced00ea46fa4f45/1216x1848x2.jpg?auth=5725fd545f8261b82a0631a323400b3d4ff9c1f636114680586e68e3be59fb93",
+      "width": 2926,
+      "height": 4446,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126204",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126204",
+      "thumb": "https://cdn.assets.lomography.com/e6/92ce6eaa0eb61d41174e10b2933c938977057e/389x256x1.jpg?auth=c4b543ba3773abc1c021801994509a8649c7f2fddbba3ffd65cd8b2fe71aadaf",
+      "image": "https://cdn.assets.lomography.com/e6/92ce6eaa0eb61d41174e10b2933c938977057e/1216x801x1.jpg?auth=d82ffd73126b3b621b748bbd20d1640ef3a8f6753deffc7c2ed215a72a2ee97c",
+      "image2x": "https://cdn.assets.lomography.com/e6/92ce6eaa0eb61d41174e10b2933c938977057e/1216x801x2.jpg?auth=c7c48ad3d0abbc0e18410ec833696f4e74a3c46e037acd5995d0a26b145bdeb5",
+      "width": 4542,
+      "height": 2991,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126203",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126203",
+      "thumb": "https://cdn.assets.lomography.com/2e/cf652fe428d4c75c1a0d495b39e9b79191b848/169x256x1.jpg?auth=ff771e3f456ed86102f6963fa5897ea2d0cf3ffd0114a5b94e6177ef3d37af8a",
+      "image": "https://cdn.assets.lomography.com/2e/cf652fe428d4c75c1a0d495b39e9b79191b848/1216x1843x1.jpg?auth=6a2db40d5ef0808cbc0cc2c5abe7a067ac5273c5c20952fb0ae14fcff1e32a53",
+      "image2x": "https://cdn.assets.lomography.com/2e/cf652fe428d4c75c1a0d495b39e9b79191b848/1216x1843x2.jpg?auth=a17ee49e80fda1f3df47fb573f50871d84ce9cbcea2b69626b4ca4cbd35ebe05",
+      "width": 2992,
+      "height": 4534,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126202",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126202",
+      "thumb": "https://cdn.assets.lomography.com/b2/9f3604d86cd607e925a88a49427ce2d98c2c66/389x256x1.jpg?auth=5650a7fb1c450fe863010656ea739eb3c43a4073f11acb53c056407bbae51a65",
+      "image": "https://cdn.assets.lomography.com/b2/9f3604d86cd607e925a88a49427ce2d98c2c66/1216x799x1.jpg?auth=59fa880887ea8f9977df6b6917929731b23589ea5c12c2b98163b858352e5199",
+      "image2x": "https://cdn.assets.lomography.com/b2/9f3604d86cd607e925a88a49427ce2d98c2c66/1216x799x2.jpg?auth=f512a3c93f89453d09b24725b358934404d57c49e4a5ccb821c6d23112b57146",
+      "width": 4490,
+      "height": 2952,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126201",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126201",
+      "thumb": "https://cdn.assets.lomography.com/b0/09d845d008d3b577f73329de9e75ebcd53b994/391x256x1.jpg?auth=6ab4d1ccc3854ead74c6487bd60122d213529723fb00826434b41efebfa86683",
+      "image": "https://cdn.assets.lomography.com/b0/09d845d008d3b577f73329de9e75ebcd53b994/1216x797x1.jpg?auth=22f5fa1301e9a4bdbf20d705c08cd25074734f2a6858eba9487a74e90a94f0da",
+      "image2x": "https://cdn.assets.lomography.com/b0/09d845d008d3b577f73329de9e75ebcd53b994/1216x797x2.jpg?auth=b3058170ba76583ae3aeec01fe55a33d567c8abdc96aa5aace4c8937d950b764",
+      "width": 4535,
+      "height": 2973,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126200",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126200",
+      "thumb": "https://cdn.assets.lomography.com/c3/1c9a6982a39e798091e6639c61ecc27b42741f/387x256x1.jpg?auth=65d467159d81e97be129f0175b0a3e3062d78be6d26f6e92aa77b99d64b8e4ab",
+      "image": "https://cdn.assets.lomography.com/c3/1c9a6982a39e798091e6639c61ecc27b42741f/1216x804x1.jpg?auth=ded728d93010d55fdf35fa0107ab455a64afc057d00fc5b4f79ff9667fd748be",
+      "image2x": "https://cdn.assets.lomography.com/c3/1c9a6982a39e798091e6639c61ecc27b42741f/1216x804x2.jpg?auth=4b0f777e980b26458ee847411545a04e700dd73ceea29c736737636c3aff5ab3",
+      "width": 4538,
+      "height": 3002,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126199",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126199",
+      "thumb": "https://cdn.assets.lomography.com/59/69fccd35f106af783d114efcbd5454d5643e55/396x256x1.jpg?auth=df8c8ca297e8f207b1d8632c31bbab795b3b74665fc5a130b780ecddb45dfb52",
+      "image": "https://cdn.assets.lomography.com/59/69fccd35f106af783d114efcbd5454d5643e55/1216x785x1.jpg?auth=649fe4f08c8452ef77367ae74c24d15f9a9c9b2cfcc5aa4fd9f5cce94377b7d3",
+      "image2x": "https://cdn.assets.lomography.com/59/69fccd35f106af783d114efcbd5454d5643e55/1216x785x2.jpg?auth=72a22c1496c1083a047c98ea184c3601364ca88db82d8249b2b8d8f22d1c8941",
+      "width": 4444,
+      "height": 2870,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126198",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126198",
+      "thumb": "https://cdn.assets.lomography.com/b3/4e747f207b2d3be75b942b6559e43330430327/383x256x1.jpg?auth=63083505540ce5f1ec7cbfe270fb251872837e87b13d88181ff9d11e679ec23e",
+      "image": "https://cdn.assets.lomography.com/b3/4e747f207b2d3be75b942b6559e43330430327/1216x813x1.jpg?auth=4f6da0eeb053b16aa8826b64ce42b1e0d1ff5a64f64af11895b61cae4074c6c3",
+      "image2x": "https://cdn.assets.lomography.com/b3/4e747f207b2d3be75b942b6559e43330430327/1216x813x2.jpg?auth=a40a268b7e928eb1ef4dc92ab2ec7b04b0d8792451f7c012f0a1d0fb546737be",
+      "width": 4500,
+      "height": 3007,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126197",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126197",
+      "thumb": "https://cdn.assets.lomography.com/a9/19762a948f82bfc84fb4f54e106c1c740d7014/386x256x1.jpg?auth=9552f4761f5042a1edfeb6046f837e266d56fa1937a04ffb7bf1d05130170822",
+      "image": "https://cdn.assets.lomography.com/a9/19762a948f82bfc84fb4f54e106c1c740d7014/1216x805x1.jpg?auth=b0a90edb9236313b90182e8cfb331892298ba1ed002cc7a83a469473fc005dd6",
+      "image2x": "https://cdn.assets.lomography.com/a9/19762a948f82bfc84fb4f54e106c1c740d7014/1216x805x2.jpg?auth=37d0e29ba89abeed184f00714e4ae23a710e2e9a61474531d1ea54976fbb3b8e",
+      "width": 4372,
+      "height": 2896,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126196",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126196",
+      "thumb": "https://cdn.assets.lomography.com/0a/b6064f6fce800544226de8175e084db328a790/391x256x1.jpg?auth=c6394961fcc5f1fee433cff5b5d7cbc44e2af1160e22b5aa44e96a4b85aa4af2",
+      "image": "https://cdn.assets.lomography.com/0a/b6064f6fce800544226de8175e084db328a790/1216x796x1.jpg?auth=5cdfd40686793b0b7061621d5d7a658815727d406cf85c7c8c0ff5fc8a54f94b",
+      "image2x": "https://cdn.assets.lomography.com/0a/b6064f6fce800544226de8175e084db328a790/1216x796x2.jpg?auth=c90eed346caffd37559a1ec245eb6b4c88e02ac3e54f75b1991a5e9515a70e6c",
+      "width": 4466,
+      "height": 2924,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126195",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126195",
+      "thumb": "https://cdn.assets.lomography.com/70/83332c8c89c9a1973f6f2a748c4f8cac8cafea/390x256x1.jpg?auth=aa11dceb91e9a1d75747d932838a7950167ec05d66eba02fd0a08a6339326cc0",
+      "image": "https://cdn.assets.lomography.com/70/83332c8c89c9a1973f6f2a748c4f8cac8cafea/1216x797x1.jpg?auth=4e01afac0122407adb6519f7c4c4c64202b7a29568d77b558b239acd69d305bf",
+      "image2x": "https://cdn.assets.lomography.com/70/83332c8c89c9a1973f6f2a748c4f8cac8cafea/1216x797x2.jpg?auth=b077cebaae6bcebd71ffa86232b0daec1b5588fba332f74041ea6b245eba8740",
+      "width": 4524,
+      "height": 2966,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126194",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126194",
+      "thumb": "https://cdn.assets.lomography.com/1a/8345fff16e0fdbf69e29b614c12765c90aaadc/389x256x1.jpg?auth=ce80959744566713c983be44c397366e5b048136d027b1ca295b76250206c71b",
+      "image": "https://cdn.assets.lomography.com/1a/8345fff16e0fdbf69e29b614c12765c90aaadc/1216x800x1.jpg?auth=27d549ab0584eddd76c934020fc7dee224938b10efa6c9218111ca2741bb7800",
+      "image2x": "https://cdn.assets.lomography.com/1a/8345fff16e0fdbf69e29b614c12765c90aaadc/1216x800x2.jpg?auth=bdd71cfd7023a81aebebe2ae6ddbdee18d7f868b39a4b9bbb3effbc3c12047b4",
+      "width": 4541,
+      "height": 2988,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126193",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126193",
+      "thumb": "https://cdn.assets.lomography.com/82/cf5befb175d3e20e771856cb736600c67433ac/400x256x1.jpg?auth=586c871ec85180859730149a73d1da05ce7608322d80ddc8690342be0a36058c",
+      "image": "https://cdn.assets.lomography.com/82/cf5befb175d3e20e771856cb736600c67433ac/1216x777x1.jpg?auth=0b9c7b8e1773423fc7f1673c9bd813159007d12b6893695335d02ce720335846",
+      "image2x": "https://cdn.assets.lomography.com/82/cf5befb175d3e20e771856cb736600c67433ac/1216x777x2.jpg?auth=c1fd704cacc5c96746aa1807dafa3844d6b7e4b93f871d68db88e2454c8cf663",
+      "width": 4392,
+      "height": 2808,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126192",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126192",
+      "thumb": "https://cdn.assets.lomography.com/7d/ad56b17b0df6113f92d6ab963fbe7504b81850/176x256x1.jpg?auth=f3211da3348d88771557d4e79036deb5a409b4da3e11a77e2fbc72c2b70b250f",
+      "image": "https://cdn.assets.lomography.com/7d/ad56b17b0df6113f92d6ab963fbe7504b81850/1216x1765x1.jpg?auth=3ca447271c9a0e6cac44f5a12dc4d766559e1dbeb5060faaa1c34ce794043306",
+      "image2x": "https://cdn.assets.lomography.com/7d/ad56b17b0df6113f92d6ab963fbe7504b81850/1216x1765x2.jpg?auth=fde25c1b15d535a539e1e15dfa80ae6c358a36889da413e718b3c87032ba55d0",
+      "width": 2852,
+      "height": 4140,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126191",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126191",
+      "thumb": "https://cdn.assets.lomography.com/15/cde522ca9178a8b770f413cc113bd44bafafe0/168x256x1.jpg?auth=9a77d8894cf43815e17998439fe859799af38be34edf843ca5c7a9e20da75203",
+      "image": "https://cdn.assets.lomography.com/15/cde522ca9178a8b770f413cc113bd44bafafe0/1216x1857x1.jpg?auth=462cde1137deb9fe6767fba99f1446f6c70c0a72725700122462bd2ff18d9203",
+      "image2x": "https://cdn.assets.lomography.com/15/cde522ca9178a8b770f413cc113bd44bafafe0/1216x1857x2.jpg?auth=96e36d192f51a195eb6d7bf0d62c983098f2357ad0effc1ea652844ed205f563",
+      "width": 2981,
+      "height": 4552,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126190",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126190",
+      "thumb": "https://cdn.assets.lomography.com/f8/9fab18deab0c6be71dee84de141219bca8abdf/169x256x1.jpg?auth=d5e2286e6b803b86c26d21b44a305cf1b1a9aec86f5f82764974c16b88c4316d",
+      "image": "https://cdn.assets.lomography.com/f8/9fab18deab0c6be71dee84de141219bca8abdf/1216x1847x1.jpg?auth=6a43397fec283aa1b35857d07e9a4f51a9f4e8667c18a57159ae566c274df210",
+      "image2x": "https://cdn.assets.lomography.com/f8/9fab18deab0c6be71dee84de141219bca8abdf/1216x1847x2.jpg?auth=bf11dbf37f29b03cb0d99251dd87d91467dcd3320af84223716631ac726d7408",
+      "width": 2991,
+      "height": 4544,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126189",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126189",
+      "thumb": "https://cdn.assets.lomography.com/75/e2d17462d70304f11bb35fe47850294cc76a16/391x256x1.jpg?auth=3177645c55f3afd112dd7df30dfaee180bdbf3ac6512e06f6cbe8bebc21e52f9",
+      "image": "https://cdn.assets.lomography.com/75/e2d17462d70304f11bb35fe47850294cc76a16/1216x796x1.jpg?auth=9d1799d85cf2b6e6a0aa7dd47c500b422a67cbc370c5d1cca9bdb32077fba1a7",
+      "image2x": "https://cdn.assets.lomography.com/75/e2d17462d70304f11bb35fe47850294cc76a16/1216x796x2.jpg?auth=353a286c4aee8c8306fe5116bfee818f04014fc00cd2de5ca28d70fa3486daac",
+      "width": 4272,
+      "height": 2798,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126188",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126188",
+      "thumb": "https://cdn.assets.lomography.com/ec/cd015f5366b8fcbc9c5719d9ae4099c02525ef/389x256x1.jpg?auth=12db17ddb15637455582c3a539f1359012211af633b49c5bb4065a60cbbb9572",
+      "image": "https://cdn.assets.lomography.com/ec/cd015f5366b8fcbc9c5719d9ae4099c02525ef/1216x801x1.jpg?auth=5b4c94385bdb884c472ea546cb968c0cca24a15fcae33bd8e250763a5291185c",
+      "image2x": "https://cdn.assets.lomography.com/ec/cd015f5366b8fcbc9c5719d9ae4099c02525ef/1216x801x2.jpg?auth=081714dd173b49999ae38cfe457473320a1757502de8eb25eb9fce31c80364e2",
+      "width": 4538,
+      "height": 2988,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126187",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126187",
+      "thumb": "https://cdn.assets.lomography.com/95/d4a159048d9aa20b610dde756af519ea924d50/388x256x1.jpg?auth=ce0770fc591ae135f9d918dfd71e9c496736a8b40e148984f411e53593803742",
+      "image": "https://cdn.assets.lomography.com/95/d4a159048d9aa20b610dde756af519ea924d50/1216x801x1.jpg?auth=463129956f2bc782e897e245d24cc0084ac130a688f7784135c0caa66397cded",
+      "image2x": "https://cdn.assets.lomography.com/95/d4a159048d9aa20b610dde756af519ea924d50/1216x801x2.jpg?auth=dd72aa38b9c7d8186458758e51098b04d533bbc6fff7cf9e79e3d30c4714d8c4",
+      "width": 4544,
+      "height": 2995,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126186",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126186",
+      "thumb": "https://cdn.assets.lomography.com/d7/aac442dbe8974de9e12ddd4d1865103e9ff05f/366x256x1.jpg?auth=ed5118b2e688d6484f4357280a09499d804ce64c1d71fce008cdb725bc502836",
+      "image": "https://cdn.assets.lomography.com/d7/aac442dbe8974de9e12ddd4d1865103e9ff05f/1216x850x1.jpg?auth=255201c2c11488657f84c11a8a2392e176136a084056ea01fd92000ac5e8b594",
+      "image2x": "https://cdn.assets.lomography.com/d7/aac442dbe8974de9e12ddd4d1865103e9ff05f/1216x850x2.jpg?auth=a8952453f167247bafeac95cb19adf957a0d348d774a3896b71f1b7587b80fe7",
+      "width": 4296,
+      "height": 3003,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126185",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126185",
+      "thumb": "https://cdn.assets.lomography.com/a7/7cd01cc316c912e5403d549c9c1df687c57d6a/388x256x1.jpg?auth=240bb38ac6818420bedbc8249d1f915b52a7969f93de2baf4373b407da2c0be2",
+      "image": "https://cdn.assets.lomography.com/a7/7cd01cc316c912e5403d549c9c1df687c57d6a/1216x803x1.jpg?auth=b219b19c41ca63ad3bb0c82bc41fe18e4774d73a8d410858a808c66451c2d5f8",
+      "image2x": "https://cdn.assets.lomography.com/a7/7cd01cc316c912e5403d549c9c1df687c57d6a/1216x803x2.jpg?auth=9fab185268c55301b524331dfcfea5ea73fd9e1c4bb8056b8a994e99396ee482",
+      "width": 4538,
+      "height": 2995,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126184",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126184",
+      "thumb": "https://cdn.assets.lomography.com/8d/9ae516fe5df21554d078cc9c8bd7df2417761c/387x256x1.jpg?auth=261cfffe622cafe3729617b9962c65cf1595f5fd6e10b495a54d5e5b949d78dc",
+      "image": "https://cdn.assets.lomography.com/8d/9ae516fe5df21554d078cc9c8bd7df2417761c/1216x803x1.jpg?auth=3ebc77bb1057ad34f00971dad92ce7bb5f4f1d025554f0c76b9df36a2f73415c",
+      "image2x": "https://cdn.assets.lomography.com/8d/9ae516fe5df21554d078cc9c8bd7df2417761c/1216x803x2.jpg?auth=9201c5739d63f7f74c4c5dd29e100e0d08cd3bcee425381ecea5c2a8640d913f",
+      "width": 4544,
+      "height": 3002,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126183",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126183",
+      "thumb": "https://cdn.assets.lomography.com/68/1a533e1cad661aa939a1e4f1843da43bb377ee/390x256x1.jpg?auth=eccbafe1a6efdfc7542fbac94b4380a63c244ba2a7e268afd7597182a3343a7f",
+      "image": "https://cdn.assets.lomography.com/68/1a533e1cad661aa939a1e4f1843da43bb377ee/1216x797x1.jpg?auth=151f67ba97c02a80ad5d849eb8071f0bc32b53fe3266b06fe14c442a43c9cd3a",
+      "image2x": "https://cdn.assets.lomography.com/68/1a533e1cad661aa939a1e4f1843da43bb377ee/1216x797x2.jpg?auth=917d8c11d03d864523eb33ec5281a0d7aff51da356026164724cbea8a3b7ec58",
+      "width": 4545,
+      "height": 2980,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126182",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126182",
+      "thumb": "https://cdn.assets.lomography.com/a4/f6a2a4d652c5e2b297783822bbce05bb99715c/390x256x1.jpg?auth=e4d41904de046c2f3704e6fce6ff98f2c08b16c4890a1c6b09801047c6866799",
+      "image": "https://cdn.assets.lomography.com/a4/f6a2a4d652c5e2b297783822bbce05bb99715c/1216x799x1.jpg?auth=f999c1244a8990d6fbeaa85ab34eb959fa3152518dd2702d8cd12e70574f4ecb",
+      "image2x": "https://cdn.assets.lomography.com/a4/f6a2a4d652c5e2b297783822bbce05bb99715c/1216x799x2.jpg?auth=e244f9d80b57525634300c9817137655b4dbbadb3152af6d82b842e882c10857",
+      "width": 4548,
+      "height": 2988,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126181",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126181",
+      "thumb": "https://cdn.assets.lomography.com/a8/6f9bd024ea1f44f9d557895835f29fd8c63afd/389x256x1.jpg?auth=6bbaa3681a7d44b9c2415093059a590614166f67768fba662134096649bb9166",
+      "image": "https://cdn.assets.lomography.com/a8/6f9bd024ea1f44f9d557895835f29fd8c63afd/1216x800x1.jpg?auth=2f485ad1d7c42d5fead6c97fb0e6f872325e54773e69455cc11c135345063934",
+      "image2x": "https://cdn.assets.lomography.com/a8/6f9bd024ea1f44f9d557895835f29fd8c63afd/1216x800x2.jpg?auth=6f7657d6d855ec8b1020d00fdf4760d33d8d67d915c75fc32fe502383e80c064",
+      "width": 4552,
+      "height": 2995,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126180",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126180",
+      "thumb": "https://cdn.assets.lomography.com/f8/73cb1c32eb3dba5b4b8c807d20132f0a398bbf/379x256x1.jpg?auth=56f1298f948f704813338927a8f0b848936fb64ce03623cc65d8b66a264c7490",
+      "image": "https://cdn.assets.lomography.com/f8/73cb1c32eb3dba5b4b8c807d20132f0a398bbf/1216x821x1.jpg?auth=a0ea4500e8d164aabbd214295f9cbcf8bcbf94a0e5c75aa0c12461c61a1920b5",
+      "image2x": "https://cdn.assets.lomography.com/f8/73cb1c32eb3dba5b4b8c807d20132f0a398bbf/1216x821x2.jpg?auth=125e557ba5521c68abce55c05d87f612d0f56b64a5dd1c436d72ccc0b6a05a1a",
+      "width": 4436,
+      "height": 2996,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126179",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126179",
+      "thumb": "https://cdn.assets.lomography.com/db/90a1b2dcc74c267d4c8e955fc6d0ec7656d0b7/169x256x1.jpg?auth=ade765dc64e8476969e880134d5093c8e342427e2f9e54487e2141fafc7bfbd2",
+      "image": "https://cdn.assets.lomography.com/db/90a1b2dcc74c267d4c8e955fc6d0ec7656d0b7/1216x1844x1.jpg?auth=ba3b8d33350a6763e90d17582c666875e1e5d2dcafe6922943a27ebfca461141",
+      "image2x": "https://cdn.assets.lomography.com/db/90a1b2dcc74c267d4c8e955fc6d0ec7656d0b7/1216x1844x2.jpg?auth=ffe8f888ff941fb6e4f8b8333f339f7642611372dfc344c4797b9e6815075df3",
+      "width": 2995,
+      "height": 4541,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126178",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126178",
+      "thumb": "https://cdn.assets.lomography.com/06/9829d56e374396865632b29cd610e9e12a3aca/388x256x1.jpg?auth=44f137bf7370f54b7ceab5c039ca08179bcc5cdd01376fb3f41c00a7cb567b78",
+      "image": "https://cdn.assets.lomography.com/06/9829d56e374396865632b29cd610e9e12a3aca/1216x802x1.jpg?auth=b30de2081f5adfc936590b0d124bdbdba4724614570bca732bb4751bc57b416c",
+      "image2x": "https://cdn.assets.lomography.com/06/9829d56e374396865632b29cd610e9e12a3aca/1216x802x2.jpg?auth=7eefe4b1112d41f2b1f55d98979d6084166fedf52da0167e4bbad8b0e0418161",
+      "width": 4551,
+      "height": 3002,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126177",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126177",
+      "thumb": "https://cdn.assets.lomography.com/1d/6a0de7ac8d6f1dda1cae8923e20de454e7abe0/391x256x1.jpg?auth=6345b0723590dbb3e7b42bc44724c26fe59791e70119febb1f7dfd78b704834c",
+      "image": "https://cdn.assets.lomography.com/1d/6a0de7ac8d6f1dda1cae8923e20de454e7abe0/1216x797x1.jpg?auth=06a46f62ef3579d1fb32a97653c0ad60ead06f4a8aa3dee2ef245c0bd934515d",
+      "image2x": "https://cdn.assets.lomography.com/1d/6a0de7ac8d6f1dda1cae8923e20de454e7abe0/1216x797x2.jpg?auth=a6bdaca533e7e08a832cc39dae76d2d3a9256f38f797fe6cb25fd67c3bdc2117",
+      "width": 4549,
+      "height": 2980,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126176",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126176",
+      "thumb": "https://cdn.assets.lomography.com/03/6777c4b47c9a4e0270c9bdca3973be94b9d637/390x256x1.jpg?auth=dcdbc7a6cd63036fc9d3e536c645eeeebb3f2d9d0ced065dfd1c22bc9cd409e3",
+      "image": "https://cdn.assets.lomography.com/03/6777c4b47c9a4e0270c9bdca3973be94b9d637/1216x799x1.jpg?auth=55bc52b03da1352889d9f1dc5a8518a999b17a74cfae4b22aa52920c0e7245fc",
+      "image2x": "https://cdn.assets.lomography.com/03/6777c4b47c9a4e0270c9bdca3973be94b9d637/1216x799x2.jpg?auth=22f478ff85135a78ac682180423fa1add4e4969c764eff41652abdf6e5e7e67d",
+      "width": 4548,
+      "height": 2988,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126175",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126175",
+      "thumb": "https://cdn.assets.lomography.com/94/3362d73fc067f36cab1eb73e18671d8c9a9b2c/168x256x1.jpg?auth=65e4418430d60a1903882530a909ee4c1da6de4f6ee5512f402b24d3a798ad68",
+      "image": "https://cdn.assets.lomography.com/94/3362d73fc067f36cab1eb73e18671d8c9a9b2c/1216x1851x1.jpg?auth=929b54c1b810c0caf956717ead8ec8f004ba156aa116ea2efdd7400b4270858c",
+      "image2x": "https://cdn.assets.lomography.com/94/3362d73fc067f36cab1eb73e18671d8c9a9b2c/1216x1851x2.jpg?auth=5c0199fc327520d3a6d3cb08d0bfc9a029d5c2055519f2b093755fd6c69e346c",
+      "width": 2995,
+      "height": 4559,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
+    {
+      "id": "30126174",
+      "url": "https://www.lomography.com/homes/artbonvic/photos/30126174",
+      "thumb": "https://cdn.assets.lomography.com/b4/805947091cbe7e756955f2c7a301d904114e9d/379x256x1.jpg?auth=6cae9a97e81f6f17d34339b3a69e8a35065b773543466302f901b63e91d3bcc3",
+      "image": "https://cdn.assets.lomography.com/b4/805947091cbe7e756955f2c7a301d904114e9d/1216x822x1.jpg?auth=4a52852b258bee8c754bde8f2e8568409b7d96d80c21d6c2590f944c582cd11e",
+      "image2x": "https://cdn.assets.lomography.com/b4/805947091cbe7e756955f2c7a301d904114e9d/1216x822x2.jpg?auth=def2007843a543e9faebfcb2aabf0602bd6b257b5d7569cdbe1ff6a531386c84",
+      "width": 4461,
+      "height": 3017,
+      "uploaded": "2026-12-02",
+      "camera": "Nikon FM2",
+      "film": "Kodak Gold 200 pushed 400",
+      "albums": [
+        "2545200-seventeenth-roll-canadian-west-vol-1"
+      ]
+    },
     {
       "id": "30075147",
       "url": "https://www.lomography.com/homes/artbonvic/photos/30075147",
